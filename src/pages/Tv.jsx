@@ -13,6 +13,7 @@ import {
   isCountdownActive,
   isRevealActive,
 } from '../lib/game.js'
+import { FIREBASE_MISSING_MESSAGE, isFirebaseConfigured } from '../firebase.js'
 import { isValidRoomCode, updateRoom } from '../services/syncService.js'
 import {
   isMuted,
@@ -110,11 +111,9 @@ export default function Tv() {
   useEffect(() => {
     if (!room || room.phase !== 'playing' || countingDown) return
     if (times[room.activePlayerIndex] <= 0) {
-      try {
-        updateRoom(kod, (prev) => applyTimeout(prev))
-      } catch {
+      updateRoom(kod, (prev) => applyTimeout(prev)).catch(() => {
         // Host may not have created the room yet.
-      }
+      })
     }
   }, [kod, room, times, countingDown])
 
@@ -199,12 +198,22 @@ export default function Tv() {
     )
   }
 
+  if (!isFirebaseConfigured()) {
+    return (
+      <main className="tv-root relative flex items-center justify-center bg-stage px-8 text-center text-2xl text-white">
+        {FIREBASE_MISSING_MESSAGE}
+      </main>
+    )
+  }
+
   if (!ready || !room) {
     return (
       <main className="tv-root relative flex flex-col items-center justify-center bg-stage text-white">
         {chrome}
         <p className="font-display text-[clamp(2.5rem,8vh,5rem)] text-gold">Domówka Show</p>
-        <p className="mt-4 text-[clamp(1.2rem,3vh,2rem)] text-white/70">Czekam na pokój {kod}…</p>
+        <p className="mt-4 text-[clamp(1.2rem,3vh,2rem)] text-white/70">
+          {ready ? 'Nie znaleziono pokoju o podanym kodzie' : `Czekam na pokój ${kod}…`}
+        </p>
         <Link to="/" className="mt-8 text-lg text-white/40">
           Wróć
         </Link>
@@ -286,11 +295,17 @@ export default function Tv() {
       <section className="relative flex min-h-0 items-center justify-center py-[1.5vh]">
         <div key={promptKey} className="prompt-swap flex h-full w-full items-center justify-center">
           {countdown ? null : reveal ? (
-            <div className="text-center">
+            <div className="flex h-full w-full flex-col items-center justify-center gap-[1.4vh] px-[2vw] text-center">
+              <PromptVisual
+                image={room.reveal.image}
+                alt="Hasło"
+                className="max-h-[38vh] max-w-full rounded-3xl object-contain shadow-2xl"
+                emojiClassName="text-[clamp(4rem,16vh,10rem)] leading-none"
+              />
               <p className="text-[clamp(1rem,2.4vh,1.6rem)] uppercase tracking-[0.3em] text-orange-300">
                 Pas — poprawna odpowiedź
               </p>
-              <p className="mt-3 font-display text-[clamp(3rem,12vh,7.5rem)] leading-none">{room.reveal.answer}</p>
+              <p className="font-display text-[clamp(2.4rem,8vh,6rem)] leading-none">{room.reveal.answer}</p>
             </div>
           ) : (
             <PromptVisual

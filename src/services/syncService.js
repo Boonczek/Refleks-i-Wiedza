@@ -1,10 +1,8 @@
 /**
  * Domówka Show sync service — public API
  *
- * Callers (React pages, hooks) must use only these functions. Internals today
- * are BroadcastChannel + localStorage so two tabs on the same origin can play.
- * Swap the internals for Firebase Realtime Database later without changing
- * callers: keep the same function names, arguments, and room-state shape.
+ * Live room state is stored in Firebase Realtime Database at `rooms/{kod}`.
+ * Callers keep using these functions; they should not talk to Firebase directly.
  *
  * generateRoomCode()
  *   Returns a random 4-digit string, e.g. "0427".
@@ -13,8 +11,9 @@
  *   True when `code` is exactly four digits.
  *
  * createRoom(code?)
- *   Creates a lobby room. If `code` is omitted, a free 4-digit code is chosen.
- *   Returns the room state. Throws if the code is taken or invalid.
+ *   Creates a lobby room in Firebase. If `code` is omitted, a free 4-digit
+ *   code is chosen. Returns the room state. Throws if the code is taken,
+ *   invalid, or Firebase is not configured.
  *
  * ensureRoom(code)
  *   Returns the existing room or creates a new lobby for that code.
@@ -24,76 +23,80 @@
  *
  * updateRoom(code, updater)
  *   `updater` is `(prevState) => nextState` or a partial object merged into
- *   the previous state. Writes the result and notifies subscribers.
+ *   the previous state. Writes the result to Firebase.
  *   Returns the next state. Throws if the room does not exist.
  *
  * subscribe(code, callback)
- *   Invokes `callback(state)` immediately (state may be null) and on every
- *   later change. Returns an unsubscribe function.
+ *   Listens with onValue() and invokes `callback(state)` on every change
+ *   (state may be null). Returns an unsubscribe function.
  *
- * Room state is a plain JSON object. Time is never ticked through this
- * service: clients count down locally from `turnStartedAt` and `timeLeft`.
+ * Time is never ticked through this service: clients count down locally from
+ * `turnStartedAt` and `timeLeft`.
  */
 
-const CHANNEL_NAME = 'partyshow-sync'
-const ROOM_PREFIX = 'partyshow:room:'
+import { get, onValue, ref, runTransaction, set } from 'firebase/database'
+import {
+  FIREBASE_MISSING_MESSAGE,
+  getFirebaseDb,
+  isFirebaseConfigured,
+} from '../firebase.js'
 
 const listeners = new Map()
-const channel =
-  typeof BroadcastChannel !== 'undefined' ? new BroadcastChannel(CHANNEL_NAME) : null
-
-function roomKey(code) {
-  return `${ROOM_PREFIX}${code}`
-}
+const cache = new Map()
 
 function clone(value) {
   return value == null ? value : JSON.parse(JSON.stringify(value))
 }
 
-function readRoom(code) {
-  try {
-    const raw = localStorage.getItem(roomKey(code))
-    return raw ? JSON.parse(raw) : null
-  } catch {
-    return null
+function requireDb() {
+  const db = getFirebaseDb()
+  if (!isFirebaseConfigured() || !db) {
+    throw new Error(FIREBASE_MISSING_MESSAGE)
+  }
+  return db
+}
+
+function roomRef(code) {
+  return ref(requireDb(), `rooms/${code}`)
+}
+
+function asArray(value) {
+  if (Array.isArray(value)) return value
+  if (value && typeof value === 'object') return Object.values(value)
+  return []
+}
+
+function normalizeRoom(code, value) {
+  if (!value || typeof value !== 'object') return null
+  const base = defaultRoomState(code)
+  return {
+    ...base,
+    ...value,
+    code,
+    players: asArray(value.players).map((player, index) => ({
+      ...base.players[index],
+      ...player,
+    })),
+    history: asArray(value.history),
+    currentPrompt: value.currentPrompt ?? null,
+    reveal: value.reveal ?? null,
+    turnStartedAt: value.turnStartedAt ?? null,
+    winnerIndex: value.winnerIndex ?? null,
+    categoryId: value.categoryId ?? null,
   }
 }
 
+function sanitize(state) {
+  return JSON.parse(JSON.stringify(state))
+}
+
 function emitLocal(code, state) {
-  const set = listeners.get(code)
-  if (!set) return
+  cache.set(code, state)
+  const setListeners = listeners.get(code)
+  if (!setListeners) return
   const snapshot = clone(state)
-  set.forEach((callback) => {
+  setListeners.forEach((callback) => {
     callback(snapshot)
-  })
-}
-
-function writeRoom(code, state) {
-  const next = { ...state, updatedAt: Date.now() }
-  localStorage.setItem(roomKey(code), JSON.stringify(next))
-  channel?.postMessage({ type: 'room', code, state: next })
-  emitLocal(code, next)
-  return clone(next)
-}
-
-function handleRemote(code, state) {
-  emitLocal(code, state)
-}
-
-if (channel) {
-  channel.addEventListener('message', (event) => {
-    const payload = event.data
-    if (payload?.type === 'room' && payload.code) {
-      handleRemote(payload.code, payload.state ?? readRoom(payload.code))
-    }
-  })
-}
-
-if (typeof window !== 'undefined') {
-  window.addEventListener('storage', (event) => {
-    if (!event.key || !event.key.startsWith(ROOM_PREFIX)) return
-    const code = event.key.slice(ROOM_PREFIX.length)
-    handleRemote(code, event.newValue ? JSON.parse(event.newValue) : null)
   })
 }
 
@@ -103,14 +106,6 @@ export function isValidRoomCode(code) {
 
 export function generateRoomCode() {
   return String(Math.floor(Math.random() * 10000)).padStart(4, '0')
-}
-
-function generateFreeRoomCode() {
-  for (let i = 0; i < 40; i += 1) {
-    const code = generateRoomCode()
-    if (!readRoom(code)) return code
-  }
-  throw new Error('Nie udało się wygenerować wolnego kodu pokoju.')
 }
 
 export function defaultRoomState(code) {
@@ -125,9 +120,9 @@ export function defaultRoomState(code) {
     passPenalty: 3,
     categoryId: null,
     currentPrompt: null,
+    reveal: null,
     activePlayerIndex: 0,
     turnStartedAt: null,
-    reveal: null,
     winnerIndex: null,
     history: [],
     createdAt: Date.now(),
@@ -135,49 +130,98 @@ export function defaultRoomState(code) {
   }
 }
 
-export function createRoom(code) {
-  const roomCode = code ?? generateFreeRoomCode()
+export async function getRoom(code) {
+  if (!isValidRoomCode(code)) return null
+  if (!isFirebaseConfigured()) return null
+  const snapshot = await get(roomRef(code))
+  if (!snapshot.exists()) return null
+  return normalizeRoom(code, snapshot.val())
+}
+
+async function generateFreeRoomCode() {
+  for (let i = 0; i < 40; i += 1) {
+    const code = generateRoomCode()
+    const existing = await getRoom(code)
+    if (!existing) return code
+  }
+  throw new Error('Nie udało się wygenerować wolnego kodu pokoju.')
+}
+
+export async function createRoom(code) {
+  requireDb()
+  const roomCode = code ?? (await generateFreeRoomCode())
   if (!isValidRoomCode(roomCode)) {
     throw new Error('Kod pokoju musi składać się z 4 cyfr.')
   }
-  if (readRoom(roomCode)) {
+
+  const state = defaultRoomState(roomCode)
+  const result = await runTransaction(roomRef(roomCode), (current) => {
+    if (current) return
+    return sanitize(state)
+  })
+
+  if (!result.committed) {
     throw new Error('Ten kod pokoju jest już zajęty.')
   }
-  return writeRoom(roomCode, defaultRoomState(roomCode))
+
+  const created = normalizeRoom(roomCode, result.snapshot.val())
+  emitLocal(roomCode, created)
+  return clone(created)
 }
 
-export function getRoom(code) {
-  if (!isValidRoomCode(code)) return null
-  return clone(readRoom(code))
-}
-
-export function ensureRoom(code) {
+export async function ensureRoom(code) {
   if (!isValidRoomCode(code)) {
     throw new Error('Kod pokoju musi składać się z 4 cyfr.')
   }
-  return getRoom(code) ?? writeRoom(code, defaultRoomState(code))
+  return (await getRoom(code)) ?? createRoom(code)
 }
 
-export function updateRoom(code, updater) {
-  const prev = readRoom(code)
+export async function updateRoom(code, updater) {
+  requireDb()
+  const prev = cache.get(code) ?? (await getRoom(code))
   if (!prev) {
     throw new Error('Pokój nie istnieje.')
   }
-  const next = typeof updater === 'function' ? updater(clone(prev)) : { ...prev, ...updater }
-  if (!next || typeof next !== 'object') {
+
+  const nextRaw = typeof updater === 'function' ? updater(clone(prev)) : { ...prev, ...updater }
+  if (!nextRaw || typeof nextRaw !== 'object') {
     throw new Error('Aktualizacja pokoju musi zwrócić stan.')
   }
-  return writeRoom(code, next)
+
+  const next = normalizeRoom(code, { ...nextRaw, updatedAt: Date.now() })
+  emitLocal(code, next)
+  await set(roomRef(code), sanitize(next))
+  return clone(next)
 }
 
 export function subscribe(code, callback) {
   if (!listeners.has(code)) listeners.set(code, new Set())
   listeners.get(code).add(callback)
-  callback(getRoom(code))
+
+  if (!isValidRoomCode(code) || !isFirebaseConfigured()) {
+    callback(null)
+    return () => {
+      listeners.get(code)?.delete(callback)
+    }
+  }
+
+  const unsubscribeFirebase = onValue(
+    roomRef(code),
+    (snapshot) => {
+      const state = snapshot.exists() ? normalizeRoom(code, snapshot.val()) : null
+      cache.set(code, state)
+      callback(clone(state))
+    },
+    () => {
+      callback(null)
+    },
+  )
+
   return () => {
-    const set = listeners.get(code)
-    if (!set) return
-    set.delete(callback)
-    if (set.size === 0) listeners.delete(code)
+    unsubscribeFirebase()
+    const setListeners = listeners.get(code)
+    if (!setListeners) return
+    setListeners.delete(callback)
+    if (setListeners.size === 0) listeners.delete(code)
   }
 }

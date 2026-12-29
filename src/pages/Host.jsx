@@ -32,6 +32,7 @@ import {
   getCountdownLabel,
   isCountdownActive,
 } from '../lib/game.js'
+import { FIREBASE_MISSING_MESSAGE, isFirebaseConfigured } from '../firebase.js'
 import { ensureRoom, isValidRoomCode, updateRoom } from '../services/syncService.js'
 
 const CATEGORY_ICONS = { Flag, Smile, Sparkles }
@@ -364,7 +365,9 @@ export default function Host() {
   const { now, times } = useLiveTimes(room)
 
   useEffect(() => {
-    if (valid) ensureRoom(kod)
+    if (!valid || !isFirebaseConfigured()) return undefined
+    ensureRoom(kod).catch(() => {})
+    return undefined
   }, [kod, valid])
 
   useEffect(() => {
@@ -395,6 +398,19 @@ export default function Host() {
       <main className="flex min-h-dvh items-center justify-center bg-stage px-6 text-center text-white">
         <div>
           <p className="text-xl">Kod pokoju musi mieć 4 cyfry.</p>
+          <Link to="/" className="mt-4 inline-block text-gold">
+            Wróć na start
+          </Link>
+        </div>
+      </main>
+    )
+  }
+
+  if (!isFirebaseConfigured()) {
+    return (
+      <main className="flex min-h-dvh items-center justify-center bg-stage px-6 text-center text-white">
+        <div className="max-w-md">
+          <p className="text-lg leading-relaxed">{FIREBASE_MISSING_MESSAGE}</p>
           <Link to="/" className="mt-4 inline-block text-gold">
             Wróć na start
           </Link>

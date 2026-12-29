@@ -1,27 +1,41 @@
 import { useState } from 'react'
 import { useNavigate } from 'react-router-dom'
 import { MonitorPlay, Smartphone, Sparkles } from 'lucide-react'
+import { FIREBASE_MISSING_MESSAGE, isFirebaseConfigured } from '../firebase.js'
 import { createRoom, isValidRoomCode } from '../services/syncService.js'
 
 export default function Home() {
   const navigate = useNavigate()
   const [code, setCode] = useState('')
   const [error, setError] = useState('')
+  const [creating, setCreating] = useState(false)
+  const firebaseReady = isFirebaseConfigured()
 
   const digits = code.replace(/\D/g, '').slice(0, 4)
 
-  function createHostRoom() {
+  async function createHostRoom() {
     setError('')
+    if (!firebaseReady) {
+      setError(FIREBASE_MISSING_MESSAGE)
+      return
+    }
+    setCreating(true)
     try {
-      const room = createRoom()
+      const room = await createRoom()
       navigate(`/host/${room.code}`)
     } catch (err) {
       setError(err.message || 'Nie udało się utworzyć pokoju.')
+    } finally {
+      setCreating(false)
     }
   }
 
   function joinTv() {
     setError('')
+    if (!firebaseReady) {
+      setError(FIREBASE_MISSING_MESSAGE)
+      return
+    }
     if (!isValidRoomCode(digits)) {
       setError('Wpisz 4-cyfrowy kod pokoju.')
       return
@@ -44,14 +58,21 @@ export default function Home() {
           </p>
         </div>
 
+        {!firebaseReady ? (
+          <p className="mb-5 rounded-2xl border border-hot/40 bg-hot/10 px-4 py-3 text-center text-sm leading-relaxed text-white">
+            {FIREBASE_MISSING_MESSAGE}
+          </p>
+        ) : null}
+
         <div className="flex flex-col gap-4">
           <button
             type="button"
             onClick={createHostRoom}
-            className="flex min-h-20 items-center justify-center gap-3 rounded-3xl bg-gold px-5 text-xl font-extrabold text-stage shadow-[0_12px_40px_rgba(245,197,66,0.28)] active:scale-[0.99]"
+            disabled={creating}
+            className="flex min-h-20 items-center justify-center gap-3 rounded-3xl bg-gold px-5 text-xl font-extrabold text-stage shadow-[0_12px_40px_rgba(245,197,66,0.28)] active:scale-[0.99] disabled:opacity-60"
           >
             <Smartphone size={28} />
-            Utwórz pokój (Prowadzący)
+            {creating ? 'Tworzenie pokoju…' : 'Utwórz pokój (Prowadzący)'}
           </button>
 
           <label className="block">
