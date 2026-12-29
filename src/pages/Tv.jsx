@@ -313,7 +313,7 @@ export default function Tv() {
                 prompt={room.reveal}
                 alt="Hasło"
                 category={category}
-                className="max-h-[38vh] max-w-full object-contain"
+                className="h-[38vh] w-[38vh] max-w-full object-contain"
               />
               <p className="text-[clamp(1rem,2.4vh,1.6rem)] uppercase tracking-[0.3em] text-orange-300">
                 Pas — poprawna odpowiedź
@@ -325,7 +325,7 @@ export default function Tv() {
               prompt={prompt}
               alt="Hasło"
               category={category}
-              className="max-h-[52vh] max-w-full object-contain"
+              className="h-[52vh] w-[52vh] max-w-full object-contain"
             />
           )}
         </div>

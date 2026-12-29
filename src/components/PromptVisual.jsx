@@ -91,7 +91,7 @@ export default function PromptVisual({
       <img
         src={src}
         alt={alt}
-        className={className || 'max-h-full max-w-full object-contain'}
+        className={className || 'h-[52vh] w-[52vh] max-w-full object-contain'}
         draggable="false"
         onError={() => setFailed(true)}
       />
