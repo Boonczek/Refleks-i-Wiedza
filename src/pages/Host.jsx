@@ -1,6 +1,7 @@
 import { useEffect, useMemo, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import {
+  Apple,
   BadgeCheck,
   Check,
   Flag,
@@ -36,7 +37,7 @@ import {
 import { FIREBASE_MISSING_MESSAGE, isFirebaseConfigured } from '../firebase.js'
 import { ensureRoom, isValidRoomCode, updateRoom } from '../services/syncService.js'
 
-const CATEGORY_ICONS = { BadgeCheck, Flag, Smile, Sparkles }
+const CATEGORY_ICONS = { Apple, BadgeCheck, Flag, Smile, Sparkles }
 
 function CategoryRow({ category, selected, onSelect }) {
   const { remaining, total, reset, refresh } = usePoolStats(category.id)

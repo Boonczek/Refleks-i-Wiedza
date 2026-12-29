@@ -1,0 +1,509 @@
+{
+  "id": "owoce-warzywa",
+  "name": "Owoce i warzywa",
+  "icon": "Apple",
+  "kind": "image",
+  "description": "Odgadnij owoc lub warzywo  (również mniej oczywiste lub przekrojone, np. marakuja, karambola, liczi).",
+  "items": [
+    {
+      "id": "owoce_001",
+      "answer": "Jabłko",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Pink_lady_and_cross_section.jpg/960px-Pink_lady_and_cross_section.jpg"
+    },
+    {
+      "id": "owoce_002",
+      "answer": "Gruszka",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cf/Pears.jpg"
+    },
+    {
+      "id": "owoce_003",
+      "answer": "Banan",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Banana-Single.jpg/960px-Banana-Single.jpg"
+    },
+    {
+      "id": "owoce_004",
+      "answer": "Pomarańcza",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Orange-Fruit-Pieces.jpg/960px-Orange-Fruit-Pieces.jpg"
+    },
+    {
+      "id": "owoce_005",
+      "answer": "Mandarynka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Mandarin_Oranges_%28Citrus_Reticulata%29.jpg/960px-Mandarin_Oranges_%28Citrus_Reticulata%29.jpg"
+    },
+    {
+      "id": "owoce_006",
+      "answer": "Cytryna",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Lemon.jpg/960px-Lemon.jpg"
+    },
+    {
+      "id": "owoce_007",
+      "answer": "Limonka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Lime-Whole-Split.jpg/960px-Lime-Whole-Split.jpg"
+    },
+    {
+      "id": "owoce_008",
+      "answer": "Grejpfrut",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/be/Pink_grapefruit.jpg"
+    },
+    {
+      "id": "owoce_009",
+      "answer": "Truskawka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Strawberry.jpg/960px-Strawberry.jpg"
+    },
+    {
+      "id": "owoce_010",
+      "answer": "Malina",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Raspberry.jpg/960px-Raspberry.jpg"
+    },
+    {
+      "id": "owoce_011",
+      "answer": "Jeżyna",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Blackberries_%28Rubus_fruticosus%29.jpg/960px-Blackberries_%28Rubus_fruticosus%29.jpg"
+    },
+    {
+      "id": "owoce_012",
+      "answer": "Borówka",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Blueberries.jpg"
+    },
+    {
+      "id": "owoce_013",
+      "answer": "Czarna porzeczka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Blackcurrant.jpg/960px-Blackcurrant.jpg"
+    },
+    {
+      "id": "owoce_014",
+      "answer": "Czerwona porzeczka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Redcurrant.jpg/960px-Redcurrant.jpg"
+    },
+    {
+      "id": "owoce_015",
+      "answer": "Agrest",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Gooseberries.jpg/960px-Gooseberries.jpg"
+    },
+    {
+      "id": "owoce_016",
+      "answer": "Wiśnia",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sour_cherries.jpg/960px-Sour_cherries.jpg"
+    },
+    {
+      "id": "owoce_017",
+      "answer": "Czereśnia",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Cherry_Stella444.jpg/960px-Cherry_Stella444.jpg"
+    },
+    {
+      "id": "owoce_018",
+      "answer": "Śliwka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Plums.jpg/960px-Plums.jpg"
+    },
+    {
+      "id": "owoce_019",
+      "answer": "Morela",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Apricots.jpg/960px-Apricots.jpg"
+    },
+    {
+      "id": "owoce_020",
+      "answer": "Brzoskwinia",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Autumn_Red_peaches.jpg/960px-Autumn_Red_peaches.jpg"
+    },
+    {
+      "id": "owoce_021",
+      "answer": "Nektarynka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Nectarine.jpg/960px-Nectarine.jpg"
+    },
+    {
+      "id": "owoce_022",
+      "answer": "Winogrono",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Table_grapes_on_white.jpg/960px-Table_grapes_on_white.jpg"
+    },
+    {
+      "id": "owoce_023",
+      "answer": "Arbuz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Watermelon.jpg/960px-Watermelon.jpg"
+    },
+    {
+      "id": "owoce_024",
+      "answer": "Melon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Cantaloupe.jpg/960px-Cantaloupe.jpg"
+    },
+    {
+      "id": "owoce_025",
+      "answer": "Ananas",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Pineapple.jpg/960px-Pineapple.jpg"
+    },
+    {
+      "id": "owoce_026",
+      "answer": "Mango",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Mango_and_cross_section_edit.jpg/960px-Mango_and_cross_section_edit.jpg"
+    },
+    {
+      "id": "owoce_027",
+      "answer": "Papaja",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Papaya_-_longitudinal_section.jpg/960px-Papaya_-_longitudinal_section.jpg"
+    },
+    {
+      "id": "owoce_028",
+      "answer": "Kiwi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Kiwi_aka.jpg/960px-Kiwi_aka.jpg"
+    },
+    {
+      "id": "owoce_029",
+      "answer": "Awokado",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Avocado_with_cross_section.jpg/960px-Avocado_with_cross_section.jpg"
+    },
+    {
+      "id": "owoce_030",
+      "answer": "Granat",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Pomegranate.jpg/960px-Pomegranate.jpg"
+    },
+    {
+      "id": "owoce_031",
+      "answer": "Figa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Figs.jpg/960px-Figs.jpg"
+    },
+    {
+      "id": "owoce_032",
+      "answer": "Daktyl",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Dates_fruit.jpg/960px-Dates_fruit.jpg"
+    },
+    {
+      "id": "owoce_033",
+      "answer": "Kokos",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Coconut.jpg/960px-Coconut.jpg"
+    },
+    {
+      "id": "owoce_034",
+      "answer": "Marakuja",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Passion_fruits_-_whole_and_halved.jpg/960px-Passion_fruits_-_whole_and_halved.jpg"
+    },
+    {
+      "id": "owoce_035",
+      "answer": "Karambola",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Carambola_Starfruit.jpg/960px-Carambola_Starfruit.jpg"
+    },
+    {
+      "id": "owoce_036",
+      "answer": "Liczi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Litchi_chinensis_fruits.JPG/960px-Litchi_chinensis_fruits.JPG"
+    },
+    {
+      "id": "owoce_037",
+      "answer": "Pitaja",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Pitaya_cross_section_ed2.jpg/960px-Pitaya_cross_section_ed2.jpg"
+    },
+    {
+      "id": "owoce_038",
+      "answer": "Rambutan",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/26/Rambutan.jpg"
+    },
+    {
+      "id": "owoce_039",
+      "answer": "Mangostan",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Mangosteen.jpg/960px-Mangosteen.jpg"
+    },
+    {
+      "id": "owoce_040",
+      "answer": "Durian",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/02/Durian.jpg/960px-Durian.jpg"
+    },
+    {
+      "id": "owoce_041",
+      "answer": "Dżakfrut",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Jackfruit.jpg/960px-Jackfruit.jpg"
+    },
+    {
+      "id": "owoce_042",
+      "answer": "Guawa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Guava.jpg/960px-Guava.jpg"
+    },
+    {
+      "id": "owoce_043",
+      "answer": "Kumkwat",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Kumquat.jpg"
+    },
+    {
+      "id": "owoce_044",
+      "answer": "Pigwa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Quince.jpg/960px-Quince.jpg"
+    },
+    {
+      "id": "owoce_045",
+      "answer": "Kaki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Fuyu_persimmon_fruits%2C_one_cut_open.jpg/960px-Fuyu_persimmon_fruits%2C_one_cut_open.jpg"
+    },
+    {
+      "id": "owoce_046",
+      "answer": "Żurawina",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Cranberries.jpg/960px-Cranberries.jpg"
+    },
+    {
+      "id": "owoce_047",
+      "answer": "Jagoda",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Bilberry.jpg/960px-Bilberry.jpg"
+    },
+    {
+      "id": "owoce_048",
+      "answer": "Morwa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/46/Morus_nigra_fruit.jpg/960px-Morus_nigra_fruit.jpg"
+    },
+    {
+      "id": "owoce_049",
+      "answer": "Aronia",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Chokeberries.jpg/960px-Chokeberries.jpg"
+    },
+    {
+      "id": "owoce_050",
+      "answer": "Rokitnik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Hippophae_rhamnoides.jpg/960px-Hippophae_rhamnoides.jpg"
+    },
+    {
+      "id": "owoce_051",
+      "answer": "Miechunka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Physalis_peruviana.jpg/960px-Physalis_peruviana.jpg"
+    },
+    {
+      "id": "owoce_052",
+      "answer": "Oliwka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Olives_in_bowl.jpg/960px-Olives_in_bowl.jpg"
+    },
+    {
+      "id": "owoce_053",
+      "answer": "Longan",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Longan.jpg/960px-Longan.jpg"
+    },
+    {
+      "id": "owoce_054",
+      "answer": "Opuncja",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/Prickly_pears.jpg/960px-Prickly_pears.jpg"
+    },
+    {
+      "id": "owoce_055",
+      "answer": "Poziomka",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Wild_strawberries.jpg"
+    },
+    {
+      "id": "owoce_056",
+      "answer": "Pomidor",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Tomato_je.jpg/960px-Tomato_je.jpg"
+    },
+    {
+      "id": "owoce_057",
+      "answer": "Ogórek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Cucumbers.jpg/960px-Cucumbers.jpg"
+    },
+    {
+      "id": "owoce_058",
+      "answer": "Marchew",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Vegetable-Carrot-Bundle-wStalks.jpg/960px-Vegetable-Carrot-Bundle-wStalks.jpg"
+    },
+    {
+      "id": "owoce_059",
+      "answer": "Ziemniak",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Patates.jpg/960px-Patates.jpg"
+    },
+    {
+      "id": "owoce_060",
+      "answer": "Cebula",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Onion.jpg/960px-Onion.jpg"
+    },
+    {
+      "id": "owoce_061",
+      "answer": "Czosnek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Garlic.jpg/960px-Garlic.jpg"
+    },
+    {
+      "id": "owoce_062",
+      "answer": "Papryka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Red_bell_pepper.jpg/960px-Red_bell_pepper.jpg"
+    },
+    {
+      "id": "owoce_063",
+      "answer": "Bakłażan",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Eggplant.jpg"
+    },
+    {
+      "id": "owoce_064",
+      "answer": "Cukinia",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Zucchini-Whole.jpg/960px-Zucchini-Whole.jpg"
+    },
+    {
+      "id": "owoce_065",
+      "answer": "Dynia",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Pumpkin.jpg/960px-Pumpkin.jpg"
+    },
+    {
+      "id": "owoce_066",
+      "answer": "Brokuł",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Liat_Portal_for_Foodie_Disorder_-_Fresh_Broccoli.jpg/960px-Liat_Portal_for_Foodie_Disorder_-_Fresh_Broccoli.jpg"
+    },
+    {
+      "id": "owoce_067",
+      "answer": "Kalafior",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Cauliflower.jpg"
+    },
+    {
+      "id": "owoce_068",
+      "answer": "Kapusta",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/70/Cabbage.jpg"
+    },
+    {
+      "id": "owoce_069",
+      "answer": "Kapusta pekińska",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Napa_cabbage.jpg"
+    },
+    {
+      "id": "owoce_070",
+      "answer": "Brukselka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Brussel_sprouts.jpg/960px-Brussel_sprouts.jpg"
+    },
+    {
+      "id": "owoce_071",
+      "answer": "Szpinak",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Spinach.jpg/960px-Spinach.jpg"
+    },
+    {
+      "id": "owoce_072",
+      "answer": "Sałata",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Lettuce.jpg/960px-Lettuce.jpg"
+    },
+    {
+      "id": "owoce_073",
+      "answer": "Burak",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Beets.jpg"
+    },
+    {
+      "id": "owoce_074",
+      "answer": "Rzodkiewka",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/03/Radish.jpg"
+    },
+    {
+      "id": "owoce_075",
+      "answer": "Seler",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/Celery_root.jpg/960px-Celery_root.jpg"
+    },
+    {
+      "id": "owoce_076",
+      "answer": "Por",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Leek.jpg/960px-Leek.jpg"
+    },
+    {
+      "id": "owoce_077",
+      "answer": "Kukurydza",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Corncobs.jpg/960px-Corncobs.jpg"
+    },
+    {
+      "id": "owoce_078",
+      "answer": "Groch",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Peas.jpg/960px-Peas.jpg"
+    },
+    {
+      "id": "owoce_079",
+      "answer": "Fasola",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Green_beans.jpg/960px-Green_beans.jpg"
+    },
+    {
+      "id": "owoce_080",
+      "answer": "Szparagi",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Asparagus.jpg"
+    },
+    {
+      "id": "owoce_081",
+      "answer": "Karczoch",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Artichoke.jpg/960px-Artichoke.jpg"
+    },
+    {
+      "id": "owoce_082",
+      "answer": "Batat",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Ipomoea_batatas_006.JPG/960px-Ipomoea_batatas_006.JPG"
+    },
+    {
+      "id": "owoce_083",
+      "answer": "Jarmuż",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Boerenkool.jpg/960px-Boerenkool.jpg"
+    },
+    {
+      "id": "owoce_084",
+      "answer": "Kalarepa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Kohlrabi.jpg/960px-Kohlrabi.jpg"
+    },
+    {
+      "id": "owoce_085",
+      "answer": "Rzepa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Turnip_2622027.jpg/960px-Turnip_2622027.jpg"
+    },
+    {
+      "id": "owoce_086",
+      "answer": "Pasternak",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Parsnip.jpg/960px-Parsnip.jpg"
+    },
+    {
+      "id": "owoce_087",
+      "answer": "Imbir",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Ginger_root.jpg/960px-Ginger_root.jpg"
+    },
+    {
+      "id": "owoce_088",
+      "answer": "Chrzan",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Horseradish_root.jpg/960px-Horseradish_root.jpg"
+    },
+    {
+      "id": "owoce_089",
+      "answer": "Fenkuł",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Fennel_bulb.jpg/960px-Fennel_bulb.jpg"
+    },
+    {
+      "id": "owoce_090",
+      "answer": "Chili",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Red_chili_pepper.jpg/960px-Red_chili_pepper.jpg"
+    },
+    {
+      "id": "owoce_091",
+      "answer": "Kabaczek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Courgette_Cucurbita_pepo.jpg/960px-Courgette_Cucurbita_pepo.jpg"
+    },
+    {
+      "id": "owoce_092",
+      "answer": "Patison",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Pattypan_squash.jpg/960px-Pattypan_squash.jpg"
+    },
+    {
+      "id": "owoce_093",
+      "answer": "Pietruszka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Parsley.jpg/960px-Parsley.jpg"
+    },
+    {
+      "id": "owoce_094",
+      "answer": "Rzodkiew",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Daikon.jpg/960px-Daikon.jpg"
+    },
+    {
+      "id": "owoce_095",
+      "answer": "Ciecierzyca",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Chickpea.jpg"
+    },
+    {
+      "id": "owoce_096",
+      "answer": "Soczewica",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Lens_culinaris_seeds.jpg/960px-Lens_culinaris_seeds.jpg"
+    },
+    {
+      "id": "owoce_097",
+      "answer": "Cykoria",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Endive_p1160063.jpg/960px-Endive_p1160063.jpg"
+    },
+    {
+      "id": "owoce_098",
+      "answer": "Rabarbar",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Rhubarb.jpg"
+    },
+    {
+      "id": "owoce_099",
+      "answer": "Boćwina",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Chard_%28Beta_vulgaris_var_cicla%29.jpg/960px-Chard_%28Beta_vulgaris_var_cicla%29.jpg"
+    },
+    {
+      "id": "owoce_100",
+      "answer": "Topinambur",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/07/Helianthus_tuberosus_tubers.jpg"
+    }
+  ]
+}
