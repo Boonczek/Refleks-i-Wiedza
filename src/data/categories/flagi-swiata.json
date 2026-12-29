@@ -1,0 +1,33 @@
+{
+  "id": "flagi-swiata",
+  "name": "Flagi świata",
+  "icon": "Flag",
+  "description": "Rozpoznaj państwo po fladze.",
+  "items": [
+    { "id": "flag-pl", "answer": "Polska", "image": "https://flagcdn.com/w640/pl.png" },
+    { "id": "flag-de", "answer": "Niemcy", "image": "https://flagcdn.com/w640/de.png" },
+    { "id": "flag-fr", "answer": "Francja", "image": "https://flagcdn.com/w640/fr.png" },
+    { "id": "flag-it", "answer": "Włochy", "image": "https://flagcdn.com/w640/it.png" },
+    { "id": "flag-es", "answer": "Hiszpania", "image": "https://flagcdn.com/w640/es.png" },
+    { "id": "flag-gb", "answer": "Wielka Brytania", "image": "https://flagcdn.com/w640/gb.png" },
+    { "id": "flag-us", "answer": "Stany Zjednoczone", "image": "https://flagcdn.com/w640/us.png" },
+    { "id": "flag-jp", "answer": "Japonia", "image": "https://flagcdn.com/w640/jp.png" },
+    { "id": "flag-br", "answer": "Brazylia", "image": "https://flagcdn.com/w640/br.png" },
+    { "id": "flag-ca", "answer": "Kanada", "image": "https://flagcdn.com/w640/ca.png" },
+    { "id": "flag-au", "answer": "Australia", "image": "https://flagcdn.com/w640/au.png" },
+    { "id": "flag-mx", "answer": "Meksyk", "image": "https://flagcdn.com/w640/mx.png" },
+    { "id": "flag-in", "answer": "Indie", "image": "https://flagcdn.com/w640/in.png" },
+    { "id": "flag-cn", "answer": "Chiny", "image": "https://flagcdn.com/w640/cn.png" },
+    { "id": "flag-kr", "answer": "Korea Południowa", "image": "https://flagcdn.com/w640/kr.png" },
+    { "id": "flag-se", "answer": "Szwecja", "image": "https://flagcdn.com/w640/se.png" },
+    { "id": "flag-no", "answer": "Norwegia", "image": "https://flagcdn.com/w640/no.png" },
+    { "id": "flag-nl", "answer": "Holandia", "image": "https://flagcdn.com/w640/nl.png" },
+    { "id": "flag-be", "answer": "Belgia", "image": "https://flagcdn.com/w640/be.png" },
+    { "id": "flag-ch", "answer": "Szwajcaria", "image": "https://flagcdn.com/w640/ch.png" },
+    { "id": "flag-at", "answer": "Austria", "image": "https://flagcdn.com/w640/at.png" },
+    { "id": "flag-pt", "answer": "Portugalia", "image": "https://flagcdn.com/w640/pt.png" },
+    { "id": "flag-gr", "answer": "Grecja", "image": "https://flagcdn.com/w640/gr.png" },
+    { "id": "flag-tr", "answer": "Turcja", "image": "https://flagcdn.com/w640/tr.png" },
+    { "id": "flag-ua", "answer": "Ukraina", "image": "https://flagcdn.com/w640/ua.png" }
+  ]
+}

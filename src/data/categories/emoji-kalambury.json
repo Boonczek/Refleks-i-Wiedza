@@ -1,0 +1,33 @@
+{
+  "id": "emoji-kalambury",
+  "name": "Emoji kalambury",
+  "icon": "Smile",
+  "description": "Odgadnij hasło na podstawie emotki.",
+  "items": [
+    { "id": "emoji-01", "answer": "Pizza", "image": "🍕" },
+    { "id": "emoji-02", "answer": "Gitara", "image": "🎸" },
+    { "id": "emoji-03", "answer": "Rakieta", "image": "🚀" },
+    { "id": "emoji-04", "answer": "Pies", "image": "🐶" },
+    { "id": "emoji-05", "answer": "Tęcza", "image": "🌈" },
+    { "id": "emoji-06", "answer": "Piłka nożna", "image": "⚽" },
+    { "id": "emoji-07", "answer": "Tort", "image": "🎂" },
+    { "id": "emoji-08", "answer": "Książka", "image": "📚" },
+    { "id": "emoji-09", "answer": "Samolot", "image": "✈️" },
+    { "id": "emoji-10", "answer": "Lody", "image": "🍦" },
+    { "id": "emoji-11", "answer": "Dynia", "image": "🎃" },
+    { "id": "emoji-12", "answer": "Rower", "image": "🚲" },
+    { "id": "emoji-13", "answer": "Pianino", "image": "🎹" },
+    { "id": "emoji-14", "answer": "Księżyc", "image": "🌙" },
+    { "id": "emoji-15", "answer": "Ogień", "image": "🔥" },
+    { "id": "emoji-16", "answer": "Prezent", "image": "🎁" },
+    { "id": "emoji-17", "answer": "Dom", "image": "🏠" },
+    { "id": "emoji-18", "answer": "Kot", "image": "🐱" },
+    { "id": "emoji-19", "answer": "Jabłko", "image": "🍎" },
+    { "id": "emoji-20", "answer": "Gwiazda", "image": "⭐" },
+    { "id": "emoji-21", "answer": "Samochód", "image": "🚗" },
+    { "id": "emoji-22", "answer": "Korona", "image": "👑" },
+    { "id": "emoji-23", "answer": "Ser", "image": "🧀" },
+    { "id": "emoji-24", "answer": "Fala", "image": "🌊" },
+    { "id": "emoji-25", "answer": "Tarcza", "image": "🎯" }
+  ]
+}
