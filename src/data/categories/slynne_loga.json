@@ -1,0 +1,509 @@
+{
+  "id": "slynne-loga",
+  "name": "Słynne loga",
+  "icon": "BadgeCheck",
+  "kind": "image",
+  "description": "Rozpoznaj markę po samym znaku graficznym (fast food, aplikacje, ubrania, napoje).",
+  "items": [
+    {
+      "id": "logo_001",
+      "answer": "McDonald's",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mcdonalds.svg"
+    },
+    {
+      "id": "logo_002",
+      "answer": "Burger King",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/burgerking.svg"
+    },
+    {
+      "id": "logo_003",
+      "answer": "KFC",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/kfc.svg"
+    },
+    {
+      "id": "logo_004",
+      "answer": "Starbucks",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/starbucks.svg"
+    },
+    {
+      "id": "logo_005",
+      "answer": "Taco Bell",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/tacobell.svg"
+    },
+    {
+      "id": "logo_006",
+      "answer": "Coca-Cola",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/cocacola.svg"
+    },
+    {
+      "id": "logo_007",
+      "answer": "Red Bull",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/redbull.svg"
+    },
+    {
+      "id": "logo_008",
+      "answer": "Nike",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/nike.svg"
+    },
+    {
+      "id": "logo_009",
+      "answer": "Adidas",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/adidas.svg"
+    },
+    {
+      "id": "logo_010",
+      "answer": "Puma",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/puma.svg"
+    },
+    {
+      "id": "logo_011",
+      "answer": "Reebok",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/reebok.svg"
+    },
+    {
+      "id": "logo_012",
+      "answer": "Under Armour",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/underarmour.svg"
+    },
+    {
+      "id": "logo_013",
+      "answer": "The North Face",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/thenorthface.svg"
+    },
+    {
+      "id": "logo_014",
+      "answer": "Uniqlo",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/uniqlo.svg"
+    },
+    {
+      "id": "logo_015",
+      "answer": "Zara",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/zara.svg"
+    },
+    {
+      "id": "logo_016",
+      "answer": "H&M",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/handm.svg"
+    },
+    {
+      "id": "logo_017",
+      "answer": "New Balance",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/newbalance.svg"
+    },
+    {
+      "id": "logo_018",
+      "answer": "Fila",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/fila.svg"
+    },
+    {
+      "id": "logo_019",
+      "answer": "Apple",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/apple.svg"
+    },
+    {
+      "id": "logo_020",
+      "answer": "Google",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/google.svg"
+    },
+    {
+      "id": "logo_021",
+      "answer": "Google Chrome",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/googlechrome.svg"
+    },
+    {
+      "id": "logo_022",
+      "answer": "Meta",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/meta.svg"
+    },
+    {
+      "id": "logo_023",
+      "answer": "Instagram",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/instagram.svg"
+    },
+    {
+      "id": "logo_024",
+      "answer": "Facebook",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/facebook.svg"
+    },
+    {
+      "id": "logo_025",
+      "answer": "YouTube",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/youtube.svg"
+    },
+    {
+      "id": "logo_026",
+      "answer": "TikTok",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/tiktok.svg"
+    },
+    {
+      "id": "logo_027",
+      "answer": "WhatsApp",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/whatsapp.svg"
+    },
+    {
+      "id": "logo_028",
+      "answer": "Telegram",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/telegram.svg"
+    },
+    {
+      "id": "logo_029",
+      "answer": "Snapchat",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/snapchat.svg"
+    },
+    {
+      "id": "logo_030",
+      "answer": "Spotify",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/spotify.svg"
+    },
+    {
+      "id": "logo_031",
+      "answer": "Netflix",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/netflix.svg"
+    },
+    {
+      "id": "logo_032",
+      "answer": "Discord",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/discord.svg"
+    },
+    {
+      "id": "logo_033",
+      "answer": "Twitch",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/twitch.svg"
+    },
+    {
+      "id": "logo_034",
+      "answer": "Reddit",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/reddit.svg"
+    },
+    {
+      "id": "logo_035",
+      "answer": "Pinterest",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/pinterest.svg"
+    },
+    {
+      "id": "logo_036",
+      "answer": "Uber",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/uber.svg"
+    },
+    {
+      "id": "logo_037",
+      "answer": "Uber Eats",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/ubereats.svg"
+    },
+    {
+      "id": "logo_038",
+      "answer": "Airbnb",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/airbnb.svg"
+    },
+    {
+      "id": "logo_039",
+      "answer": "PayPal",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/paypal.svg"
+    },
+    {
+      "id": "logo_040",
+      "answer": "Visa",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/visa.svg"
+    },
+    {
+      "id": "logo_041",
+      "answer": "Mastercard",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/mastercard.svg"
+    },
+    {
+      "id": "logo_042",
+      "answer": "American Express",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/americanexpress.svg"
+    },
+    {
+      "id": "logo_043",
+      "answer": "Samsung",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/samsung.svg"
+    },
+    {
+      "id": "logo_044",
+      "answer": "PlayStation",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/playstation.svg"
+    },
+    {
+      "id": "logo_045",
+      "answer": "Steam",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/steam.svg"
+    },
+    {
+      "id": "logo_046",
+      "answer": "Epic Games",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/epicgames.svg"
+    },
+    {
+      "id": "logo_047",
+      "answer": "Roblox",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/roblox.svg"
+    },
+    {
+      "id": "logo_048",
+      "answer": "EA",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/ea.svg"
+    },
+    {
+      "id": "logo_049",
+      "answer": "Ubisoft",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/ubisoft.svg"
+    },
+    {
+      "id": "logo_050",
+      "answer": "Riot Games",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/riotgames.svg"
+    },
+    {
+      "id": "logo_051",
+      "answer": "Intel",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/intel.svg"
+    },
+    {
+      "id": "logo_052",
+      "answer": "NVIDIA",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/nvidia.svg"
+    },
+    {
+      "id": "logo_053",
+      "answer": "AMD",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/amd.svg"
+    },
+    {
+      "id": "logo_054",
+      "answer": "Huawei",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/huawei.svg"
+    },
+    {
+      "id": "logo_055",
+      "answer": "Xiaomi",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/xiaomi.svg"
+    },
+    {
+      "id": "logo_056",
+      "answer": "Apple Music",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/applemusic.svg"
+    },
+    {
+      "id": "logo_057",
+      "answer": "Zoom",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/zoom.svg"
+    },
+    {
+      "id": "logo_058",
+      "answer": "Dropbox",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/dropbox.svg"
+    },
+    {
+      "id": "logo_059",
+      "answer": "Shopify",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/shopify.svg"
+    },
+    {
+      "id": "logo_060",
+      "answer": "eBay",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/ebay.svg"
+    },
+    {
+      "id": "logo_061",
+      "answer": "AliExpress",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/aliexpress.svg"
+    },
+    {
+      "id": "logo_062",
+      "answer": "Stripe",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/stripe.svg"
+    },
+    {
+      "id": "logo_063",
+      "answer": "Revolut",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/revolut.svg"
+    },
+    {
+      "id": "logo_064",
+      "answer": "Wise",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/wise.svg"
+    },
+    {
+      "id": "logo_065",
+      "answer": "Tesla",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/tesla.svg"
+    },
+    {
+      "id": "logo_066",
+      "answer": "BMW",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/bmw.svg"
+    },
+    {
+      "id": "logo_067",
+      "answer": "Audi",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/audi.svg"
+    },
+    {
+      "id": "logo_068",
+      "answer": "Volkswagen",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/volkswagen.svg"
+    },
+    {
+      "id": "logo_069",
+      "answer": "Toyota",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/toyota.svg"
+    },
+    {
+      "id": "logo_070",
+      "answer": "Honda",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/honda.svg"
+    },
+    {
+      "id": "logo_071",
+      "answer": "Ferrari",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/ferrari.svg"
+    },
+    {
+      "id": "logo_072",
+      "answer": "Porsche",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/porsche.svg"
+    },
+    {
+      "id": "logo_073",
+      "answer": "Ford",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/ford.svg"
+    },
+    {
+      "id": "logo_074",
+      "answer": "Chevrolet",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/chevrolet.svg"
+    },
+    {
+      "id": "logo_075",
+      "answer": "IKEA",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/ikea.svg"
+    },
+    {
+      "id": "logo_076",
+      "answer": "Lidl",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/lidl.svg"
+    },
+    {
+      "id": "logo_077",
+      "answer": "Carrefour",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/carrefour.svg"
+    },
+    {
+      "id": "logo_078",
+      "answer": "Target",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/target.svg"
+    },
+    {
+      "id": "logo_079",
+      "answer": "Tesco",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/tesco.svg"
+    },
+    {
+      "id": "logo_080",
+      "answer": "Shell",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/shell.svg"
+    },
+    {
+      "id": "logo_081",
+      "answer": "Allegro",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/allegro.svg"
+    },
+    {
+      "id": "logo_082",
+      "answer": "Żabka",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/zabka.svg"
+    },
+    {
+      "id": "logo_083",
+      "answer": "LOT",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/lotpolishairlines.svg"
+    },
+    {
+      "id": "logo_084",
+      "answer": "Orange",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/orange.svg"
+    },
+    {
+      "id": "logo_085",
+      "answer": "Rossmann",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/rossmann.svg"
+    },
+    {
+      "id": "logo_086",
+      "answer": "CD Projekt",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/cdprojekt.svg"
+    },
+    {
+      "id": "logo_087",
+      "answer": "HBO",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hbo.svg"
+    },
+    {
+      "id": "logo_088",
+      "answer": "CNN",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/cnn.svg"
+    },
+    {
+      "id": "logo_089",
+      "answer": "NBA",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/nba.svg"
+    },
+    {
+      "id": "logo_090",
+      "answer": "FIFA",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/fifa.svg"
+    },
+    {
+      "id": "logo_091",
+      "answer": "Booking.com",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/bookingdotcom.svg"
+    },
+    {
+      "id": "logo_092",
+      "answer": "Ryanair",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/ryanair.svg"
+    },
+    {
+      "id": "logo_093",
+      "answer": "Lufthansa",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/lufthansa.svg"
+    },
+    {
+      "id": "logo_094",
+      "answer": "Emirates",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/emirates.svg"
+    },
+    {
+      "id": "logo_095",
+      "answer": "HP",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/hp.svg"
+    },
+    {
+      "id": "logo_096",
+      "answer": "Dell",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/dell.svg"
+    },
+    {
+      "id": "logo_097",
+      "answer": "Lenovo",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/lenovo.svg"
+    },
+    {
+      "id": "logo_098",
+      "answer": "ASUS",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/asus.svg"
+    },
+    {
+      "id": "logo_099",
+      "answer": "LG",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/lg.svg"
+    },
+    {
+      "id": "logo_100",
+      "answer": "Bosch",
+      "image": "https://cdn.jsdelivr.net/npm/simple-icons@16.42.0/icons/bosch.svg"
+    }
+  ]
+}
