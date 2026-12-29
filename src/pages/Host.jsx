@@ -29,6 +29,8 @@ import {
   applyTimeout,
   applyUndo,
   formatClock,
+  getCountdownLabel,
+  isCountdownActive,
 } from '../lib/game.js'
 import { ensureRoom, isValidRoomCode, updateRoom } from '../services/syncService.js'
 
@@ -178,11 +180,19 @@ function ClockCard({ name, score, time, active, paused }) {
   )
 }
 
-function HostPlay({ room, code, times }) {
+function isTypingTarget(target) {
+  if (!target) return false
+  const tag = target.tagName
+  return tag === 'INPUT' || tag === 'TEXTAREA' || target.isContentEditable
+}
+
+function HostPlay({ room, code, times, now }) {
   const [locked, setLocked] = useState(false)
   const prompt = room.currentPrompt
   const category = getCategory(room.categoryId)
   const paused = room.phase === 'paused'
+  const countingDown = isCountdownActive(room, now)
+  const countdown = getCountdownLabel(room, now)
   const canUndo = (room.history ?? []).length > 0
 
   function lockFor(ms) {
@@ -192,6 +202,7 @@ function HostPlay({ room, code, times }) {
 
   function run(action) {
     if (locked && action !== 'undo' && action !== 'pause' && action !== 'resume') return
+    if (countingDown && (action === 'correct' || action === 'pass')) return
     updateRoom(code, (prev) => {
       if (action === 'correct') return applyCorrect(prev)
       if (action === 'pass') return applyPass(prev)
@@ -204,8 +215,36 @@ function HostPlay({ room, code, times }) {
     else if (action === 'correct') lockFor(250)
   }
 
+  useEffect(() => {
+    function onKeyDown(event) {
+      if (isTypingTarget(event.target)) return
+      if (event.repeat) return
+
+      if (event.code === 'Space' || event.key === 'ArrowUp') {
+        event.preventDefault()
+        if (!paused) run('correct')
+        return
+      }
+      if (event.key === 'p' || event.key === 'P' || event.key === 'ArrowDown') {
+        event.preventDefault()
+        if (!paused) run('pass')
+        return
+      }
+      if (event.key === 'Escape') {
+        event.preventDefault()
+        run(paused ? 'resume' : 'pause')
+      }
+    }
+
+    window.addEventListener('keydown', onKeyDown)
+    return () => window.removeEventListener('keydown', onKeyDown)
+  })
+
   return (
     <div className="flex flex-1 flex-col gap-3 px-4 pb-5 pt-3">
+      {countdown ? (
+        <p className="rounded-2xl bg-gold/15 px-3 py-2 text-center font-display text-4xl text-gold">{countdown}</p>
+      ) : null}
       <div className="flex items-center justify-between text-sm text-white/50">
         <span>Pokój {code}</span>
         <span>{category?.name}</span>
@@ -243,7 +282,7 @@ function HostPlay({ room, code, times }) {
 
       <button
         type="button"
-        disabled={paused || locked}
+        disabled={paused || locked || countingDown}
         onClick={() => run('correct')}
         className="flex min-h-24 items-center justify-center gap-3 rounded-3xl bg-emerald-500 text-4xl font-black text-white disabled:opacity-40"
       >
@@ -253,7 +292,7 @@ function HostPlay({ room, code, times }) {
 
       <button
         type="button"
-        disabled={paused || locked}
+        disabled={paused || locked || countingDown}
         onClick={() => run('pass')}
         className="flex min-h-16 items-center justify-center gap-2 rounded-3xl bg-orange-400 text-2xl font-black text-stage disabled:opacity-40"
       >
@@ -322,7 +361,7 @@ export default function Host() {
   const { kod } = useParams()
   const valid = isValidRoomCode(kod)
   const { room, ready } = useRoom(valid ? kod : null)
-  const { times } = useLiveTimes(room)
+  const { now, times } = useLiveTimes(room)
 
   useEffect(() => {
     if (valid) ensureRoom(kod)
@@ -339,10 +378,11 @@ export default function Host() {
 
   useEffect(() => {
     if (!room || room.phase !== 'playing') return
+    if (isCountdownActive(room, now)) return
     if (times[room.activePlayerIndex] <= 0) {
       updateRoom(kod, (prev) => applyTimeout(prev))
     }
-  }, [kod, room, times])
+  }, [kod, room, times, now])
 
   const title = useMemo(() => {
     if (!valid) return 'Nieprawidłowy kod'
@@ -366,8 +406,8 @@ export default function Host() {
   return (
     <main className="mx-auto flex min-h-dvh w-full max-w-md flex-col bg-stage text-white">
       <header className="flex items-center justify-between px-4 pt-4">
-        <Link to="/" className="font-display text-3xl text-gold">
-          PartyShow
+        <Link to="/" className="font-display text-2xl leading-none text-gold sm:text-3xl">
+          Domówka Show
         </Link>
         <span className="text-sm text-white/45">{title}</span>
       </header>
@@ -379,7 +419,7 @@ export default function Host() {
       ) : room.phase === 'finished' ? (
         <HostFinished room={room} code={kod} />
       ) : (
-        <HostPlay room={room} code={kod} times={times} />
+        <HostPlay room={room} code={kod} times={times} now={now} />
       )}
     </main>
   )

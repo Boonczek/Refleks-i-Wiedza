@@ -5,11 +5,12 @@ const HISTORY_LIMIT = 30
 export const TIMER_OPTIONS = [30, 45, 60]
 export const DEFAULT_PASS_PENALTY = 3
 export const REVEAL_MS = 2500
+export const COUNTDOWN_MS = 4000
 
 export function getLiveTimes(room, now = Date.now()) {
   if (!room?.players) return [0, 0]
   const times = room.players.map((player) => Number(player.timeLeft) || 0)
-  if (room.phase === 'playing' && room.turnStartedAt) {
+  if (room.phase === 'playing' && room.turnStartedAt && now >= room.turnStartedAt) {
     const elapsed = Math.max(0, (now - room.turnStartedAt) / 1000)
     const index = room.activePlayerIndex ?? 0
     times[index] = Math.max(0, times[index] - elapsed)
@@ -108,7 +109,7 @@ export function applyStart(room, now = Date.now()) {
     passPenalty: room.passPenalty || DEFAULT_PASS_PENALTY,
     currentPrompt: prompt,
     activePlayerIndex: 0,
-    turnStartedAt: now,
+    turnStartedAt: now + COUNTDOWN_MS,
     reveal: null,
     winnerIndex: null,
     history: [],
@@ -122,6 +123,7 @@ export function applyStart(room, now = Date.now()) {
 
 export function applyCorrect(room, now = Date.now()) {
   if (room.phase !== 'playing' || !room.currentPrompt) return room
+  if (isCountdownActive(room, now)) return room
   const frozen = freezeRoom(room, now)
   const times = frozen.players.map((player) => player.timeLeft)
   if (times[frozen.activePlayerIndex] <= 0) {
@@ -149,6 +151,7 @@ export function applyCorrect(room, now = Date.now()) {
 
 export function applyPass(room, now = Date.now()) {
   if (room.phase !== 'playing' || !room.currentPrompt) return room
+  if (isCountdownActive(room, now)) return room
   const frozen = freezeRoom(room, now)
   const index = frozen.activePlayerIndex
   const penalty = frozen.passPenalty || DEFAULT_PASS_PENALTY
@@ -270,4 +273,17 @@ export function applyPlayAgain(room) {
 
 export function isRevealActive(room, now = Date.now()) {
   return Boolean(room?.reveal?.until && now < room.reveal.until)
+}
+
+export function isCountdownActive(room, now = Date.now()) {
+  return Boolean(room?.phase === 'playing' && room.turnStartedAt && now < room.turnStartedAt)
+}
+
+export function getCountdownLabel(room, now = Date.now()) {
+  if (!isCountdownActive(room, now)) return null
+  const remaining = room.turnStartedAt - now
+  if (remaining > 3000) return '3'
+  if (remaining > 2000) return '2'
+  if (remaining > 1000) return '1'
+  return 'START!'
 }

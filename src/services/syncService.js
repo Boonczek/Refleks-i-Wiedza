@@ -1,5 +1,5 @@
 /**
- * PartyShow sync service — public API
+ * Domówka Show sync service — public API
  *
  * Callers (React pages, hooks) must use only these functions. Internals today
  * are BroadcastChannel + localStorage so two tabs on the same origin can play.

@@ -38,7 +38,7 @@ export default function Home() {
             <Sparkles size={16} />
             Gra imprezowa na czas
           </div>
-          <h1 className="font-display text-7xl leading-none text-gold sm:text-8xl">PartyShow</h1>
+          <h1 className="font-display text-6xl leading-none text-gold sm:text-7xl">Domówka Show</h1>
           <p className="mt-3 text-base text-white/70">
             Pojedynki na czas. Jeden telefon prowadzi, telewizor pokazuje hasła.
           </p>
