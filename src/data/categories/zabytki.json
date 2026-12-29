@@ -1,0 +1,359 @@
+{
+  "id": "zabytki",
+  "name": "Budowle i zabytki",
+  "icon": "Landmark",
+  "kind": "image",
+  "description": "Rozpoznaj słynną budowlę ze świata lub Polski .",
+  "items": [
+    {
+      "id": "zabytek_001",
+      "answer": "Koloseum (Rzym/Włochy)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Colosseo_2020.jpg/960px-Colosseo_2020.jpg"
+    },
+    {
+      "id": "zabytek_002",
+      "answer": "Tadź Mahal (Agra/Indie)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/960px-Taj_Mahal_%28Edited%29.jpeg"
+    },
+    {
+      "id": "zabytek_003",
+      "answer": "Wieża Eiffla (Paryż/Francja)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg/960px-Tour_Eiffel_Wikimedia_Commons_%28cropped%29.jpg"
+    },
+    {
+      "id": "zabytek_004",
+      "answer": "Statua Wolności (Nowy Jork/USA)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Front_view_of_Statue_of_Liberty_%28cropped%29.jpg/960px-Front_view_of_Statue_of_Liberty_%28cropped%29.jpg"
+    },
+    {
+      "id": "zabytek_005",
+      "answer": "Big Ben (Londyn/Wielka Brytania)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg/960px-Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg"
+    },
+    {
+      "id": "zabytek_006",
+      "answer": "Opera w Sydney (Sydney/Australia)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/960px-Sydney_opera_house_side_view.jpg"
+    },
+    {
+      "id": "zabytek_007",
+      "answer": "Wielki Mur Chiński (Chiny)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/960px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg"
+    },
+    {
+      "id": "zabytek_008",
+      "answer": "Machu Picchu (Peru)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/960px-Machu_Picchu%2C_2023_%28012%29.jpg"
+    },
+    {
+      "id": "zabytek_009",
+      "answer": "Piramida Cheopsa (Giza/Egipt)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg/960px-Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg"
+    },
+    {
+      "id": "zabytek_010",
+      "answer": "Akropol (Ateny/Grecja)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg/960px-1029_Acropolis_of_Athens_in_Greece_at_night_Photo_by_Giles_Laurent.jpg"
+    },
+    {
+      "id": "zabytek_011",
+      "answer": "Sagrada Família (Barcelona/Hiszpania)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg/960px-Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg"
+    },
+    {
+      "id": "zabytek_012",
+      "answer": "Krzywa Wieża w Pizie (Piza/Włochy)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Italy_-_Pisa_-_Leaning_Tower.jpg/960px-Italy_-_Pisa_-_Leaning_Tower.jpg"
+    },
+    {
+      "id": "zabytek_013",
+      "answer": "Tower Bridge (Londyn/Wielka Brytania)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Tower_Bridge_at_Dawn.jpg/960px-Tower_Bridge_at_Dawn.jpg"
+    },
+    {
+      "id": "zabytek_014",
+      "answer": "Luwr (Paryż/Francja)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Louvre_Museum_Wikimedia_Commons.jpg/960px-Louvre_Museum_Wikimedia_Commons.jpg"
+    },
+    {
+      "id": "zabytek_015",
+      "answer": "Bazylika św. Piotra (Watykan)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/960px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
+    },
+    {
+      "id": "zabytek_016",
+      "answer": "Chrystus Odkupiciel (Rio de Janeiro/Brazylia)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Christ_the_Redeemer_-_Cristo_Redentor.jpg/960px-Christ_the_Redeemer_-_Cristo_Redentor.jpg"
+    },
+    {
+      "id": "zabytek_017",
+      "answer": "Petra (Jordania)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Petra_Jordan_BW_21.JPG/960px-Petra_Jordan_BW_21.JPG"
+    },
+    {
+      "id": "zabytek_018",
+      "answer": "Angkor Wat (Kambodża)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/960px-Angkor_Wat.jpg"
+    },
+    {
+      "id": "zabytek_019",
+      "answer": "Burdż Chalifa (Dubaj/ZEA)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg/960px-Burj_Khalifa_%28worlds_tallest_building%29_and_the_Dubai_skyline_%2825781049892%29.jpg"
+    },
+    {
+      "id": "zabytek_020",
+      "answer": "Most Golden Gate (San Francisco/USA)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Golden_Gate_Bridge_as_seen_from_Battery_East.jpg/960px-Golden_Gate_Bridge_as_seen_from_Battery_East.jpg"
+    },
+    {
+      "id": "zabytek_021",
+      "answer": "Empire State Building (Nowy Jork/USA)",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Empire_State_Building_%28aerial_view%29.jpg"
+    },
+    {
+      "id": "zabytek_022",
+      "answer": "Biały Dom (Waszyngton/USA)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/WhiteHouseSouthFacade.JPG/960px-WhiteHouseSouthFacade.JPG"
+    },
+    {
+      "id": "zabytek_023",
+      "answer": "Sobór Wasyla Błogosławionego (Moskwa/Rosja)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/18/Saint_Basil%27s_Cathedral_in_Moscow.jpg/960px-Saint_Basil%27s_Cathedral_in_Moscow.jpg"
+    },
+    {
+      "id": "zabytek_024",
+      "answer": "Brama Brandenburska (Berlin/Niemcy)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Brandenburger_Tor_abends.jpg/960px-Brandenburger_Tor_abends.jpg"
+    },
+    {
+      "id": "zabytek_025",
+      "answer": "Zamek Neuschwanstein (Niemcy)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Schloss_Neuschwanstein_%2845_mm%29.jpg/960px-Schloss_Neuschwanstein_%2845_mm%29.jpg"
+    },
+    {
+      "id": "zabytek_026",
+      "answer": "Stonehenge (Wielka Brytania)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Stonehenge2007_07_30.jpg/960px-Stonehenge2007_07_30.jpg"
+    },
+    {
+      "id": "zabytek_027",
+      "answer": "Mont Saint-Michel (Francja)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/960px-Mont-Saint-Michel_vu_du_ciel.jpg"
+    },
+    {
+      "id": "zabytek_028",
+      "answer": "Alhambra (Grenada/Hiszpania)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/960px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg"
+    },
+    {
+      "id": "zabytek_029",
+      "answer": "Hagia Sophia (Stambuł/Turcja)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Hagia_Sophia_%28228968325%29.jpeg/960px-Hagia_Sophia_%28228968325%29.jpeg"
+    },
+    {
+      "id": "zabytek_030",
+      "answer": "Pałac Buckingham (Londyn/Wielka Brytania)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg/960px-Buckingham_Palace_London_Morning_2020_01_%28cropped%29.jpg"
+    },
+    {
+      "id": "zabytek_031",
+      "answer": "Łuk Triumfalny (Paryż/Francja)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg/960px-Arc_de_Triomphe_-_Ao%C3%BBt_2026.jpg"
+    },
+    {
+      "id": "zabytek_032",
+      "answer": "Katedra Notre-Dame (Paryż/Francja)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Notre-Dame_de_Paris%2C_4_October_2017.jpg/960px-Notre-Dame_de_Paris%2C_4_October_2017.jpg"
+    },
+    {
+      "id": "zabytek_033",
+      "answer": "Pałac w Wersalu (Francja)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b2/Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg/960px-Versailles_Palace_%28FRA%29_%E2%80%93_Equestrian_Olympic_Venue.jpg"
+    },
+    {
+      "id": "zabytek_034",
+      "answer": "Moai (Wyspa Wielkanocna/Chile)",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/AhuTongariki.JPG"
+    },
+    {
+      "id": "zabytek_035",
+      "answer": "Chichen Itza (Meksyk)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/960px-Chichen_Itza_3.jpg"
+    },
+    {
+      "id": "zabytek_036",
+      "answer": "Wielki Sfinks (Giza/Egipt)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Sphinx_with_the_third_pyramid.jpg/960px-Sphinx_with_the_third_pyramid.jpg"
+    },
+    {
+      "id": "zabytek_037",
+      "answer": "Wieże Petronas (Kuala Lumpur/Malezja)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Petronas_Panorama_II.jpg/960px-Petronas_Panorama_II.jpg"
+    },
+    {
+      "id": "zabytek_038",
+      "answer": "Wieża Tokijska (Tokio/Japonia)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tokyo_Tower_2023.jpg/960px-Tokyo_Tower_2023.jpg"
+    },
+    {
+      "id": "zabytek_039",
+      "answer": "Zamek Himeji (Himeji/Japonia)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Himeji_castle_in_may_2015.jpg/960px-Himeji_castle_in_may_2015.jpg"
+    },
+    {
+      "id": "zabytek_040",
+      "answer": "Wieża CN (Toronto/Kanada)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Toronto_-_ON_-_Toronto_Harbourfront7.jpg/960px-Toronto_-_ON_-_Toronto_Harbourfront7.jpg"
+    },
+    {
+      "id": "zabytek_041",
+      "answer": "Most Karola (Praga/Czechy)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg/960px-Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg"
+    },
+    {
+      "id": "zabytek_042",
+      "answer": "Parlament w Budapeszcie (Budapeszt/Węgry)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg/960px-Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg"
+    },
+    {
+      "id": "zabytek_043",
+      "answer": "Atomium (Bruksela/Belgia)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg/960px-The_Atomium_during_civil_twilight_%28DSCF1135%29.jpg"
+    },
+    {
+      "id": "zabytek_044",
+      "answer": "Pałac Dożów (Wenecja/Włochy)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/%28Venice%29_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg/960px-%28Venice%29_Doge%27s_Palace_and_campanile_of_St._Mark%27s_Basilica_facing_the_sea.jpg"
+    },
+    {
+      "id": "zabytek_045",
+      "answer": "Zakazane Miasto (Pekin/Chiny)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/The_Forbidden_City_-_View_from_Coal_Hill.jpg/960px-The_Forbidden_City_-_View_from_Coal_Hill.jpg"
+    },
+    {
+      "id": "zabytek_046",
+      "answer": "Świątynia Nieba (Pekin/Chiny)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/Temple_of_Heaven_20160323_01.jpg/960px-Temple_of_Heaven_20160323_01.jpg"
+    },
+    {
+      "id": "zabytek_047",
+      "answer": "Pałac Potala (Lhasa/Chiny)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Potala.jpg/960px-Potala.jpg"
+    },
+    {
+      "id": "zabytek_048",
+      "answer": "Kopuła na Skale (Jerozolima)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Jerusalem_DomeoftheRock_J65_%28cropped%29.JPG/960px-Jerusalem_DomeoftheRock_J65_%28cropped%29.JPG"
+    },
+    {
+      "id": "zabytek_049",
+      "answer": "Burdż al-Arab (Dubaj/ZEA)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Burj_Al_Arab%2C_Dubai.jpg/960px-Burj_Al_Arab%2C_Dubai.jpg"
+    },
+    {
+      "id": "zabytek_050",
+      "answer": "Space Needle (Seattle/USA)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Space_Needle_2011-07-04.jpg/960px-Space_Needle_2011-07-04.jpg"
+    },
+    {
+      "id": "zabytek_051",
+      "answer": "Spodek (Katowice/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/At_Katowice_2024_430_-_Spodek.jpg/960px-At_Katowice_2024_430_-_Spodek.jpg"
+    },
+    {
+      "id": "zabytek_052",
+      "answer": "Zamek w Malborku (Malbork/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Zesp%C3%B3%C5%82_Zamku_Krzy%C5%BCackiego_MALBORK_01.jpg/960px-Zesp%C3%B3%C5%82_Zamku_Krzy%C5%BCackiego_MALBORK_01.jpg"
+    },
+    {
+      "id": "zabytek_053",
+      "answer": "Zamek Królewski na Wawelu (Kraków/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Wawel_%284%29.jpg/960px-Wawel_%284%29.jpg"
+    },
+    {
+      "id": "zabytek_054",
+      "answer": "Pałac Kultury i Nauki (Warszawa/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Pa%C5%82ac_Kultury_i_Nauki_2019.jpg/960px-Pa%C5%82ac_Kultury_i_Nauki_2019.jpg"
+    },
+    {
+      "id": "zabytek_055",
+      "answer": "Sukiennice (Kraków/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/20200516_Sukiennice_w_Krakowie_0909_9963.jpg/960px-20200516_Sukiennice_w_Krakowie_0909_9963.jpg"
+    },
+    {
+      "id": "zabytek_056",
+      "answer": "Barbakan (Kraków/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Barbican%2C_Florian_Gate_and_Planty_Park%2C_Basztowa_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Barbican%2C_Florian_Gate_and_Planty_Park%2C_Basztowa_Street%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg"
+    },
+    {
+      "id": "zabytek_057",
+      "answer": "Zamek Książ (Wałbrzych/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Zamek_Ksi%C4%85%C5%BC_2026_01.jpg/960px-Zamek_Ksi%C4%85%C5%BC_2026_01.jpg"
+    },
+    {
+      "id": "zabytek_058",
+      "answer": "Jasna Góra (Częstochowa/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Cz%C4%99stochowa_klasztor_Jasna_G%C3%B3ra-2162.jpg/960px-Cz%C4%99stochowa_klasztor_Jasna_G%C3%B3ra-2162.jpg"
+    },
+    {
+      "id": "zabytek_059",
+      "answer": "Stadion Narodowy (Warszawa/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/National_Stadium_Warsaw_aerial_view_2.jpg/960px-National_Stadium_Warsaw_aerial_view_2.jpg"
+    },
+    {
+      "id": "zabytek_060",
+      "answer": "Żuraw (Gdańsk/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/2025-04_Gda%C5%84sk_Brama_%C5%BBuraw_%284%29.jpg/960px-2025-04_Gda%C5%84sk_Brama_%C5%BBuraw_%284%29.jpg"
+    },
+    {
+      "id": "zabytek_061",
+      "answer": "Kościół Mariacki (Kraków/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Church_of_Our_Lady_Assumed_into_Heaven%2C_5_Mariacki_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg/960px-Church_of_Our_Lady_Assumed_into_Heaven%2C_5_Mariacki_square%2C_Old_Town%2C_Krak%C3%B3w%2C_Poland.jpg"
+    },
+    {
+      "id": "zabytek_062",
+      "answer": "Pałac w Wilanowie (Warszawa/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Garden_facade_of_the_Wilan%C3%B3w_Palace%2C_2019%2C_02.jpg/960px-Garden_facade_of_the_Wilan%C3%B3w_Palace%2C_2019%2C_02.jpg"
+    },
+    {
+      "id": "zabytek_063",
+      "answer": "Zamek w Łańcucie (Łańcut/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Zamek_-_Lancut.jpg/960px-Zamek_-_Lancut.jpg"
+    },
+    {
+      "id": "zabytek_064",
+      "answer": "Zamek w Kórniku (Kórnik/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Castillo_de_K%C3%B3rnik%2C_K%C3%B3rnik%2C_Polonia%2C_2016-12-21%2C_DD_03.jpg/960px-Castillo_de_K%C3%B3rnik%2C_K%C3%B3rnik%2C_Polonia%2C_2016-12-21%2C_DD_03.jpg"
+    },
+    {
+      "id": "zabytek_065",
+      "answer": "Zamek Ogrodzieniec (Podzamcze/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ogrodzieniec_zamek_2.jpg/960px-Ogrodzieniec_zamek_2.jpg"
+    },
+    {
+      "id": "zabytek_066",
+      "answer": "Zamek w Niedzicy (Niedzica/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/20170305_Niedzica_zamek_5195.jpg/960px-20170305_Niedzica_zamek_5195.jpg"
+    },
+    {
+      "id": "zabytek_067",
+      "answer": "Hala Stulecia (Wrocław/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Wroclaw_-_Hala_Stulecia_03a.jpg/960px-Wroclaw_-_Hala_Stulecia_03a.jpg"
+    },
+    {
+      "id": "zabytek_068",
+      "answer": "Ratusz w Poznaniu (Poznań/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Ayuntamiento%2C_Poznan%2C_Polonia%2C_2019-12-18%2C_DD_04-06_HDR.jpg/960px-Ayuntamiento%2C_Poznan%2C_Polonia%2C_2019-12-18%2C_DD_04-06_HDR.jpg"
+    },
+    {
+      "id": "zabytek_069",
+      "answer": "Zamek w Mosznej (Moszna/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Zamek_w_Mosznej_2024.jpg/960px-Zamek_w_Mosznej_2024.jpg"
+    },
+    {
+      "id": "zabytek_070",
+      "answer": "Świątynia Wang (Karpacz/Polska)",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Karpacz-_zespol_kosciola_Wang.jpg/960px-Karpacz-_zespol_kosciola_Wang.jpg"
+    }
+  ]
+}
