@@ -1,9 +1,21 @@
 import { getCategory } from '../data/index.js'
 
 const USED_PREFIX = 'partyshow:used:'
+export const PRELOAD_COUNT = 4
 
 function usedKey(categoryId) {
   return `${USED_PREFIX}${categoryId}`
+}
+
+export function serializePrompt(item, categoryId) {
+  return {
+    id: item.id,
+    answer: item.answer,
+    image: item.image ?? null,
+    type: item.type ?? (item.image ? 'image' : 'text'),
+    hint: item.hint ?? '',
+    categoryId,
+  }
 }
 
 export function getUsedPromptIds(categoryId) {
@@ -54,11 +66,22 @@ export function drawPrompt(categoryId) {
 
   const pick = unused[Math.floor(Math.random() * unused.length)]
   saveUsedPromptIds(categoryId, [...used, pick.id])
+  return serializePrompt(pick, categoryId)
+}
 
+export function fillPromptQueue(categoryId, queue = [], size = PRELOAD_COUNT) {
+  const next = [...queue]
+  while (next.length < size) {
+    next.push(drawPrompt(categoryId))
+  }
+  return next
+}
+
+export function takeQueuedPrompt(room) {
+  const queue = [...(room.promptQueue ?? [])]
+  const currentPrompt = queue.shift() ?? drawPrompt(room.categoryId)
   return {
-    id: pick.id,
-    answer: pick.answer,
-    image: pick.image,
-    categoryId,
+    currentPrompt,
+    promptQueue: fillPromptQueue(room.categoryId, queue),
   }
 }

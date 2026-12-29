@@ -13,7 +13,7 @@ import {
   Undo2,
 } from 'lucide-react'
 import PromptVisual from '../components/PromptVisual.jsx'
-import { categories, getCategory } from '../data/index.js'
+import { categories, filterCategories, getCategory } from '../data/index.js'
 import { useLiveTimes } from '../hooks/useLiveTimes.js'
 import { usePoolStats } from '../hooks/usePoolStats.js'
 import { useRoom } from '../hooks/useRoom.js'
@@ -59,7 +59,7 @@ function CategoryRow({ category, selected, onSelect }) {
           <span className="block text-lg font-bold">{category.name}</span>
           <span className="block text-sm text-white/55">{category.description}</span>
           <span className="mt-1 block text-sm font-semibold text-gold">
-            Pozostało: {remaining}/{total}
+            {remaining}/{total}
           </span>
         </span>
       </button>
@@ -77,6 +77,9 @@ function CategoryRow({ category, selected, onSelect }) {
 
 function HostLobby({ room, code }) {
   const categoryId = room.categoryId || categories[0]?.id
+  const [query, setQuery] = useState('')
+  const [kind, setKind] = useState('all')
+  const visibleCategories = filterCategories(categories, { query, kind })
 
   function patch(partial) {
     updateRoom(code, (prev) => applyLobbyPatch(prev, partial))
@@ -141,14 +144,46 @@ function HostLobby({ room, code }) {
 
       <section className="grid gap-3">
         <p className="text-sm text-white/55">Kategoria</p>
-        {categories.map((category) => (
-          <CategoryRow
-            key={category.id}
-            category={category}
-            selected={category.id === categoryId}
-            onSelect={() => patch({ categoryId: category.id })}
-          />
-        ))}
+        <input
+          value={query}
+          onChange={(event) => setQuery(event.target.value)}
+          placeholder="Szukaj kategorii"
+          className="h-12 w-full rounded-2xl border border-white/10 bg-white/5 px-4 text-base outline-none focus:border-gold"
+        />
+        <div className="grid grid-cols-3 gap-2">
+          {[
+            ['all', 'Wszystkie'],
+            ['image', 'Obrazkowe'],
+            ['text', 'Tekstowe'],
+          ].map(([value, label]) => (
+            <button
+              key={value}
+              type="button"
+              onClick={() => setKind(value)}
+              className={`h-11 rounded-2xl text-sm font-extrabold ${
+                kind === value ? 'bg-gold text-stage' : 'bg-white/8 text-white'
+              }`}
+            >
+              {label}
+            </button>
+          ))}
+        </div>
+        <div className="grid max-h-[42vh] gap-3 overflow-y-auto pr-1">
+          {visibleCategories.length === 0 ? (
+            <p className="rounded-2xl bg-white/5 px-4 py-6 text-center text-sm text-white/50">
+              Brak kategorii dla tego filtra.
+            </p>
+          ) : (
+            visibleCategories.map((category) => (
+              <CategoryRow
+                key={category.id}
+                category={category}
+                selected={category.id === categoryId}
+                onSelect={() => patch({ categoryId: category.id })}
+              />
+            ))
+          )}
+        </div>
       </section>
 
       <button
@@ -254,10 +289,11 @@ function HostPlay({ room, code, times, now }) {
       <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-panel p-3">
         <div className="flex h-20 w-28 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-black/40">
           <PromptVisual
-            image={prompt?.image}
+            prompt={prompt}
             alt=""
-            className="h-full w-full object-cover"
-            emojiClassName="text-5xl"
+            category={category}
+            compact
+            className="h-full w-full object-contain"
           />
         </div>
         <p className="text-xs uppercase tracking-[0.18em] text-white/40">Podgląd hasła</p>

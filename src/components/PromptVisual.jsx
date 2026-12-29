@@ -1,24 +1,100 @@
-export function isImageUrl(value) {
-  return typeof value === 'string' && /^(https?:)?\/\//.test(value)
+import { useEffect, useState } from 'react'
+import { Flag, Smile, Sparkles } from 'lucide-react'
+import { isImageUrl } from '../data/index.js'
+
+const CATEGORY_ICONS = { Flag, Smile, Sparkles }
+
+function CategoryIcon({ name, size = 72 }) {
+  const Icon = CATEGORY_ICONS[name] || Sparkles
+  return <Icon size={size} />
 }
 
-export default function PromptVisual({ image, alt = '', className = '', emojiClassName = '' }) {
-  if (!image) return null
+export function TextPromptCard({ text, compact = false }) {
+  return (
+    <div
+      className={`flex w-full max-w-5xl flex-col items-center justify-center rounded-[2rem] bg-gradient-to-br from-indigo-700 via-fuchsia-700 to-amber-500 px-[4vw] text-center shadow-2xl ${
+        compact ? 'min-h-20 py-3' : 'min-h-[36vh] py-[4vh]'
+      }`}
+    >
+      <p
+        className={`font-display leading-none text-white ${
+          compact ? 'text-4xl' : 'text-[clamp(3rem,12vh,8rem)]'
+        }`}
+      >
+        {text}
+      </p>
+    </div>
+  )
+}
 
-  if (isImageUrl(image)) {
+export function BrokenImageCard({ category, hint, promptId, compact = false }) {
+  useEffect(() => {
+    if (promptId) console.error('Broken prompt image', promptId)
+  }, [promptId])
+
+  return (
+    <div
+      className={`flex w-full max-w-4xl flex-col items-center justify-center rounded-[2rem] border-4 border-white/70 bg-gradient-to-br from-slate-800 to-slate-950 px-[4vw] text-center shadow-2xl ${
+        compact ? 'min-h-20 py-3' : 'min-h-[36vh] py-[4vh]'
+      }`}
+    >
+      <div className="text-gold">
+        <CategoryIcon name={category?.icon} size={compact ? 28 : 84} />
+      </div>
+      <p className={`mt-3 font-semibold text-white/80 ${compact ? 'text-sm' : 'text-[clamp(1.1rem,2.6vh,1.8rem)]'}`}>
+        {category?.name ?? 'Kategoria'}
+      </p>
+      <p className={`mt-2 font-display text-gold ${compact ? 'text-2xl' : 'text-[clamp(2rem,6vh,4.5rem)]'}`}>
+        {hint || 'Zdjęcie niedostępne'}
+      </p>
+    </div>
+  )
+}
+
+export default function PromptVisual({
+  prompt,
+  image,
+  alt = '',
+  category = null,
+  compact = false,
+  className = '',
+}) {
+  const src = image ?? prompt?.image ?? null
+  const type = prompt?.type ?? (isImageUrl(src) ? 'image' : 'text')
+  const [failed, setFailed] = useState(false)
+
+  useEffect(() => {
+    setFailed(false)
+  }, [src, prompt?.id])
+
+  if (type === 'text' || !isImageUrl(src)) {
+    return <TextPromptCard text={src || prompt?.hint || 'Hasło tekstowe'} compact={compact} />
+  }
+
+  if (failed) {
     return (
-      <img
-        src={image}
-        alt={alt}
-        className={className}
-        draggable="false"
+      <BrokenImageCard
+        category={category}
+        hint={prompt?.hint}
+        promptId={prompt?.id}
+        compact={compact}
       />
     )
   }
 
   return (
-    <div className={emojiClassName} aria-hidden="true">
-      {image}
+    <div
+      className={`prompt-frame inline-flex max-h-full max-w-full items-center justify-center rounded-[1.4rem] border-4 border-white bg-white p-2 shadow-[0_0_0_3px_rgba(245,197,66,0.85),0_18px_40px_rgba(0,0,0,0.45)] ${
+        compact ? 'h-full w-full' : ''
+      }`}
+    >
+      <img
+        src={src}
+        alt={alt}
+        className={className || 'max-h-full max-w-full object-contain'}
+        draggable="false"
+        onError={() => setFailed(true)}
+      />
     </div>
   )
 }

@@ -16,8 +16,9 @@ export function useLiveTimes(room) {
       frame = requestAnimationFrame(tick)
     }
     frame = requestAnimationFrame(tick)
+    setNow(Date.now())
     return () => cancelAnimationFrame(frame)
-  }, [room?.phase, room?.turnStartedAt, room?.activePlayerIndex])
+  }, [room?.phase, room?.turnStartedAt, room?.activePlayerIndex, room?.countdownEndsAt])
 
   return {
     now,

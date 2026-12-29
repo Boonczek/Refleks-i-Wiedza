@@ -2,6 +2,7 @@
   "id": "flagi-swiata",
   "name": "Flagi świata",
   "icon": "Flag",
+  "kind": "image",
   "description": "Rozpoznaj państwo po fladze.",
   "items": [
     { "id": "flag-pl", "answer": "Polska", "image": "https://flagcdn.com/w640/pl.png" },

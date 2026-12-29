@@ -1,5 +1,5 @@
 import { getDefaultCategoryId } from '../data/index.js'
-import { drawPrompt } from './prompts.js'
+import { drawPrompt, fillPromptQueue, takeQueuedPrompt } from './prompts.js'
 
 const HISTORY_LIMIT = 30
 export const TIMER_OPTIONS = [30, 45, 60]
@@ -46,9 +46,11 @@ function snapshot(room, now = Date.now()) {
     passPenalty: frozen.passPenalty,
     categoryId: frozen.categoryId,
     currentPrompt: frozen.currentPrompt,
+    promptQueue: frozen.promptQueue ?? [],
     activePlayerIndex: frozen.activePlayerIndex,
     reveal: frozen.reveal,
     winnerIndex: frozen.winnerIndex,
+    countdownEndsAt: frozen.countdownEndsAt ?? null,
     wasPlaying: room.phase === 'playing',
   }
 }
@@ -63,6 +65,7 @@ function withTurnClock(room, now = Date.now()) {
     ...room,
     phase: 'playing',
     turnStartedAt: now,
+    countdownEndsAt: null,
     winnerIndex: null,
   }
 }
@@ -73,6 +76,7 @@ function finishGame(room, loserIndex) {
     ...room,
     phase: 'finished',
     turnStartedAt: null,
+    countdownEndsAt: null,
     reveal: null,
     winnerIndex,
     players: room.players.map((player, index) => ({
@@ -101,6 +105,7 @@ export function applyStart(room, now = Date.now()) {
   const categoryId = room.categoryId || getDefaultCategoryId()
   const duration = TIMER_OPTIONS.includes(room.timerDuration) ? room.timerDuration : 45
   const prompt = drawPrompt(categoryId)
+  const countdownEndsAt = now + COUNTDOWN_MS
   return {
     ...room,
     phase: 'playing',
@@ -108,8 +113,10 @@ export function applyStart(room, now = Date.now()) {
     timerDuration: duration,
     passPenalty: room.passPenalty || DEFAULT_PASS_PENALTY,
     currentPrompt: prompt,
+    promptQueue: fillPromptQueue(categoryId),
     activePlayerIndex: 0,
-    turnStartedAt: now + COUNTDOWN_MS,
+    turnStartedAt: countdownEndsAt,
+    countdownEndsAt,
     reveal: null,
     winnerIndex: null,
     history: [],
@@ -132,13 +139,14 @@ export function applyCorrect(room, now = Date.now()) {
 
   const scorer = frozen.activePlayerIndex
   const nextIndex = scorer === 0 ? 1 : 0
-  const nextPrompt = drawPrompt(frozen.categoryId)
+  const next = takeQueuedPrompt(frozen)
 
   return withTurnClock(
     {
       ...frozen,
       history: pushHistory(room, now),
-      currentPrompt: nextPrompt,
+      currentPrompt: next.currentPrompt,
+      promptQueue: next.promptQueue,
       activePlayerIndex: nextIndex,
       reveal: null,
       players: frozen.players.map((player, index) =>
@@ -170,13 +178,18 @@ export function applyPass(room, now = Date.now()) {
     return finishGame(penalized, index)
   }
 
+  const next = takeQueuedPrompt(frozen)
   return withTurnClock(
     {
       ...penalized,
-      currentPrompt: drawPrompt(frozen.categoryId),
+      currentPrompt: next.currentPrompt,
+      promptQueue: next.promptQueue,
       reveal: {
         answer: passed.answer,
         image: passed.image,
+        type: passed.type,
+        hint: passed.hint,
+        id: passed.id,
         until: now + REVEAL_MS,
       },
     },
@@ -189,6 +202,7 @@ export function applyPause(room, now = Date.now()) {
   return {
     ...freezeRoom(room, now),
     phase: 'paused',
+    countdownEndsAt: null,
     history: pushHistory(room, now),
   }
 }
@@ -217,10 +231,12 @@ export function applyUndo(room, now = Date.now()) {
     passPenalty: previous.passPenalty,
     categoryId: previous.categoryId,
     currentPrompt: previous.currentPrompt,
+    promptQueue: previous.promptQueue ?? [],
     activePlayerIndex: previous.activePlayerIndex,
     reveal: previous.reveal,
     winnerIndex: previous.winnerIndex,
     history,
+    countdownEndsAt: null,
     turnStartedAt: previous.wasPlaying ? now : null,
   }
 
@@ -258,8 +274,10 @@ export function applyPlayAgain(room) {
     ...room,
     phase: 'lobby',
     currentPrompt: null,
+    promptQueue: [],
     activePlayerIndex: 0,
     turnStartedAt: null,
+    countdownEndsAt: null,
     reveal: null,
     winnerIndex: null,
     history: [],
@@ -276,12 +294,16 @@ export function isRevealActive(room, now = Date.now()) {
 }
 
 export function isCountdownActive(room, now = Date.now()) {
-  return Boolean(room?.phase === 'playing' && room.turnStartedAt && now < room.turnStartedAt)
+  return Boolean(
+    room?.phase === 'playing' &&
+      room.countdownEndsAt &&
+      now < room.countdownEndsAt,
+  )
 }
 
 export function getCountdownLabel(room, now = Date.now()) {
   if (!isCountdownActive(room, now)) return null
-  const remaining = room.turnStartedAt - now
+  const remaining = room.countdownEndsAt - now
   if (remaining > 3000) return '3'
   if (remaining > 2000) return '2'
   if (remaining > 1000) return '1'

@@ -2,6 +2,7 @@
   "id": "emoji-kalambury",
   "name": "Emoji kalambury",
   "icon": "Smile",
+  "kind": "text",
   "description": "Odgadnij hasło na podstawie emotki.",
   "items": [
     { "id": "emoji-01", "answer": "Pizza", "image": "🍕" },
@@ -28,6 +29,8 @@
     { "id": "emoji-22", "answer": "Korona", "image": "👑" },
     { "id": "emoji-23", "answer": "Ser", "image": "🧀" },
     { "id": "emoji-24", "answer": "Fala", "image": "🌊" },
-    { "id": "emoji-25", "answer": "Tarcza", "image": "🎯" }
+    { "id": "emoji-25", "answer": "Tarcza", "image": "🎯" },
+    { "id": "text-01", "type": "text", "answer": "Warszawa", "hint": "Stolica Polski" },
+    { "id": "text-02", "type": "text", "answer": "Wisła", "hint": "Najdłuższa rzeka w Polsce" }
   ]
 }

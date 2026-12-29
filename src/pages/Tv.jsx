@@ -2,7 +2,7 @@ import { useEffect, useRef, useState } from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { Volume2, VolumeX } from 'lucide-react'
 import PromptVisual from '../components/PromptVisual.jsx'
-import { getCategory } from '../data/index.js'
+import { getCategory, isImageUrl } from '../data/index.js'
 import { useLiveTimes } from '../hooks/useLiveTimes.js'
 import { useRoom } from '../hooks/useRoom.js'
 import {
@@ -98,6 +98,7 @@ export default function Tv() {
   const lastTickSecondRef = useRef(null)
   const lastCountdownRef = useRef(null)
   const buzzerPlayedRef = useRef(false)
+  const preloadRef = useRef([])
 
   useEffect(() => {
     document.documentElement.classList.add('tv-root')
@@ -156,6 +157,18 @@ export default function Tv() {
     lastCountdownRef.current = countdown
     playCountdown(countdown === 'START!' ? 'start' : countdown)
   }, [countdown])
+
+  useEffect(() => {
+    const upcoming = [room?.currentPrompt, ...(room?.promptQueue ?? [])]
+      .map((prompt) => prompt?.image)
+      .filter((src) => isImageUrl(src))
+      .slice(0, 5)
+    preloadRef.current = upcoming.map((src) => {
+      const image = new Image()
+      image.src = src
+      return image
+    })
+  }, [room?.currentPrompt?.id, room?.promptQueue])
 
   useEffect(() => {
     if (!room || room.phase !== 'playing' || countingDown) {
@@ -297,10 +310,10 @@ export default function Tv() {
           {countdown ? null : reveal ? (
             <div className="flex h-full w-full flex-col items-center justify-center gap-[1.4vh] px-[2vw] text-center">
               <PromptVisual
-                image={room.reveal.image}
+                prompt={room.reveal}
                 alt="Hasło"
-                className="max-h-[38vh] max-w-full rounded-3xl object-contain shadow-2xl"
-                emojiClassName="text-[clamp(4rem,16vh,10rem)] leading-none"
+                category={category}
+                className="max-h-[38vh] max-w-full object-contain"
               />
               <p className="text-[clamp(1rem,2.4vh,1.6rem)] uppercase tracking-[0.3em] text-orange-300">
                 Pas — poprawna odpowiedź
@@ -309,10 +322,10 @@ export default function Tv() {
             </div>
           ) : (
             <PromptVisual
-              image={prompt?.image}
+              prompt={prompt}
               alt="Hasło"
-              className="max-h-full max-w-full rounded-3xl object-contain shadow-2xl"
-              emojiClassName="text-[clamp(5rem,22vh,14rem)] leading-none"
+              category={category}
+              className="max-h-[52vh] max-w-full object-contain"
             />
           )}
         </div>
