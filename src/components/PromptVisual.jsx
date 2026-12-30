@@ -45,16 +45,31 @@ function CategoryIcon({ name, size = 72 }) {
   return <Icon size={size} />
 }
 
-export function TextPromptCard({ text, compact = false }) {
+export function TextPromptCard({ text, title = '', compact = false }) {
+  const lines = String(text ?? '').split('\n').filter(Boolean).length
+  const longText = lines > 1 || String(text ?? '').length > 42
   return (
     <div
       className={`flex w-full max-w-5xl flex-col items-center justify-center rounded-[2rem] bg-gradient-to-br from-indigo-700 via-fuchsia-700 to-amber-500 px-[4vw] text-center shadow-2xl ${
         compact ? 'min-h-20 py-3' : 'min-h-[36vh] py-[4vh]'
       }`}
     >
+      {title ? (
+        <p
+          className={`mb-2 font-semibold uppercase tracking-[0.18em] text-amber-100 ${
+            compact ? 'text-[0.55rem] leading-tight' : 'text-[clamp(1rem,2.6vh,1.8rem)]'
+          }`}
+        >
+          {title}
+        </p>
+      ) : null}
       <p
-        className={`font-display leading-none text-white ${
-          compact ? 'text-4xl' : 'text-[clamp(3rem,12vh,8rem)]'
+        className={`whitespace-pre-line font-display text-white ${
+          compact
+            ? 'text-lg leading-tight'
+            : longText
+              ? 'text-[clamp(1.6rem,5.4vh,3.6rem)] leading-tight'
+              : 'text-[clamp(3rem,12vh,8rem)] leading-none'
         }`}
       >
         {text}
@@ -104,7 +119,13 @@ export default function PromptVisual({
   }, [src, prompt?.id])
 
   if (type === 'text' || !isImageUrl(src)) {
-    return <TextPromptCard text={src || prompt?.hint || 'Hasło tekstowe'} compact={compact} />
+    return (
+      <TextPromptCard
+        text={src || prompt?.hint || 'Hasło tekstowe'}
+        title={prompt?.title ?? ''}
+        compact={compact}
+      />
+    )
   }
 
   if (failed) {

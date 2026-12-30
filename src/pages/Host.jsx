@@ -328,7 +328,15 @@ function HostPlay({ room, code, times, now }) {
             className="h-full w-full object-contain"
           />
         </div>
-        <p className="text-xs uppercase tracking-[0.18em] text-white/40">Podgląd hasła</p>
+        <div className="min-w-0">
+          <p className="text-xs uppercase tracking-[0.18em] text-white/40">Podgląd hasła</p>
+          {prompt?.title ? (
+            <p className="mt-1 truncate font-display text-2xl leading-tight text-gold">{prompt.title}</p>
+          ) : null}
+          {prompt?.type === 'text' && prompt?.hint ? (
+            <p className="mt-1 whitespace-pre-line text-sm leading-snug text-white/80">{prompt.hint}</p>
+          ) : null}
+        </div>
       </div>
 
       <div className="rounded-3xl bg-white px-4 py-5 text-center text-stage">
