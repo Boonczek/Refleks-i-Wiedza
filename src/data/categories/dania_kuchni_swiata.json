@@ -3,7 +3,7 @@
   "name": "Dania kuchni świata",
   "icon": "Utensils",
   "kind": "image",
-  "description": "Nazwij danie ze zdjęcia.",
+  "description": "Nazwij znane danie ze zdjęcia.",
   "items": [
     {
       "id": "danie_001",
@@ -87,318 +87,318 @@
     },
     {
       "id": "danie_017",
-      "answer": "Pad thai",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Phat_Thai_kung_Chang_Khien_street_stall.jpg/960px-Phat_Thai_kung_Chang_Khien_street_stall.jpg"
-    },
-    {
-      "id": "danie_018",
       "answer": "Sajgonki",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Spring_Rolls_%283357696061%29.jpg/960px-Spring_Rolls_%283357696061%29.jpg"
     },
     {
-      "id": "danie_019",
-      "answer": "Dim sum",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Chinese_DimSum_%289023590541%29.jpg/960px-Chinese_DimSum_%289023590541%29.jpg"
-    },
-    {
-      "id": "danie_020",
+      "id": "danie_018",
       "answer": "Gulasz",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Gulyas080.jpg/960px-Gulyas080.jpg"
     },
     {
-      "id": "danie_021",
+      "id": "danie_019",
       "answer": "Schabowy",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kotlet_Schabowy.jpg/960px-Kotlet_Schabowy.jpg"
     },
     {
-      "id": "danie_022",
+      "id": "danie_020",
       "answer": "Bigos",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bigos_%281%29.jpg/960px-Bigos_%281%29.jpg"
     },
     {
-      "id": "danie_023",
+      "id": "danie_021",
       "answer": "Barszcz",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Borscht_served.jpg/960px-Borscht_served.jpg"
     },
     {
-      "id": "danie_024",
+      "id": "danie_022",
       "answer": "Gołąbki",
       "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/00101_Rindfleisch_-_Kohlroulade%2C_Podkarpackie.JPG"
     },
     {
-      "id": "danie_025",
+      "id": "danie_023",
       "answer": "Kotlet mielony",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Frikadeller.jpg/960px-Frikadeller.jpg"
     },
     {
-      "id": "danie_026",
+      "id": "danie_024",
       "answer": "Ryba z frytkami",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Fish_and_chips_blackpool.jpg/960px-Fish_and_chips_blackpool.jpg"
     },
     {
-      "id": "danie_027",
+      "id": "danie_025",
       "answer": "Stek",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Steak_with_shitaki_mushrooms.jpg/960px-Steak_with_shitaki_mushrooms.jpg"
     },
     {
-      "id": "danie_028",
+      "id": "danie_026",
       "answer": "Kurczak pieczony",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg/960px-Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg"
     },
     {
-      "id": "danie_029",
+      "id": "danie_027",
       "answer": "Paella",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/01_Paella_Valenciana_original.jpg/960px-01_Paella_Valenciana_original.jpg"
     },
     {
-      "id": "danie_030",
+      "id": "danie_028",
       "answer": "Risotto",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Risotto_with_speck_and_goat_cheese_%286101067436%29.jpg/960px-Risotto_with_speck_and_goat_cheese_%286101067436%29.jpg"
     },
     {
-      "id": "danie_031",
-      "answer": "Gnocchi",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Gnocchi_di_ricotta_burro_e_salvia.jpg"
-    },
-    {
-      "id": "danie_032",
-      "answer": "Ravioli",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Flickr_-_cyclonebill_-_Ravioli_med_skinke_og_asparges_i_mascarponecreme.jpg/960px-Flickr_-_cyclonebill_-_Ravioli_med_skinke_og_asparges_i_mascarponecreme.jpg"
-    },
-    {
-      "id": "danie_033",
+      "id": "danie_029",
       "answer": "Tiramisu",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tiramisu_-_Raffaele_Diomede.jpg/960px-Tiramisu_-_Raffaele_Diomede.jpg"
     },
     {
-      "id": "danie_034",
+      "id": "danie_030",
       "answer": "Sernik",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Baked_cheesecake_with_raspberries_and_blueberries.jpg/960px-Baked_cheesecake_with_raspberries_and_blueberries.jpg"
     },
     {
-      "id": "danie_035",
+      "id": "danie_031",
       "answer": "Szarlotka",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Apple_pie_14.jpg/960px-Apple_pie_14.jpg"
     },
     {
-      "id": "danie_036",
+      "id": "danie_032",
       "answer": "Pączek",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Polskie_p%C4%85czki.jpg/960px-Polskie_p%C4%85czki.jpg"
     },
     {
-      "id": "danie_037",
-      "answer": "Churros",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Chocolate_con_churros_%2827343655726%29.jpg/960px-Chocolate_con_churros_%2827343655726%29.jpg"
-    },
-    {
-      "id": "danie_038",
+      "id": "danie_033",
       "answer": "Gofr",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Waffles_with_Strawberries.jpg/960px-Waffles_with_Strawberries.jpg"
     },
     {
-      "id": "danie_039",
+      "id": "danie_034",
       "answer": "Lody",
       "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg"
     },
     {
-      "id": "danie_040",
-      "answer": "Ratatouille",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ratatouille_home_cooked.jpg"
-    },
-    {
-      "id": "danie_041",
-      "answer": "Bouillabaisse",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Bullabessa.jpg"
-    },
-    {
-      "id": "danie_042",
-      "answer": "Fondue",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Fondue_dish.jpg/960px-Fondue_dish.jpg"
-    },
-    {
-      "id": "danie_043",
-      "answer": "Raclette",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Raclette_20040817_140816.jpg/960px-Raclette_20040817_140816.jpg"
-    },
-    {
-      "id": "danie_044",
-      "answer": "Kisz",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Quiche.jpg/960px-Quiche.jpg"
-    },
-    {
-      "id": "danie_045",
+      "id": "danie_035",
       "answer": "Croissant",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Croissant-Petr_Kratochvil.jpg/960px-Croissant-Petr_Kratochvil.jpg"
     },
     {
-      "id": "danie_046",
+      "id": "danie_036",
       "answer": "Bagietka",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Baguettes%2C_Paris%2C_France_-_panoramio.jpg/960px-Baguettes%2C_Paris%2C_France_-_panoramio.jpg"
     },
     {
-      "id": "danie_047",
+      "id": "danie_037",
       "answer": "Precelek",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/BrezelnSalz02_%28cropped%29.JPG/960px-BrezelnSalz02_%28cropped%29.JPG"
     },
     {
-      "id": "danie_048",
+      "id": "danie_038",
       "answer": "Bajgiel",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bagel_with_sesame_3.jpg/960px-Bagel_with_sesame_3.jpg"
     },
     {
-      "id": "danie_049",
+      "id": "danie_039",
       "answer": "Kanapka klubowa",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Club_sandwich_at_Caf%C3%A9_Picnic.jpg/960px-Club_sandwich_at_Caf%C3%A9_Picnic.jpg"
     },
     {
-      "id": "danie_050",
+      "id": "danie_040",
       "answer": "Cezar",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Caesar_salad_%282%29.jpg/960px-Caesar_salad_%282%29.jpg"
     },
     {
-      "id": "danie_051",
-      "answer": "Gazpacho",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Gazpacho_Malague%C3%B1o_con_su_%E2%80%9Cpica%C3%ADto%E2%80%9D_-_Moreno%2C_Playa_Burriana_%28cropped%29.jpg/960px-Gazpacho_Malague%C3%B1o_con_su_%E2%80%9Cpica%C3%ADto%E2%80%9D_-_Moreno%2C_Playa_Burriana_%28cropped%29.jpg"
-    },
-    {
-      "id": "danie_052",
-      "answer": "Tortilla hiszpańska",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg/960px-Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg"
-    },
-    {
-      "id": "danie_053",
-      "answer": "Moussaka",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/MussakasMeMelitsanesKePatates01.JPG/960px-MussakasMeMelitsanesKePatates01.JPG"
-    },
-    {
-      "id": "danie_054",
+      "id": "danie_041",
       "answer": "Gyros",
       "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Pita_giros.JPG/960px-Pita_giros.JPG"
     },
     {
+      "id": "danie_042",
+      "answer": "Chili con carne",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bowl_of_chili.jpg/960px-Bowl_of_chili.jpg"
+    },
+    {
+      "id": "danie_043",
+      "answer": "Rosół",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Chicken_Noodle_Soup.jpg/960px-Chicken_Noodle_Soup.jpg"
+    },
+    {
+      "id": "danie_044",
+      "answer": "Żurek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/%C5%BBurek.jpg/960px-%C5%BBurek.jpg"
+    },
+    {
+      "id": "danie_045",
+      "answer": "Placki ziemniaczane",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/Latkas.jpg/960px-Latkas.jpg"
+    },
+    {
+      "id": "danie_046",
+      "answer": "Kotlet de volaille",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Chicken_Kiev_-_Ukrainian_East_Village_restaurant.jpg"
+    },
+    {
+      "id": "danie_047",
+      "answer": "Nuggetsy",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Chicken_Nuggets.jpg"
+    },
+    {
+      "id": "danie_048",
+      "answer": "Skrzydełka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Buffalo_wings-01.jpg/960px-Buffalo_wings-01.jpg"
+    },
+    {
+      "id": "danie_049",
+      "answer": "Żeberka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/Spareribs_20160506_182617113.jpg/960px-Spareribs_20160506_182617113.jpg"
+    },
+    {
+      "id": "danie_050",
+      "answer": "Jajecznica",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Scrambed_eggs.jpg/960px-Scrambed_eggs.jpg"
+    },
+    {
+      "id": "danie_051",
+      "answer": "Omlet",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/FoodOmelete.jpg/960px-FoodOmelete.jpg"
+    },
+    {
+      "id": "danie_052",
+      "answer": "Sałatka grecka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Greece_Food_Horiatiki.JPG/960px-Greece_Food_Horiatiki.JPG"
+    },
+    {
+      "id": "danie_053",
+      "answer": "Carbonara",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Espaguetis_carbonara.jpg/960px-Espaguetis_carbonara.jpg"
+    },
+    {
+      "id": "danie_054",
+      "answer": "Tort czekoladowy",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/55/Chocolate_fudge_cake.jpg"
+    },
+    {
       "id": "danie_055",
-      "answer": "Souvlaki",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CE%BF%CF%85%CE%B2%CE%BB%CE%AC%CE%BA%CE%B9_-_panoramio.jpg/960px-%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CE%BF%CF%85%CE%B2%CE%BB%CE%AC%CE%BA%CE%B9_-_panoramio.jpg"
+      "answer": "Brownie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Chocolatebrownie.JPG/960px-Chocolatebrownie.JPG"
     },
     {
       "id": "danie_056",
-      "answer": "Tzatziki",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cacik-1.jpg/960px-Cacik-1.jpg"
+      "answer": "Popcorn",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Popcorn.jpg/960px-Popcorn.jpg"
     },
     {
       "id": "danie_057",
-      "answer": "Dolma",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Speca_te_mbushura_me_mish.JPG/960px-Speca_te_mbushura_me_mish.JPG"
+      "answer": "Krewetki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Spicy_fried_King_Prawns.jpg/960px-Spicy_fried_King_Prawns.jpg"
     },
     {
       "id": "danie_058",
-      "answer": "Baklava",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Baklava%281%29.png"
+      "answer": "Bekon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Made20bacon.png/960px-Made20bacon.png"
     },
     {
       "id": "danie_059",
-      "answer": "Kuskus",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg/960px-Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg"
+      "answer": "Kiełbasa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Kielbasa.jpg/960px-Kielbasa.jpg"
     },
     {
       "id": "danie_060",
-      "answer": "Tagine",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tajine-marocain-un-plat-varie-et-sain_%28cropped%29.jpg"
+      "answer": "Zupa pomidorowa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Tomato_soup%2C_plant-based_%2844040252791%29.jpg/960px-Tomato_soup%2C_plant-based_%2844040252791%29.jpg"
     },
     {
       "id": "danie_061",
-      "answer": "Samosa",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Samosas%2C_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_%2801%29.jpg/960px-Samosas%2C_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_%2801%29.jpg"
+      "answer": "Zupa ogórkowa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Zupa_og%C3%B3rkowa_-_2025.05.23.jpg/960px-Zupa_og%C3%B3rkowa_-_2025.05.23.jpg"
     },
     {
       "id": "danie_062",
-      "answer": "Biryani",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%22Hyderabadi_Dum_Biryani%22.jpg/960px-%22Hyderabadi_Dum_Biryani%22.jpg"
+      "answer": "Kluski śląskie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Polish_food_in_Poland_21.jpg/960px-Polish_food_in_Poland_21.jpg"
     },
     {
       "id": "danie_063",
-      "answer": "Naan",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Annapurna_Naan.jpg/960px-Annapurna_Naan.jpg"
+      "answer": "Kaczka po pekińsku",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Peking_Duck%2C_2014_%2802%29.jpg/960px-Peking_Duck%2C_2014_%2802%29.jpg"
     },
     {
       "id": "danie_064",
-      "answer": "Pho",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bowl_of_Meatball_pho.jpg/960px-Bowl_of_Meatball_pho.jpg"
+      "answer": "Makaron z serem",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Original_Mac_n_Cheese_.jpg/960px-Original_Mac_n_Cheese_.jpg"
     },
     {
       "id": "danie_065",
-      "answer": "Kimchi",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Various_kimchi.jpg"
+      "answer": "Tost",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Toast.jpg/960px-Toast.jpg"
     },
     {
       "id": "danie_066",
-      "answer": "Bibimbap",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dolsot-bibimbap.jpg/960px-Dolsot-bibimbap.jpg"
+      "answer": "Wrap",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Smoked_chicken_and_avocado_wrap.jpg/960px-Smoked_chicken_and_avocado_wrap.jpg"
     },
     {
       "id": "danie_067",
-      "answer": "Tempura",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Tempura_01.jpg/960px-Tempura_01.jpg"
+      "answer": "Guacamole",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Guacamole_IMGP1271.jpg/960px-Guacamole_IMGP1271.jpg"
     },
     {
       "id": "danie_068",
-      "answer": "Sashimi",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/241109_Shigaraki_ware_Koga_Shiga_pref_Japan01s3.jpg/960px-241109_Shigaraki_ware_Koga_Shiga_pref_Japan01s3.jpg"
+      "answer": "Muffin",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/NCI_Visuals_Food_Muffins.jpg/960px-NCI_Visuals_Food_Muffins.jpg"
     },
     {
       "id": "danie_069",
-      "answer": "Udon",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%E9%B6%8F%E5%A4%A9%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93.jpg/960px-%E9%B6%8F%E5%A4%A9%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93.jpg"
+      "answer": "Zupa cebulowa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Soupe_%C3%A0_l%27oignon.jpg/960px-Soupe_%C3%A0_l%27oignon.jpg"
     },
     {
       "id": "danie_070",
-      "answer": "Tom yum",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tom_yam_kung_maenam.jpg/960px-Tom_yam_kung_maenam.jpg"
+      "answer": "Chleb czosnkowy",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Garlicbread.jpg/960px-Garlicbread.jpg"
     },
     {
       "id": "danie_071",
-      "answer": "Satay",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sate_Udang.JPG/960px-Sate_Udang.JPG"
+      "answer": "Krążki cebulowe",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/OnionRings.JPG/960px-OnionRings.JPG"
     },
     {
       "id": "danie_072",
-      "answer": "Nasi goreng",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nasi_Goreng_Kampung_%2811967588375%29.jpg/960px-Nasi_Goreng_Kampung_%2811967588375%29.jpg"
+      "answer": "Shake",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Strawberry_milk_shake_%28cropped%29.jpg/960px-Strawberry_milk_shake_%28cropped%29.jpg"
     },
     {
       "id": "danie_073",
-      "answer": "Poutine",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Food_at_WIkimanian_2017_02.jpg/960px-Food_at_WIkimanian_2017_02.jpg"
+      "answer": "Nachos",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/Nachos-cheese.jpg/960px-Nachos-cheese.jpg"
     },
     {
       "id": "danie_074",
-      "answer": "Ceviche",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Cebiche_de_corvina.JPG/960px-Cebiche_de_corvina.JPG"
+      "answer": "Zapiekanka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/Polish_zapiekanka%2C_June_2021.jpg/960px-Polish_zapiekanka%2C_June_2021.jpg"
     },
     {
       "id": "danie_075",
-      "answer": "Empanada",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Tapa_de_empanadillitas.JPG/960px-Tapa_de_empanadillitas.JPG"
+      "answer": "Kopytka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Kopytka_in_tomato_sauce.jpg/960px-Kopytka_in_tomato_sauce.jpg"
     },
     {
       "id": "danie_076",
-      "answer": "Arepa",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Arepitas_Food_Macro.jpg/960px-Arepitas_Food_Macro.jpg"
+      "answer": "Quesadilla",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Quesadillas.jpg/960px-Quesadillas.jpg"
     },
     {
       "id": "danie_077",
-      "answer": "Feijoada",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Feijoada_%C3%A0_transmontada.jpg"
+      "answer": "Kanapka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg/960px-Bacon%2C_lettuce%2C_tomato%2C_and_avocado.jpg"
     },
     {
       "id": "danie_078",
-      "answer": "Asado",
-      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Asado_2005.jpg"
+      "answer": "Pulpety",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Soup_with_meatballs-01.jpg"
     },
     {
       "id": "danie_079",
-      "answer": "Chili con carne",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bowl_of_chili.jpg/960px-Bowl_of_chili.jpg"
+      "answer": "Śledź",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Aringa-marinato.jpg/960px-Aringa-marinato.jpg"
     }
   ]
 }

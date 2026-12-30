@@ -3,7 +3,7 @@
   "name": "Miasta Europy",
   "icon": "Building2",
   "kind": "image",
-  "description": "Nazwij miasto po charakterystycznym miejscu lub panoramie.",
+  "description": "Nazwij znane miasto po charakterystycznym miejscu lub panoramie.",
   "items": [
     {
       "id": "miasto_001",
@@ -13,7 +13,7 @@
     {
       "id": "miasto_002",
       "answer": "Londyn",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/London_Skyline_%28125508655%29.jpeg/960px-London_Skyline_%28125508655%29.jpeg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/05/Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg/960px-Elizabeth_Tower_and_the_north_front_of_the_Palace_of_Westminster%2C_London.jpg"
     },
     {
       "id": "miasto_003",
@@ -38,12 +38,12 @@
     {
       "id": "miasto_007",
       "answer": "Praga",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Prague_%286365119737%29.jpg/960px-Prague_%286365119737%29.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg/960px-Prague_07-2016_view_from_Lesser_Town_Tower_of_Charles_Bridge_img3.jpg"
     },
     {
       "id": "miasto_008",
       "answer": "Budapeszt",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/View_from_Gell%C3%A9rt_Hill_to_the_Danube%2C_Hungary_-_Budapest_%2828493220635%29.jpg/960px-View_from_Gell%C3%A9rt_Hill_to_the_Danube%2C_Hungary_-_Budapest_%2828493220635%29.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg/960px-Hungarian_Parliament_Building_from_across_the_Danube%2C_2025-01-11.jpg"
     },
     {
       "id": "miasto_009",
@@ -68,7 +68,7 @@
     {
       "id": "miasto_013",
       "answer": "Warszawa",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg/960px-Aleja_Niepdleglosci_Warsaw_2022_aerial_%28cropped%29.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Pa%C5%82ac_Kultury_i_Nauki_2019.jpg/960px-Pa%C5%82ac_Kultury_i_Nauki_2019.jpg"
     },
     {
       "id": "miasto_014",
@@ -93,7 +93,7 @@
     {
       "id": "miasto_018",
       "answer": "Barcelona",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Evening_light_over_Barcelona.jpg/960px-Evening_light_over_Barcelona.jpg"
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg/960px-Fachada_de_la_Sagrada_Familia_-_2026_-_a.jpg"
     },
     {
       "id": "miasto_019",
@@ -232,8 +232,8 @@
     },
     {
       "id": "miasto_046",
-      "answer": "Lublana",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Ljubljana_Old_Town%2C_Slovenia_%28Old_Camera%29_%2833286165680%29.jpg/960px-Ljubljana_Old_Town%2C_Slovenia_%28Old_Camera%29_%2833286165680%29.jpg"
+      "answer": "Piza",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Italy_-_Pisa_-_Leaning_Tower.jpg/960px-Italy_-_Pisa_-_Leaning_Tower.jpg"
     },
     {
       "id": "miasto_047",
@@ -247,8 +247,8 @@
     },
     {
       "id": "miasto_049",
-      "answer": "Sarajewo",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Sarajevo_City_Panorama.JPG/960px-Sarajevo_City_Panorama.JPG"
+      "answer": "Werona",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Arena_di_Verona.jpg/960px-Arena_di_Verona.jpg"
     },
     {
       "id": "miasto_050",
@@ -282,8 +282,8 @@
     },
     {
       "id": "miasto_056",
-      "answer": "Mińsk",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Church_of_Saints_Simon_and_Helena_%28Minsk%29.jpg/960px-Church_of_Saints_Simon_and_Helena_%28Minsk%29.jpg"
+      "answer": "Bolonia",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Asinelli_e_Garisenda.jpg/960px-Asinelli_e_Garisenda.jpg"
     },
     {
       "id": "miasto_057",
@@ -307,48 +307,48 @@
     },
     {
       "id": "miasto_061",
-      "answer": "Walletta",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/St_Sebastian_Curtain_%28cropped%29.jpg/960px-St_Sebastian_Curtain_%28cropped%29.jpg"
+      "answer": "Granada",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/960px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg"
     },
     {
       "id": "miasto_062",
-      "answer": "Nikozja",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Nicosia%27s_skyline_2024.jpg/960px-Nicosia%27s_skyline_2024.jpg"
+      "answer": "Malaga",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Alcazaba_de_M%C3%A1laga_overview.jpg/960px-Alcazaba_de_M%C3%A1laga_overview.jpg"
     },
     {
       "id": "miasto_063",
-      "answer": "Podgorica",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/P064720-426794_-_Panoramic_view_of_Podgorica.jpg/960px-P064720-426794_-_Panoramic_view_of_Podgorica.jpg"
+      "answer": "Palma",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Kathedrale_von_Palma.jpg/960px-Kathedrale_von_Palma.jpg"
     },
     {
       "id": "miasto_064",
-      "answer": "Skopje",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Skopje_view_from_Kale_3.jpg/960px-Skopje_view_from_Kale_3.jpg"
+      "answer": "Sopot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Pl_sopot_molo.jpg/960px-Pl_sopot_molo.jpg"
     },
     {
       "id": "miasto_065",
-      "answer": "Tirana",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0d/Skanderbeg_square_tirana_2016.jpg/960px-Skanderbeg_square_tirana_2016.jpg"
+      "answer": "Lwów",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/%D0%9B%D1%8C%D0%B2%D1%96%D0%B2%D1%81%D1%8C%D0%BA%D0%B8%D0%B9_%D0%BD%D0%B0%D1%86%D1%96%D0%BE%D0%BD%D0%B0%D0%BB%D1%8C%D0%BD%D0%B8%D0%B9_%D0%B0%D0%BA%D0%B0%D0%B4%D0%B5%D0%BC%D1%96%D1%87%D0%BD%D0%B8%D0%B9_%D1%82%D0%B5%D0%B0%D1%82%D1%80_%D0%BE%D0%BF%D0%B5%D1%80%D0%B8_%D1%82%D0%B0_%D0%B1%D0%B0%D0%BB%D0%B5%D1%82%D1%83_%D1%96%D0%BC%D0%B5%D0%BD%D1%96_%D0%A1%D0%BE%D0%BB%D0%BE%D0%BC%D1%96%D1%97_%D0%9A%D1%80%D1%83%D1%88%D0%B5%D0%BB%D1%8C%D0%BD%D0%B8%D1%86%D1%8C%D0%BA%D0%BE%D1%97_13.jpg/960px-thumbnail.jpg"
     },
     {
       "id": "miasto_066",
-      "answer": "Prisztina",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/View_of_Prishtina.jpg/960px-View_of_Prishtina.jpg"
+      "answer": "Zakopane",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Zakopane_T58.jpg/960px-Zakopane_T58.jpg"
     },
     {
       "id": "miasto_067",
-      "answer": "Kiszyniów",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Consiliul_Municipal_Chi%C8%99in%C4%83u_%28cropped%29.jpg/960px-Consiliul_Municipal_Chi%C8%99in%C4%83u_%28cropped%29.jpg"
+      "answer": "Toruń",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Ratusz_Staromiejski_w_Toruniu.jpg/960px-Ratusz_Staromiejski_w_Toruniu.jpg"
     },
     {
       "id": "miasto_068",
-      "answer": "Andora la Vella",
-      "image": "https://thumb.wikimedia.org/wikipedia/en/thumb/d/da/Casa_de_la_Vall_4.JPG/960px-Casa_de_la_Vall_4.JPG"
+      "answer": "Monako",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Casino_de_Monte-Carlo.jpg/960px-Casino_de_Monte-Carlo.jpg"
     },
     {
       "id": "miasto_069",
-      "answer": "Vaduz",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/View_of_Vaduz.jpg/960px-View_of_Vaduz.jpg"
+      "answer": "Watykan",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg/960px-Basilica_di_San_Pietro_in_Vaticano_September_2015-1a.jpg"
     },
     {
       "id": "miasto_070",
@@ -367,8 +367,8 @@
     },
     {
       "id": "miasto_073",
-      "answer": "Getynga",
-      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8a/Goettingen_Marktplatz_Oct06_Antilived.jpg/960px-Goettingen_Marktplatz_Oct06_Antilived.jpg"
+      "answer": "Turyn",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2026-06-10-Mole-Antonelliana.jpg/960px-2026-06-10-Mole-Antonelliana.jpg"
     },
     {
       "id": "miasto_074",

@@ -14,6 +14,7 @@ export function serializePrompt(item, categoryId) {
     image: item.image ?? null,
     type: item.type ?? (item.image ? 'image' : 'text'),
     hint: item.hint ?? '',
+    title: item.title ?? '',
     categoryId,
   }
 }

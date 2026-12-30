@@ -13,6 +13,7 @@ function normalizeItem(item) {
     image,
     type,
     hint: item.hint ?? '',
+    title: item.title ?? '',
   }
 }
 

@@ -189,6 +189,7 @@ export function applyPass(room, now = Date.now()) {
         image: passed.image,
         type: passed.type,
         hint: passed.hint,
+        title: passed.title ?? '',
         id: passed.id,
         until: now + REVEAL_MS,
       },

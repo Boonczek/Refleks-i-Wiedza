@@ -2,488 +2,408 @@
   "id": "bajki",
   "name": "Bajki",
   "icon": "Clapperboard",
-  "kind": "text",
-  "description": "Odgadnij bajkę lub serial animowany po krótkiej wskazówce.",
+  "kind": "image",
+  "description": "Odgadnij bajkę lub serial animowany po zdjęciu postaci.",
   "items": [
     {
       "id": "bajka_001",
-      "type": "text",
       "answer": "Król Lew",
-      "hint": "Lwiątko ucieka z sawanny po śmierci ojca i wraca, by odzyskać królestwo."
+      "image": "https://static.wikia.nocookie.net/disney/images/3/37/Profile_-_Simba.jpeg/revision/latest"
     },
     {
       "id": "bajka_002",
-      "type": "text",
       "answer": "Toy Story",
-      "hint": "Zabawki ożywają, gdy nikt nie patrzy, a kowboj rywalizuje z kosmicznym rangerem."
+      "image": "https://static.wikia.nocookie.net/pixar/images/e/ef/Woody_profile.jpg/revision/latest"
     },
     {
       "id": "bajka_003",
-      "type": "text",
       "answer": "Shrek",
-      "hint": "Zielony ogr i gadający osioł ratują księżniczkę uwięzioną w wieży."
+      "image": "https://static.wikia.nocookie.net/shrek/images/9/9b/GoodShrekImage.png/revision/latest"
     },
     {
       "id": "bajka_004",
-      "type": "text",
       "answer": "Gdzie jest Nemo?",
-      "hint": "Błazenek przepływa ocean, by odnaleźć synka porwanego przez nurka."
+      "image": "https://static.wikia.nocookie.net/pixar/images/a/aa/Nemo-FN.png/revision/latest"
     },
     {
       "id": "bajka_005",
-      "type": "text",
       "answer": "Epoka lodowcowa",
-      "hint": "Mamut, leniwiec i tygrys szablozębny opiekują się ludzkim dzieckiem."
+      "image": "https://static.wikia.nocookie.net/iceage/images/2/24/Sid_Sloth.png/revision/latest"
     },
     {
       "id": "bajka_006",
-      "type": "text",
       "answer": "Madagaskar",
-      "hint": "Zwierzęta z zoo trafiają na wyspę i uczą się życia na wolności."
+      "image": "https://static.wikia.nocookie.net/penguinsofmadagascar/images/c/cf/Alex_the_Lion.png/revision/latest"
     },
     {
       "id": "bajka_007",
-      "type": "text",
       "answer": "Kung Fu Panda",
-      "hint": "Niezdarna panda zostaje wybrańcem i uczy się kung-fu."
+      "image": "https://static.wikia.nocookie.net/kungfupanda/images/2/28/PoXiao.jpg/revision/latest"
     },
     {
       "id": "bajka_008",
-      "type": "text",
       "answer": "Auta",
-      "hint": "Wyścigowy samochód utyka w małym miasteczku na pustyni."
+      "image": "https://static.wikia.nocookie.net/pixar/images/a/a3/LightningMcqueen3.jpg/revision/latest"
     },
     {
       "id": "bajka_009",
-      "type": "text",
       "answer": "Potwory i spółka",
-      "hint": "Potwory z fabryki strachu odkrywają, że śmiech dziecka daje więcej energii."
+      "image": "https://static.wikia.nocookie.net/pixar/images/e/e7/SulleyMAW.png/revision/latest"
     },
     {
       "id": "bajka_010",
-      "type": "text",
       "answer": "Iniemamocni",
-      "hint": "Rodzina superbohaterów musi ukrywać moce i znów ratować świat."
+      "image": "https://static.wikia.nocookie.net/disney/images/d/d2/Profile_-_Bob_Parr.jpeg/revision/latest"
     },
     {
       "id": "bajka_011",
-      "type": "text",
       "answer": "Ratatuj",
-      "hint": "Szczur marzy o gotowaniu w paryskiej restauracji."
+      "image": "https://static.wikia.nocookie.net/pixar/images/5/56/Ratatouille-remy2.jpg/revision/latest"
     },
     {
       "id": "bajka_012",
-      "type": "text",
       "answer": "WALL·E",
-      "hint": "Samotny robot sprzątający Ziemię zakochuje się w sondzie kosmicznej."
+      "image": "https://static.wikia.nocookie.net/pixar/images/c/ce/Wall-E_Cubecolors.jpg/revision/latest"
     },
     {
       "id": "bajka_013",
-      "type": "text",
       "answer": "Jak wytresować smoka?",
-      "hint": "Wikiński chłopiec zaprzyjaźnia się ze smokiem zamiast z nim walczyć."
+      "image": "https://static.wikia.nocookie.net/dreamworks/images/6/6a/Toothless_Profile.jpg/revision/latest"
     },
     {
       "id": "bajka_014",
-      "type": "text",
       "answer": "Kopciuszek",
-      "hint": "Dziewczyna z pomocą wróżki jedzie na bal i gubi pantofelek."
+      "image": "https://static.wikia.nocookie.net/disney/images/e/e5/Profile_-_Cinderella.jpeg/revision/latest"
     },
     {
       "id": "bajka_015",
-      "type": "text",
       "answer": "Królewna Śnieżka",
-      "hint": "Księżniczka ucieka przed macochą i trafia do domu siedmiu krasnoludków."
+      "image": "https://static.wikia.nocookie.net/disney/images/3/33/Profile_-_Snow_White.jpeg/revision/latest"
     },
     {
       "id": "bajka_016",
-      "type": "text",
       "answer": "Śpiąca królewna",
-      "hint": "Księżniczka zapada w sen po ukłuciu wrzecionem."
+      "image": "https://static.wikia.nocookie.net/disney/images/2/2a/Profile_-_Aurora.jpeg/revision/latest"
     },
     {
       "id": "bajka_017",
-      "type": "text",
       "answer": "Mała syrenka",
-      "hint": "Syrena oddaje głos, by zdobyć nogi i żyć wśród ludzi."
+      "image": "https://static.wikia.nocookie.net/disney/images/8/8a/Profile_-_Ariel.jpg/revision/latest"
     },
     {
       "id": "bajka_018",
-      "type": "text",
       "answer": "Aladyn",
-      "hint": "Ulicznik znajduje lampę z dżinem i walczy o serce księżniczki."
+      "image": "https://static.wikia.nocookie.net/disney/images/b/bb/Profile_-_Aladdin.png/revision/latest"
     },
     {
       "id": "bajka_019",
-      "type": "text",
       "answer": "Piękna i Bestia",
-      "hint": "Dziewczyna trafia do zamku zaklętego księcia o wyglądzie bestii."
+      "image": "https://static.wikia.nocookie.net/disney/images/1/1b/Profile_-_Belle.jpeg/revision/latest"
     },
     {
       "id": "bajka_020",
-      "type": "text",
       "answer": "Pocahontas",
-      "hint": "Córka wodza poznaje angielskiego osadnika i próbuje zapobiec wojnie."
+      "image": "https://static.wikia.nocookie.net/disney/images/7/7b/Profile_-_Pocahontas.jpeg/revision/latest"
     },
     {
       "id": "bajka_021",
-      "type": "text",
       "answer": "Mulan",
-      "hint": "Dziewczyna przebiera się za mężczyznę, by walczyć w armii zamiast ojca."
+      "image": "https://static.wikia.nocookie.net/disney/images/0/04/Profile_-_Mulan.jpeg/revision/latest"
     },
     {
       "id": "bajka_022",
-      "type": "text",
       "answer": "Tarzan",
-      "hint": "Chłopiec wychowany przez małpy poznaje ludzi z wyprawy."
+      "image": "https://static.wikia.nocookie.net/disney/images/2/2e/Profile_-_Tarzan.png/revision/latest"
     },
     {
       "id": "bajka_023",
-      "type": "text",
       "answer": "Herkules",
-      "hint": "Syn bogów musi udowodnić, że jest prawdziwym herosem."
+      "image": "https://static.wikia.nocookie.net/disney/images/7/70/Profile_-_Hercules.jpeg/revision/latest"
     },
     {
       "id": "bajka_024",
-      "type": "text",
       "answer": "Dzwonnik z Notre Dame",
-      "hint": "Dzwonnik z paryskiej katedry broni tancerki prześladowanej przez sędziego."
+      "image": "https://static.wikia.nocookie.net/disney/images/7/7f/Quasimodo.jpeg/revision/latest"
     },
     {
       "id": "bajka_025",
-      "type": "text",
       "answer": "Księżniczka i żaba",
-      "hint": "Kelnerka całuje żabę i sama zamienia się w żabę."
+      "image": "https://static.wikia.nocookie.net/disney/images/f/fa/Profile_-_Tiana.jpeg/revision/latest"
     },
     {
       "id": "bajka_026",
-      "type": "text",
       "answer": "Zaplątani",
-      "hint": "Dziewczyna z bardzo długimi włosami ucieka z wieży z poszukiwaczem przygód."
+      "image": "https://static.wikia.nocookie.net/disney/images/a/ae/Profile_-_Rapunzel.jpeg/revision/latest"
     },
     {
       "id": "bajka_027",
-      "type": "text",
       "answer": "Merida waleczna",
-      "hint": "Szkocka księżniczka woli łucznictwo niż małżeństwo i rzuca klątwę na matkę."
+      "image": "https://static.wikia.nocookie.net/disney/images/d/d2/Profile_-_Merida.jpeg/revision/latest"
     },
     {
       "id": "bajka_028",
-      "type": "text",
       "answer": "Kraina lodu",
-      "hint": "Księżniczka o lodowej mocy ucieka, a siostra wyrusza jej szukać."
+      "image": "https://static.wikia.nocookie.net/disney/images/9/95/Profile_-_Elsa.jpeg/revision/latest"
     },
     {
       "id": "bajka_029",
-      "type": "text",
       "answer": "Ralph Demolka",
-      "hint": "Czarny charakter z gry arcade chce zostać bohaterem."
+      "image": "https://static.wikia.nocookie.net/disney/images/e/e2/Profile_-_Wreck_It_Ralph.jpeg/revision/latest"
     },
     {
       "id": "bajka_030",
-      "type": "text",
       "answer": "Uniwersytet potworny",
-      "hint": "Młode potwory studiują, jak najlepiej straszyć ludzi."
+      "image": "https://static.wikia.nocookie.net/pixar/images/9/96/MikeMAW.png/revision/latest"
     },
     {
       "id": "bajka_031",
-      "type": "text",
       "answer": "Hotel Transylwania",
-      "hint": "Dracula prowadzi hotel dla potworów i boi się, że córka zakocha się w człowieku."
+      "image": "https://static.wikia.nocookie.net/hoteltransylvania/images/6/6f/Mavis.jpg/revision/latest"
     },
     {
       "id": "bajka_032",
-      "type": "text",
       "answer": "Megamocny",
-      "hint": "Superzłoczyńca wygrywa z bohaterem i nie wie, co dalej robić."
+      "image": "https://static.wikia.nocookie.net/mega-mind/images/5/51/MegamindPromo04_555pxBLOG-2--1-.png/revision/latest"
     },
     {
       "id": "bajka_033",
-      "type": "text",
       "answer": "Kot w butach",
-      "hint": "Szermierz-kot szuka magicznej fasoli i dawnego przyjaciela."
+      "image": "https://static.wikia.nocookie.net/shrek/images/c/c6/PussInBoots2022.webp/revision/latest"
     },
     {
       "id": "bajka_034",
-      "type": "text",
       "answer": "Pokemon",
-      "hint": "Chłopiec podróżuje, łapie stworki w kulki i walczy nimi na arenach."
+      "image": "https://static.wikia.nocookie.net/pokemon/images/4/49/0025APikachu.png/revision/latest"
     },
     {
       "id": "bajka_035",
-      "type": "text",
       "answer": "Digimon",
-      "hint": "Dzieci trafiają do cyfrowego świata i wychowują partnerów-potwory."
+      "image": "https://static.wikia.nocookie.net/digimon/images/6/68/Agumon_b.jpg/revision/latest"
     },
     {
       "id": "bajka_036",
-      "type": "text",
       "answer": "Dragon Ball",
-      "hint": "Chłopiec z małpim ogonem szuka magicznych kul i trenuje sztuki walki."
+      "image": "https://static.wikia.nocookie.net/dragonball/images/b/ba/Goku_anime_profile.png/revision/latest"
     },
     {
       "id": "bajka_037",
-      "type": "text",
       "answer": "Czarodziejka z Księżyca",
-      "hint": "Uczennica zamienia się w wojowniczkę i walczy z siłami ciemności."
+      "image": "https://static.wikia.nocookie.net/sailormoon/images/5/54/Sailor_Moon_Usagi_Tsukino_-_Manga.png/revision/latest"
     },
     {
       "id": "bajka_038",
-      "type": "text",
       "answer": "Yu-Gi-Oh!",
-      "hint": "Chłopiec gra w karty, a starożytny duch pomaga mu w pojedynkach."
+      "image": "https://static.wikia.nocookie.net/yugioh/images/7/73/Yugi_muto.png/revision/latest"
     },
     {
       "id": "bajka_039",
-      "type": "text",
       "answer": "SpongeBob Kanciastoporty",
-      "hint": "Gąbka mieszka w ananasie pod wodą i pracuje w barze z burgerami."
+      "image": "https://static.wikia.nocookie.net/spongebob/images/9/9f/Fjfjbfjbr.png/revision/latest"
     },
     {
       "id": "bajka_040",
-      "type": "text",
       "answer": "Laboratorium Dextera",
-      "hint": "Chłopiec-geniusz ukrywa laboratorium przed siostrą."
+      "image": "https://static.wikia.nocookie.net/dexterslab/images/f/f9/DexterS1-2.png/revision/latest"
     },
     {
       "id": "bajka_041",
-      "type": "text",
       "answer": "Atomówki",
-      "hint": "Trzy dziewczynki stworzone z cukru, przypraw i wszystkiego co najmilsze walczą ze złem."
+      "image": "https://static.wikia.nocookie.net/powerpuff/images/a/aa/Blossom2002photo.png/revision/latest"
     },
     {
       "id": "bajka_042",
-      "type": "text",
       "answer": "Johnny Bravo",
-      "hint": "Blond kulturysta bezskutecznie podrywa dziewczyny."
+      "image": "https://static.wikia.nocookie.net/johnnybravo/images/b/b4/Johnny_Bravo_%28character%29.png/revision/latest"
     },
     {
       "id": "bajka_043",
-      "type": "text",
       "answer": "Ed, Edd i Eddy",
-      "hint": "Trzej koledzy kombinują, jak zdobyć pieniądze na cukierki."
+      "image": "https://static.wikia.nocookie.net/cartoonnetwork/images/a/a0/Eddy_%28Image_Pose_1%29.png/revision/latest"
     },
     {
       "id": "bajka_044",
-      "type": "text",
       "answer": "Krowa i Kurczak",
-      "hint": "Krowa-superbohaterka ratuje świat, a jej brat kurczak tylko przeszkadza."
+      "image": "https://static.wikia.nocookie.net/cowandchicken/images/e/e2/Cow_300-1-.gif/revision/latest"
     },
     {
       "id": "bajka_045",
-      "type": "text",
       "answer": "Chojrak – tchórzliwy pies",
-      "hint": "Różowy pies boi się wszystkiego, ale broni swoich właścicieli."
+      "image": "https://static.wikia.nocookie.net/courage/images/3/39/Courage_model_pose.png/revision/latest"
     },
     {
       "id": "bajka_046",
-      "type": "text",
       "answer": "Bliźniaki Cramp",
-      "hint": "Rodzeństwo przeprowadza się do nawiedzonego miasta."
+      "image": "https://static.wikia.nocookie.net/grimadventures/images/2/2c/Billy4.png/revision/latest"
     },
     {
       "id": "bajka_047",
-      "type": "text",
       "answer": "Kim Kolwiek",
-      "hint": "Nastoletnia agentka ratuje świat między lekcjami."
+      "image": "https://static.wikia.nocookie.net/kimpossible/images/4/49/Kim_Possible_Mugshot.png/revision/latest"
     },
     {
       "id": "bajka_048",
-      "type": "text",
       "answer": "Lilo i Stich",
-      "hint": "Hawajska dziewczynka adoptuje niebieskiego kosmitę udającego psa."
+      "image": "https://static.wikia.nocookie.net/disney/images/b/b7/Profile_-_Stitch.jpg/revision/latest"
     },
     {
       "id": "bajka_049",
-      "type": "text",
       "answer": "Fineasz i Ferb",
-      "hint": "Bracia budują niezwykłe wynalazki przez całe wakacje."
+      "image": "https://static.wikia.nocookie.net/phineasandferb/images/e/ea/Profile_-_Phineas_Flynn.PNG/revision/latest"
     },
     {
       "id": "bajka_050",
-      "type": "text",
       "answer": "Pingwiny z Madagaskaru",
-      "hint": "Cztery pingwiny prowadzą tajne misje w zoo."
+      "image": "https://static.wikia.nocookie.net/penguinsofmadagascar/images/2/25/SkipperNew.png/revision/latest"
     },
     {
       "id": "bajka_051",
-      "type": "text",
       "answer": "Ben 10",
-      "hint": "Chłopiec znajduje zegarek, który zamienia go w kosmitów."
+      "image": "https://static.wikia.nocookie.net/ben10/images/9/9f/Ben_OV_crop.png/revision/latest"
     },
     {
       "id": "bajka_052",
-      "type": "text",
       "answer": "Awatar: Legenda Aanga",
-      "hint": "Ostatni mag powietrza musi opanować cztery żywioły."
+      "image": "https://static.wikia.nocookie.net/avatar/images/a/ae/Aang_at_Jasmine_Dragon.png/revision/latest"
     },
     {
       "id": "bajka_053",
-      "type": "text",
       "answer": "Bakugan",
-      "hint": "Dzieci rzucają kulami, które zamieniają się w walczące stwory."
+      "image": "https://static.wikia.nocookie.net/bakugan/images/f/f7/Bakugan_Dan.png/revision/latest"
     },
     {
       "id": "bajka_054",
-      "type": "text",
       "answer": "Wojownicze Żółwie Ninja",
-      "hint": "Cztery żółwie szkolone w ninjutsu walczą w kanałach Nowego Jorku."
+      "image": "https://static.wikia.nocookie.net/tmnt/images/b/bc/Leo_mirage.jpg/revision/latest"
     },
     {
       "id": "bajka_055",
-      "type": "text",
       "answer": "Power Rangers",
-      "hint": "Nastolatki w kolorowych kombinezonach łączą się w megazorda."
+      "image": "https://static.wikia.nocookie.net/powerrangers/images/c/c7/Mighty_Morphin_Red_Ranger_%28Jason_Lee_Scott%29_Profile.png/revision/latest"
     },
     {
       "id": "bajka_056",
-      "type": "text",
       "answer": "Batman",
-      "hint": "Zamaskowany mściciel broni Gotham przed Jokerem i innymi złoczyńcami."
+      "image": "https://static.wikia.nocookie.net/marvel_dc/images/a/a2/Batman_Vol_3_124_Textless.jpg/revision/latest"
     },
     {
       "id": "bajka_057",
-      "type": "text",
       "answer": "X-Men",
-      "hint": "Mutanci uczą się w szkole i bronią świata przed nietolerancją."
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/9/9e/Dark_Wolverine_Vol_1_77_Textless.jpg/revision/latest"
     },
     {
       "id": "bajka_058",
-      "type": "text",
       "answer": "Spider-Man",
-      "hint": "Nastolatek ugryziony przez pająka wspina się po ścianach i łapie przestępców."
+      "image": "https://static.wikia.nocookie.net/marveldatabase/images/a/ae/Amazing_Spider-Man_Vol_5_75_Lee_Virgin_Variant.jpg/revision/latest"
     },
     {
       "id": "bajka_059",
-      "type": "text",
       "answer": "Scooby-Doo",
-      "hint": "Pies i czwórka przyjaciół rozwiązują zagadki nawiedzonych miejsc."
+      "image": "https://static.wikia.nocookie.net/scoobydoo/images/5/53/Scooby-Doo.png/revision/latest"
     },
     {
       "id": "bajka_060",
-      "type": "text",
       "answer": "Kaczor Donald",
-      "hint": "Pechowy kaczor wpada w tarapaty razem z siostrzeńcami."
+      "image": "https://static.wikia.nocookie.net/disney/images/a/ab/Donald_Duck_Disney_1.png/revision/latest"
     },
     {
       "id": "bajka_061",
-      "type": "text",
       "answer": "Myszka Miki",
-      "hint": "Mysz w czerwonych spodenkach przeżywa przygody z przyjaciółmi."
+      "image": "https://static.wikia.nocookie.net/disney/images/2/2e/Disney_Mickey_Mouse.png/revision/latest"
     },
     {
       "id": "bajka_062",
-      "type": "text",
       "answer": "Zwariowane melodie",
-      "hint": "Królik Bugs przechytrza myśliwego, a kojot goni strusia pędziwiatra."
+      "image": "https://static.wikia.nocookie.net/looneytunes/images/f/f5/Bugs_Bunny_with_his_Carrot.png/revision/latest"
     },
     {
       "id": "bajka_063",
-      "type": "text",
       "answer": "Tom i Jerry",
-      "hint": "Kot bezskutecznie goni mysz po całym domu."
+      "image": "https://static.wikia.nocookie.net/tomandjerry/images/1/14/Tom_Cat_2.png/revision/latest"
     },
     {
       "id": "bajka_064",
-      "type": "text",
       "answer": "Muminki",
-      "hint": "Białe trolle mieszkają w dolinie i przeżywają łagodne przygody."
+      "image": "https://static.wikia.nocookie.net/moomin/images/8/8d/Moomin.webp/revision/latest"
     },
     {
       "id": "bajka_065",
-      "type": "text",
       "answer": "Smerfy",
-      "hint": "Niebieskie ludziki mieszkają w grzybkach i uciekają przed Gargamelem."
+      "image": "https://static.wikia.nocookie.net/smurfs/images/b/bd/Papa_Smurf123.png/revision/latest"
     },
     {
       "id": "bajka_066",
-      "type": "text",
       "answer": "Asterix i Obelix",
-      "hint": "Galijscy wojownicy bronią wioski przed Rzymianami dzięki magicznemu napojowi."
+      "image": "https://static.wikia.nocookie.net/asterix/images/e/eb/Asterix_the_Warrior_Render.png/revision/latest"
     },
     {
       "id": "bajka_067",
-      "type": "text",
       "answer": "Piotruś Pan",
-      "hint": "Chłopiec, który nie chce dorosnąć, zabiera dzieci do Nibylandii."
+      "image": "https://static.wikia.nocookie.net/disney/images/5/5e/Profile_-_Peter_Pan.jpeg/revision/latest"
     },
     {
       "id": "bajka_068",
-      "type": "text",
       "answer": "Pinokio",
-      "hint": "Drewniana kukiełka ożywa, a nos rośnie jej przy każdym kłamstwie."
+      "image": "https://static.wikia.nocookie.net/disney/images/9/9b/Profile_-_Pinocchio.jpeg/revision/latest"
     },
     {
       "id": "bajka_069",
-      "type": "text",
       "answer": "Alicja w Krainie Czarów",
-      "hint": "Dziewczynka wpada do nory królika i trafia do absurdalnego świata."
+      "image": "https://static.wikia.nocookie.net/disney/images/7/75/Profile_-_Alice.jpeg/revision/latest"
     },
     {
       "id": "bajka_070",
-      "type": "text",
       "answer": "Księga dżungli",
-      "hint": "Chłopiec wychowany przez wilki wraca do ludzkiej wioski."
+      "image": "https://static.wikia.nocookie.net/disney/images/3/3a/Profile_-_Mowgli.jpeg/revision/latest"
     },
     {
       "id": "bajka_071",
-      "type": "text",
       "answer": "101 dalmatyńczyków",
-      "hint": "Szczeniaki uciekają przed kobietą, która chce uszyć z nich futro."
+      "image": "https://static.wikia.nocookie.net/disney/images/3/3c/Profile_-_Pongo.png/revision/latest"
     },
     {
       "id": "bajka_072",
-      "type": "text",
       "answer": "Zakochany kundel",
-      "hint": "Dwa psy jedzą spaghetti i zakochują się w sobie."
+      "image": "https://static.wikia.nocookie.net/disney/images/0/06/Profile_-_Lady.jpeg/revision/latest"
     },
     {
       "id": "bajka_073",
-      "type": "text",
       "answer": "Aryskotraci",
-      "hint": "Kocia rodzina z Paryża trafia na wieś i wraca z pomocą dachowca."
+      "image": "https://static.wikia.nocookie.net/disney/images/e/eb/Profile_-_Duchess.jpeg/revision/latest"
     },
     {
       "id": "bajka_074",
-      "type": "text",
       "answer": "Robin Hood",
-      "hint": "Lis w zielonym kapturze okrada bogatych, by pomagać biednym."
+      "image": "https://static.wikia.nocookie.net/disney/images/4/42/Robin_Hood_Disney.jpg/revision/latest"
     },
     {
       "id": "bajka_075",
-      "type": "text",
       "answer": "Dzwoneczek",
-      "hint": "Mała wróżka z Nibylandii odkrywa swój talent."
+      "image": "https://static.wikia.nocookie.net/disney/images/7/76/Profile_-_Tinker_Bell.jpeg/revision/latest"
     },
     {
       "id": "bajka_076",
-      "type": "text",
       "answer": "Kubuś Puchatek",
-      "hint": "Miś o małym rozumku szuka miodu w Stumilowym Lesie."
+      "image": "https://static.wikia.nocookie.net/disney/images/0/03/Profile_-_Winnie_the_Pooh.png/revision/latest"
     },
     {
       "id": "bajka_077",
-      "type": "text",
       "answer": "Spirit",
-      "hint": "Dziki mustang nie daje się ujeździć i walczy o wolność."
+      "image": "https://static.wikia.nocookie.net/dreamworks/images/9/95/Spirit.jpg/revision/latest"
     },
     {
       "id": "bajka_078",
-      "type": "text",
       "answer": "Shrek 2",
-      "hint": "Ogr jedzie poznać teściów i musi zmierzyć się z wróżką chrzestną."
+      "image": "https://static.wikia.nocookie.net/shrek/images/5/5a/Fiona_Ogre_Forever_After_Portrait.png/revision/latest"
     },
     {
       "id": "bajka_079",
-      "type": "text",
       "answer": "Madagaskar 2",
-      "hint": "Zwierzęta z zoo próbują wrócić do domu samolotem."
+      "image": "https://static.wikia.nocookie.net/penguinsofmadagascar/images/f/fc/Marty-Transparent.png/revision/latest"
     },
     {
       "id": "bajka_080",
-      "type": "text",
       "answer": "Epoka lodowcowa 2: Odwilż",
-      "hint": "Zwierzęta uciekają przed powodzią po topnieniu lodowca."
+      "image": "https://static.wikia.nocookie.net/iceage/images/2/2e/Manny_full_size.png/revision/latest"
     }
   ]
 }
