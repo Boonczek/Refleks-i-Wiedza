@@ -1,0 +1,404 @@
+{
+  "id": "dania-kuchni-swiata",
+  "name": "Dania kuchni świata",
+  "icon": "Utensils",
+  "kind": "image",
+  "description": "Nazwij danie ze zdjęcia.",
+  "items": [
+    {
+      "id": "danie_001",
+      "answer": "Pizza",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Pizza-3007395.jpg/960px-Pizza-3007395.jpg"
+    },
+    {
+      "id": "danie_002",
+      "answer": "Hamburger",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/RedDot_Burger.jpg/960px-RedDot_Burger.jpg"
+    },
+    {
+      "id": "danie_003",
+      "answer": "Frytki",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/83/French_Fries.JPG"
+    },
+    {
+      "id": "danie_004",
+      "answer": "Hot dog",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Hot_dog_with_mustard.png/960px-Hot_dog_with_mustard.png"
+    },
+    {
+      "id": "danie_005",
+      "answer": "Sushi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Sushi_platter.jpg/960px-Sushi_platter.jpg"
+    },
+    {
+      "id": "danie_006",
+      "answer": "Ramen",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg/960px-Shoyu_Ramen%EF%BC%88Tokyo_Ramen%EF%BC%89_-_01.jpg"
+    },
+    {
+      "id": "danie_007",
+      "answer": "Pierogi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Pierogi_z_mas%C5%82em_-_2023.03.31.jpg/960px-Pierogi_z_mas%C5%82em_-_2023.03.31.jpg"
+    },
+    {
+      "id": "danie_008",
+      "answer": "Naleśniki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg/960px-Foodiesfeed.com_pouring-honey-on-pancakes-with-walnuts.jpg"
+    },
+    {
+      "id": "danie_009",
+      "answer": "Spaghetti",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/Spaghettoni.jpg/960px-Spaghettoni.jpg"
+    },
+    {
+      "id": "danie_010",
+      "answer": "Lasagne",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/Lasagne_-_stonesoup.jpg/960px-Lasagne_-_stonesoup.jpg"
+    },
+    {
+      "id": "danie_011",
+      "answer": "Tacos",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg/960px-001_Tacos_de_carnitas%2C_carne_asada_y_al_pastor.jpg"
+    },
+    {
+      "id": "danie_012",
+      "answer": "Burrito",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Burrito.JPG/960px-Burrito.JPG"
+    },
+    {
+      "id": "danie_013",
+      "answer": "Kebab",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Lula_kebab_2.jpg/960px-Lula_kebab_2.jpg"
+    },
+    {
+      "id": "danie_014",
+      "answer": "Falafel",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Falafels_2.jpg/960px-Falafels_2.jpg"
+    },
+    {
+      "id": "danie_015",
+      "answer": "Hummus",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Lebanese_style_hummus.jpg/960px-Lebanese_style_hummus.jpg"
+    },
+    {
+      "id": "danie_016",
+      "answer": "Curry",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Taj_Mahal_-_Lamb_Curry_Madras.jpg/960px-Taj_Mahal_-_Lamb_Curry_Madras.jpg"
+    },
+    {
+      "id": "danie_017",
+      "answer": "Pad thai",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Phat_Thai_kung_Chang_Khien_street_stall.jpg/960px-Phat_Thai_kung_Chang_Khien_street_stall.jpg"
+    },
+    {
+      "id": "danie_018",
+      "answer": "Sajgonki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Spring_Rolls_%283357696061%29.jpg/960px-Spring_Rolls_%283357696061%29.jpg"
+    },
+    {
+      "id": "danie_019",
+      "answer": "Dim sum",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Chinese_DimSum_%289023590541%29.jpg/960px-Chinese_DimSum_%289023590541%29.jpg"
+    },
+    {
+      "id": "danie_020",
+      "answer": "Gulasz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Gulyas080.jpg/960px-Gulyas080.jpg"
+    },
+    {
+      "id": "danie_021",
+      "answer": "Schabowy",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kotlet_Schabowy.jpg/960px-Kotlet_Schabowy.jpg"
+    },
+    {
+      "id": "danie_022",
+      "answer": "Bigos",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f2/Bigos_%281%29.jpg/960px-Bigos_%281%29.jpg"
+    },
+    {
+      "id": "danie_023",
+      "answer": "Barszcz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Borscht_served.jpg/960px-Borscht_served.jpg"
+    },
+    {
+      "id": "danie_024",
+      "answer": "Gołąbki",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/00101_Rindfleisch_-_Kohlroulade%2C_Podkarpackie.JPG"
+    },
+    {
+      "id": "danie_025",
+      "answer": "Kotlet mielony",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Frikadeller.jpg/960px-Frikadeller.jpg"
+    },
+    {
+      "id": "danie_026",
+      "answer": "Ryba z frytkami",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Fish_and_chips_blackpool.jpg/960px-Fish_and_chips_blackpool.jpg"
+    },
+    {
+      "id": "danie_027",
+      "answer": "Stek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/Steak_with_shitaki_mushrooms.jpg/960px-Steak_with_shitaki_mushrooms.jpg"
+    },
+    {
+      "id": "danie_028",
+      "answer": "Kurczak pieczony",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg/960px-Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg"
+    },
+    {
+      "id": "danie_029",
+      "answer": "Paella",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/01_Paella_Valenciana_original.jpg/960px-01_Paella_Valenciana_original.jpg"
+    },
+    {
+      "id": "danie_030",
+      "answer": "Risotto",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Risotto_with_speck_and_goat_cheese_%286101067436%29.jpg/960px-Risotto_with_speck_and_goat_cheese_%286101067436%29.jpg"
+    },
+    {
+      "id": "danie_031",
+      "answer": "Gnocchi",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Gnocchi_di_ricotta_burro_e_salvia.jpg"
+    },
+    {
+      "id": "danie_032",
+      "answer": "Ravioli",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Flickr_-_cyclonebill_-_Ravioli_med_skinke_og_asparges_i_mascarponecreme.jpg/960px-Flickr_-_cyclonebill_-_Ravioli_med_skinke_og_asparges_i_mascarponecreme.jpg"
+    },
+    {
+      "id": "danie_033",
+      "answer": "Tiramisu",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Tiramisu_-_Raffaele_Diomede.jpg/960px-Tiramisu_-_Raffaele_Diomede.jpg"
+    },
+    {
+      "id": "danie_034",
+      "answer": "Sernik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Baked_cheesecake_with_raspberries_and_blueberries.jpg/960px-Baked_cheesecake_with_raspberries_and_blueberries.jpg"
+    },
+    {
+      "id": "danie_035",
+      "answer": "Szarlotka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Apple_pie_14.jpg/960px-Apple_pie_14.jpg"
+    },
+    {
+      "id": "danie_036",
+      "answer": "Pączek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Polskie_p%C4%85czki.jpg/960px-Polskie_p%C4%85czki.jpg"
+    },
+    {
+      "id": "danie_037",
+      "answer": "Churros",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c6/Chocolate_con_churros_%2827343655726%29.jpg/960px-Chocolate_con_churros_%2827343655726%29.jpg"
+    },
+    {
+      "id": "danie_038",
+      "answer": "Gofr",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Waffles_with_Strawberries.jpg/960px-Waffles_with_Strawberries.jpg"
+    },
+    {
+      "id": "danie_039",
+      "answer": "Lody",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg"
+    },
+    {
+      "id": "danie_040",
+      "answer": "Ratatouille",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/37/Ratatouille_home_cooked.jpg"
+    },
+    {
+      "id": "danie_041",
+      "answer": "Bouillabaisse",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/24/Bullabessa.jpg"
+    },
+    {
+      "id": "danie_042",
+      "answer": "Fondue",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Fondue_dish.jpg/960px-Fondue_dish.jpg"
+    },
+    {
+      "id": "danie_043",
+      "answer": "Raclette",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2f/Raclette_20040817_140816.jpg/960px-Raclette_20040817_140816.jpg"
+    },
+    {
+      "id": "danie_044",
+      "answer": "Kisz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Quiche.jpg/960px-Quiche.jpg"
+    },
+    {
+      "id": "danie_045",
+      "answer": "Croissant",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Croissant-Petr_Kratochvil.jpg/960px-Croissant-Petr_Kratochvil.jpg"
+    },
+    {
+      "id": "danie_046",
+      "answer": "Bagietka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Baguettes%2C_Paris%2C_France_-_panoramio.jpg/960px-Baguettes%2C_Paris%2C_France_-_panoramio.jpg"
+    },
+    {
+      "id": "danie_047",
+      "answer": "Precelek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/BrezelnSalz02_%28cropped%29.JPG/960px-BrezelnSalz02_%28cropped%29.JPG"
+    },
+    {
+      "id": "danie_048",
+      "answer": "Bajgiel",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Bagel_with_sesame_3.jpg/960px-Bagel_with_sesame_3.jpg"
+    },
+    {
+      "id": "danie_049",
+      "answer": "Kanapka klubowa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Club_sandwich_at_Caf%C3%A9_Picnic.jpg/960px-Club_sandwich_at_Caf%C3%A9_Picnic.jpg"
+    },
+    {
+      "id": "danie_050",
+      "answer": "Cezar",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Caesar_salad_%282%29.jpg/960px-Caesar_salad_%282%29.jpg"
+    },
+    {
+      "id": "danie_051",
+      "answer": "Gazpacho",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Gazpacho_Malague%C3%B1o_con_su_%E2%80%9Cpica%C3%ADto%E2%80%9D_-_Moreno%2C_Playa_Burriana_%28cropped%29.jpg/960px-Gazpacho_Malague%C3%B1o_con_su_%E2%80%9Cpica%C3%ADto%E2%80%9D_-_Moreno%2C_Playa_Burriana_%28cropped%29.jpg"
+    },
+    {
+      "id": "danie_052",
+      "answer": "Tortilla hiszpańska",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg/960px-Tortilla_de_patata_-_San_Sebasti%C3%A1n.jpg"
+    },
+    {
+      "id": "danie_053",
+      "answer": "Moussaka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/MussakasMeMelitsanesKePatates01.JPG/960px-MussakasMeMelitsanesKePatates01.JPG"
+    },
+    {
+      "id": "danie_054",
+      "answer": "Gyros",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Pita_giros.JPG/960px-Pita_giros.JPG"
+    },
+    {
+      "id": "danie_055",
+      "answer": "Souvlaki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CE%BF%CF%85%CE%B2%CE%BB%CE%AC%CE%BA%CE%B9_-_panoramio.jpg/960px-%CE%95%CE%BB%CE%BB%CE%B7%CE%BD%CE%B9%CE%BA%CF%8C_%CE%A3%CE%BF%CF%85%CE%B2%CE%BB%CE%AC%CE%BA%CE%B9_-_panoramio.jpg"
+    },
+    {
+      "id": "danie_056",
+      "answer": "Tzatziki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/Cacik-1.jpg/960px-Cacik-1.jpg"
+    },
+    {
+      "id": "danie_057",
+      "answer": "Dolma",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Speca_te_mbushura_me_mish.JPG/960px-Speca_te_mbushura_me_mish.JPG"
+    },
+    {
+      "id": "danie_058",
+      "answer": "Baklava",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Baklava%281%29.png"
+    },
+    {
+      "id": "danie_059",
+      "answer": "Kuskus",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg/960px-Moroccan_cuscus%2C_from_Casablanca%2C_September_2018.jpg"
+    },
+    {
+      "id": "danie_060",
+      "answer": "Tagine",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Tajine-marocain-un-plat-varie-et-sain_%28cropped%29.jpg"
+    },
+    {
+      "id": "danie_061",
+      "answer": "Samosa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Samosas%2C_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_%2801%29.jpg/960px-Samosas%2C_snack_food_at_Wikipedia%27s_16th_Birthday_celebration_in_Chittagong_%2801%29.jpg"
+    },
+    {
+      "id": "danie_062",
+      "answer": "Biryani",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%22Hyderabadi_Dum_Biryani%22.jpg/960px-%22Hyderabadi_Dum_Biryani%22.jpg"
+    },
+    {
+      "id": "danie_063",
+      "answer": "Naan",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Annapurna_Naan.jpg/960px-Annapurna_Naan.jpg"
+    },
+    {
+      "id": "danie_064",
+      "answer": "Pho",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Bowl_of_Meatball_pho.jpg/960px-Bowl_of_Meatball_pho.jpg"
+    },
+    {
+      "id": "danie_065",
+      "answer": "Kimchi",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Various_kimchi.jpg"
+    },
+    {
+      "id": "danie_066",
+      "answer": "Bibimbap",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/Dolsot-bibimbap.jpg/960px-Dolsot-bibimbap.jpg"
+    },
+    {
+      "id": "danie_067",
+      "answer": "Tempura",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Tempura_01.jpg/960px-Tempura_01.jpg"
+    },
+    {
+      "id": "danie_068",
+      "answer": "Sashimi",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/241109_Shigaraki_ware_Koga_Shiga_pref_Japan01s3.jpg/960px-241109_Shigaraki_ware_Koga_Shiga_pref_Japan01s3.jpg"
+    },
+    {
+      "id": "danie_069",
+      "answer": "Udon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/%E9%B6%8F%E5%A4%A9%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93.jpg/960px-%E9%B6%8F%E5%A4%A9%E3%81%AE%E3%81%86%E3%81%A9%E3%82%93.jpg"
+    },
+    {
+      "id": "danie_070",
+      "answer": "Tom yum",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Tom_yam_kung_maenam.jpg/960px-Tom_yam_kung_maenam.jpg"
+    },
+    {
+      "id": "danie_071",
+      "answer": "Satay",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sate_Udang.JPG/960px-Sate_Udang.JPG"
+    },
+    {
+      "id": "danie_072",
+      "answer": "Nasi goreng",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Nasi_Goreng_Kampung_%2811967588375%29.jpg/960px-Nasi_Goreng_Kampung_%2811967588375%29.jpg"
+    },
+    {
+      "id": "danie_073",
+      "answer": "Poutine",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Food_at_WIkimanian_2017_02.jpg/960px-Food_at_WIkimanian_2017_02.jpg"
+    },
+    {
+      "id": "danie_074",
+      "answer": "Ceviche",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Cebiche_de_corvina.JPG/960px-Cebiche_de_corvina.JPG"
+    },
+    {
+      "id": "danie_075",
+      "answer": "Empanada",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Tapa_de_empanadillitas.JPG/960px-Tapa_de_empanadillitas.JPG"
+    },
+    {
+      "id": "danie_076",
+      "answer": "Arepa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Arepitas_Food_Macro.jpg/960px-Arepitas_Food_Macro.jpg"
+    },
+    {
+      "id": "danie_077",
+      "answer": "Feijoada",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/90/Feijoada_%C3%A0_transmontada.jpg"
+    },
+    {
+      "id": "danie_078",
+      "answer": "Asado",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Asado_2005.jpg"
+    },
+    {
+      "id": "danie_079",
+      "answer": "Chili con carne",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/50/Bowl_of_chili.jpg/960px-Bowl_of_chili.jpg"
+    }
+  ]
+}

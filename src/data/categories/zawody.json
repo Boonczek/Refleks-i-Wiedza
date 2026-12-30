@@ -1,0 +1,374 @@
+{
+  "id": "zawody",
+  "name": "Zawody",
+  "icon": "HardHat",
+  "kind": "image",
+  "description": "Nazwij zawód osoby na zdjęciu.",
+  "items": [
+    {
+      "id": "zawod_001",
+      "answer": "Lekarz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Flickr_-_DFID_-_A_female_doctor_with_the_International_Medical_Corps_examines_a_young_boy_at_a_mobile_health_clinic_in_Pakistan.jpg/960px-Flickr_-_DFID_-_A_female_doctor_with_the_International_Medical_Corps_examines_a_young_boy_at_a_mobile_health_clinic_in_Pakistan.jpg"
+    },
+    {
+      "id": "zawod_002",
+      "answer": "Pielęgniarka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Nurse_checks_blood_pressure.jpg/960px-Nurse_checks_blood_pressure.jpg"
+    },
+    {
+      "id": "zawod_003",
+      "answer": "Nauczyciel",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg/960px-A_public_high_school_teacher_in_a_classroom_in_the_United_States_08.jpg"
+    },
+    {
+      "id": "zawod_004",
+      "answer": "Strażak",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/FiremenFightBurningBarn.jpg/960px-FiremenFightBurningBarn.jpg"
+    },
+    {
+      "id": "zawod_005",
+      "answer": "Policjant",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Day_273_-_West_Midlands_Police_-_Policing_outside_the_Bullring_%288033001219%29.jpg/960px-Day_273_-_West_Midlands_Police_-_Policing_outside_the_Bullring_%288033001219%29.jpg"
+    },
+    {
+      "id": "zawod_006",
+      "answer": "Kucharz",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Chef.jpg"
+    },
+    {
+      "id": "zawod_007",
+      "answer": "Kelner",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Annie_O%27Black_1973.jpg/960px-Annie_O%27Black_1973.jpg"
+    },
+    {
+      "id": "zawod_008",
+      "answer": "Piekarz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/USS_John_C._Stennis_baker.jpg/960px-USS_John_C._Stennis_baker.jpg"
+    },
+    {
+      "id": "zawod_009",
+      "answer": "Rzeźnik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/Wiki_Loves_Mett_P1020898.JPG/960px-Wiki_Loves_Mett_P1020898.JPG"
+    },
+    {
+      "id": "zawod_010",
+      "answer": "Fryzjer",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Frisoerin_%28fcm%29.jpg/960px-Frisoerin_%28fcm%29.jpg"
+    },
+    {
+      "id": "zawod_011",
+      "answer": "Krawiec",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c2/A_Tailor_at_Work_%286920059143%29.jpg"
+    },
+    {
+      "id": "zawod_012",
+      "answer": "Szewc",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Schuhmacher-1568.png"
+    },
+    {
+      "id": "zawod_013",
+      "answer": "Stolarz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/PalmercarpenterA.jpg/960px-PalmercarpenterA.jpg"
+    },
+    {
+      "id": "zawod_014",
+      "answer": "Murarz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kuben_murer.jpg/960px-Kuben_murer.jpg"
+    },
+    {
+      "id": "zawod_015",
+      "answer": "Elektryk",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/US_Navy_040902-N-7683J-003_Electrician%27s_Mate_3rd_Class_Tayo_Gbadebo_from_Lagos%2C_Nigeria%2C_rewires_the_motor_from_an_Aqueous_Film_Forming_Foam_%28AFFF%29_Sprinkler_System%27s_pump.jpg/960px-thumbnail.jpg"
+    },
+    {
+      "id": "zawod_016",
+      "answer": "Hydraulik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Plumber_at_work.jpg/960px-Plumber_at_work.jpg"
+    },
+    {
+      "id": "zawod_017",
+      "answer": "Malarz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Painter_at_work.jpg/960px-Painter_at_work.jpg"
+    },
+    {
+      "id": "zawod_018",
+      "answer": "Ogrodnik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Gardener.jpg/960px-Gardener.jpg"
+    },
+    {
+      "id": "zawod_019",
+      "answer": "Rolnik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/81/Woman_at_work%2C_Gujarat.jpg/960px-Woman_at_work%2C_Gujarat.jpg"
+    },
+    {
+      "id": "zawod_020",
+      "answer": "Rybak",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Belgian_Fishermen_in_the_British_Fishing_Village_of_Brixham%2C_Devon_in_1944_TR1868.jpg"
+    },
+    {
+      "id": "zawod_021",
+      "answer": "Pilot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Lt_Mike_Hunter_1.jpg/960px-Lt_Mike_Hunter_1.jpg"
+    },
+    {
+      "id": "zawod_022",
+      "answer": "Stewardesa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Austrian_Crew_-_8961564592.jpg/960px-Austrian_Crew_-_8961564592.jpg"
+    },
+    {
+      "id": "zawod_023",
+      "answer": "Marynarz",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/06/Kristina_Regina_wheelhouse.jpg"
+    },
+    {
+      "id": "zawod_024",
+      "answer": "Listonosz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/NYPL_1814_postman.jpg/960px-NYPL_1814_postman.jpg"
+    },
+    {
+      "id": "zawod_025",
+      "answer": "Kasjer",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Cashier_at_her_register.jpg/960px-Cashier_at_her_register.jpg"
+    },
+    {
+      "id": "zawod_026",
+      "answer": "Sprzedawca",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Shopkeeper.jpg/960px-Shopkeeper.jpg"
+    },
+    {
+      "id": "zawod_027",
+      "answer": "Bibliotekarz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Jennifer_Crowell%2C_56th_Force_Support_Squadron_library_director%2C_helps_Airman_1st_Class_Zoie_Cox%2C_56th_Fighter_Wing_Public_Affairs_photojournalist%2C_find_an_entry_in_a_book_April_8%2C_2019%2C_at_Luke_Air_Force_Base%2C_Ariz.jpg/960px-thumbnail.jpg"
+    },
+    {
+      "id": "zawod_028",
+      "answer": "Dziennikarz",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/85/Phoenix_Heinz_Abel_1.jpg"
+    },
+    {
+      "id": "zawod_029",
+      "answer": "Fotograf",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Photograph_of_a_Photographer.jpg/960px-Photograph_of_a_Photographer.jpg"
+    },
+    {
+      "id": "zawod_030",
+      "answer": "Muzyk",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Joan_Baez_and_Bob_Dylan.jpg/960px-Joan_Baez_and_Bob_Dylan.jpg"
+    },
+    {
+      "id": "zawod_031",
+      "answer": "Tancerz",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/38/Two_dancers.jpg"
+    },
+    {
+      "id": "zawod_032",
+      "answer": "Sportowiec",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Jim_Thorpe%2C_1912_Summer_Olympics.jpg/960px-Jim_Thorpe%2C_1912_Summer_Olympics.jpg"
+    },
+    {
+      "id": "zawod_033",
+      "answer": "Sędzia",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/11/ICJ-CJI_hearing_1.jpg"
+    },
+    {
+      "id": "zawod_034",
+      "answer": "Prawnik",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Helena_Normanton.jpg"
+    },
+    {
+      "id": "zawod_035",
+      "answer": "Architekt",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Architect.png/960px-Architect.png"
+    },
+    {
+      "id": "zawod_036",
+      "answer": "Inżynier",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kitty_Joyner_-_Electrical_Engineer_-_GPN-2000-001933.jpg/960px-Kitty_Joyner_-_Electrical_Engineer_-_GPN-2000-001933.jpg"
+    },
+    {
+      "id": "zawod_037",
+      "answer": "Programista",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Two_women_operating_ENIAC_%28full_resolution%29.jpg/960px-Two_women_operating_ENIAC_%28full_resolution%29.jpg"
+    },
+    {
+      "id": "zawod_038",
+      "answer": "Naukowiec",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pierre_and_Marie_Curie.jpg/960px-Pierre_and_Marie_Curie.jpg"
+    },
+    {
+      "id": "zawod_039",
+      "answer": "Weterynarz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Surgery_performed_on_a_domestic_cat.jpg/960px-Surgery_performed_on_a_domestic_cat.jpg"
+    },
+    {
+      "id": "zawod_040",
+      "answer": "Dentysta",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/US_Navy_030124-N-1328C-510_Navy_dentist_treats_patients_aboard_ship.jpg/960px-US_Navy_030124-N-1328C-510_Navy_dentist_treats_patients_aboard_ship.jpg"
+    },
+    {
+      "id": "zawod_041",
+      "answer": "Farmaceuta",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Man_consults_with_pharmacist_%282%29.jpg/960px-Man_consults_with_pharmacist_%282%29.jpg"
+    },
+    {
+      "id": "zawod_042",
+      "answer": "Ratownik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/ACTAS_Paramedics-photo.jpg/960px-ACTAS_Paramedics-photo.jpg"
+    },
+    {
+      "id": "zawod_043",
+      "answer": "Żołnierz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/2ID_Recon_Baghdad.jpg/960px-2ID_Recon_Baghdad.jpg"
+    },
+    {
+      "id": "zawod_044",
+      "answer": "Górnik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Trepca_Miners_%2824876825%29.jpeg/960px-Trepca_Miners_%2824876825%29.jpeg"
+    },
+    {
+      "id": "zawod_045",
+      "answer": "Spawacz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/AlfredPalmerwelder1.jpg/960px-AlfredPalmerwelder1.jpg"
+    },
+    {
+      "id": "zawod_046",
+      "answer": "Mechanik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/2008-04-17_1989_Saab_900_Turbo_getting_new_tyres.jpg/960px-2008-04-17_1989_Saab_900_Turbo_getting_new_tyres.jpg"
+    },
+    {
+      "id": "zawod_047",
+      "answer": "Kierowca autobusu",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/86/Driver_Dave_Marshall_The_Friendly_Bus_Driver.jpg"
+    },
+    {
+      "id": "zawod_048",
+      "answer": "Maszynista",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/DSB_train_driver_in_1987.jpg"
+    },
+    {
+      "id": "zawod_049",
+      "answer": "Kontroler lotów",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Air_traffic_controller_Skyguide_at_Airport_Zurich.jpg/960px-Air_traffic_controller_Skyguide_at_Airport_Zurich.jpg"
+    },
+    {
+      "id": "zawod_050",
+      "answer": "Archeolog",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Dolina-Pano-3_%28cropped%29.jpg/960px-Dolina-Pano-3_%28cropped%29.jpg"
+    },
+    {
+      "id": "zawod_051",
+      "answer": "Astronauta",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/A_Man_on_the_Moon%2C_AS11-40-5903.jpg/960px-A_Man_on_the_Moon%2C_AS11-40-5903.jpg"
+    },
+    {
+      "id": "zawod_052",
+      "answer": "Dyrygent",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Leonard_Bernstein_-_1950s.JPG"
+    },
+    {
+      "id": "zawod_053",
+      "answer": "Rzeźbiarz",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/27/Sculptor_at_work.jpg"
+    },
+    {
+      "id": "zawod_054",
+      "answer": "Kowal",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/A_blacksmith_at_work.jpg/960px-A_blacksmith_at_work.jpg"
+    },
+    {
+      "id": "zawod_055",
+      "answer": "Jubiler",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Jewellery_studio_in_S%C3%A3o_Paulo_03.jpg/960px-Jewellery_studio_in_S%C3%A3o_Paulo_03.jpg"
+    },
+    {
+      "id": "zawod_056",
+      "answer": "Krawcowa",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Cutting_out_fabric.jpg/960px-Cutting_out_fabric.jpg"
+    },
+    {
+      "id": "zawod_057",
+      "answer": "Kosmetyczka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Elisabeth-Sigmund1957-Schweden.jpg/960px-Elisabeth-Sigmund1957-Schweden.jpg"
+    },
+    {
+      "id": "zawod_058",
+      "answer": "Masażysta",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Spa_Picture_2.jpg/960px-Spa_Picture_2.jpg"
+    },
+    {
+      "id": "zawod_059",
+      "answer": "Ratownik wodny",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Lifeguard_jumping_into_action%2C_Ocean_City%2C_June_27_%2C2007.jpg/960px-Lifeguard_jumping_into_action%2C_Ocean_City%2C_June_27_%2C2007.jpg"
+    },
+    {
+      "id": "zawod_060",
+      "answer": "Przewodnik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/32/Tour_Guide.jpg/960px-Tour_Guide.jpg"
+    },
+    {
+      "id": "zawod_061",
+      "answer": "Detektyw",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/65/Oklahoma_City_Police_Homicide_Detectives.jpeg"
+    },
+    {
+      "id": "zawod_062",
+      "answer": "Kominiarz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Chimneysweep.png/960px-Chimneysweep.png"
+    },
+    {
+      "id": "zawod_063",
+      "answer": "Drwal",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/A_lumberjack_standing_at_the_base_of_a_huge_tree_showing_a_cut_in_the_tree%2C_ca.1900_%28CHS-3368%29.jpg/960px-A_lumberjack_standing_at_the_base_of_a_huge_tree_showing_a_cut_in_the_tree%2C_ca.1900_%28CHS-3368%29.jpg"
+    },
+    {
+      "id": "zawod_064",
+      "answer": "Pszczelarz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Beekeeper_keeping_bees.jpg/960px-Beekeeper_keeping_bees.jpg"
+    },
+    {
+      "id": "zawod_065",
+      "answer": "Winiarz",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Vigneron.jpg"
+    },
+    {
+      "id": "zawod_066",
+      "answer": "Cukiernik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Konditor_bei_der_Arbeit_BMK.jpg/960px-Konditor_bei_der_Arbeit_BMK.jpg"
+    },
+    {
+      "id": "zawod_067",
+      "answer": "Barista",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Gwilym_Davies.jpg"
+    },
+    {
+      "id": "zawod_068",
+      "answer": "Sommelier",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/78/Sommelier_F.I.S.A.R..jpg"
+    },
+    {
+      "id": "zawod_069",
+      "answer": "Kurator",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/LBJ_Foundation_DIG14005_035_%2832274126330%29.jpg/960px-LBJ_Foundation_DIG14005_035_%2832274126330%29.jpg"
+    },
+    {
+      "id": "zawod_070",
+      "answer": "Meteorolog",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Project_Vortex-_filming_a_potentially_tornadogenic_storm.jpg/960px-Project_Vortex-_filming_a_potentially_tornadogenic_storm.jpg"
+    },
+    {
+      "id": "zawod_071",
+      "answer": "Geolog",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Photo_Geologist_at_work_1953_-_Touring_Club_Italiano_07_0390.jpg/960px-Photo_Geologist_at_work_1953_-_Touring_Club_Italiano_07_0390.jpg"
+    },
+    {
+      "id": "zawod_072",
+      "answer": "Biolog",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Biologist_at_work_in_the_pre-PCR_laboratory._Institute_of_Systematics_and_Evolution_of_Animals_Polish_Academy_of_Sciences_in_Cracov.jpg"
+    },
+    {
+      "id": "zawod_073",
+      "answer": "Chemik",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Female_chemist_working_in_laboratory._-_DPLA_-_92e8df67b53827e826aa093832fa396e.jpg"
+    }
+  ]
+}

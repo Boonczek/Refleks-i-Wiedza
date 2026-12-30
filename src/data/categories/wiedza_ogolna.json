@@ -1,0 +1,489 @@
+{
+  "id": "wiedza-ogolna",
+  "name": "Wiedza ogólna",
+  "icon": "Brain",
+  "kind": "text",
+  "description": "Odpowiedz na pytanie z wiedzy ogólnej.",
+  "items": [
+    {
+      "id": "wiedza_001",
+      "type": "text",
+      "answer": "Warszawa",
+      "hint": "Stolica Polski?"
+    },
+    {
+      "id": "wiedza_002",
+      "type": "text",
+      "answer": "Wisła",
+      "hint": "Najdłuższa rzeka w Polsce?"
+    },
+    {
+      "id": "wiedza_003",
+      "type": "text",
+      "answer": "366",
+      "hint": "Ile dni ma rok przestępny?"
+    },
+    {
+      "id": "wiedza_004",
+      "type": "text",
+      "answer": "Spokojny",
+      "hint": "Jak nazywa się największy ocean?"
+    },
+    {
+      "id": "wiedza_005",
+      "type": "text",
+      "answer": "Kangur",
+      "hint": "Które zwierzę jest symbolem Australii i skacze?"
+    },
+    {
+      "id": "wiedza_006",
+      "type": "text",
+      "answer": "7",
+      "hint": "Ile kontynentów wyróżnia się najczęściej?"
+    },
+    {
+      "id": "wiedza_007",
+      "type": "text",
+      "answer": "Księżyc",
+      "hint": "Jak nazywa się naturalny satelita Ziemi?"
+    },
+    {
+      "id": "wiedza_008",
+      "type": "text",
+      "answer": "Paryż",
+      "hint": "Stolica Francji?"
+    },
+    {
+      "id": "wiedza_009",
+      "type": "text",
+      "answer": "Tlen",
+      "hint": "Jaki gaz wdychamy, a rośliny go wydzielają?"
+    },
+    {
+      "id": "wiedza_010",
+      "type": "text",
+      "answer": "3",
+      "hint": "Ile boków ma trójkąt?"
+    },
+    {
+      "id": "wiedza_011",
+      "type": "text",
+      "answer": "Tatry",
+      "hint": "Najwyższe góry w Polsce?"
+    },
+    {
+      "id": "wiedza_012",
+      "type": "text",
+      "answer": "Adam Mickiewicz",
+      "hint": "Kto napisał Pana Tadeusza?"
+    },
+    {
+      "id": "wiedza_013",
+      "type": "text",
+      "answer": "Rzym",
+      "hint": "Stolica Włoch?"
+    },
+    {
+      "id": "wiedza_014",
+      "type": "text",
+      "answer": "Fotosynteza",
+      "hint": "Jak nazywa się proces, w którym rośliny wytwarzają pokarm ze światła?"
+    },
+    {
+      "id": "wiedza_015",
+      "type": "text",
+      "answer": "60",
+      "hint": "Ile minut ma godzina?"
+    },
+    {
+      "id": "wiedza_016",
+      "type": "text",
+      "answer": "Jowisz",
+      "hint": "Największa planeta Układu Słonecznego?"
+    },
+    {
+      "id": "wiedza_017",
+      "type": "text",
+      "answer": "Berlin",
+      "hint": "Stolica Niemiec?"
+    },
+    {
+      "id": "wiedza_018",
+      "type": "text",
+      "answer": "Owca",
+      "hint": "Jakie zwierzę daje wełnę?"
+    },
+    {
+      "id": "wiedza_019",
+      "type": "text",
+      "answer": "Egipt",
+      "hint": "W którym kraju leży piramida Cheopsa?"
+    },
+    {
+      "id": "wiedza_020",
+      "type": "text",
+      "answer": "Mars",
+      "hint": "Jak nazywa się czerwona planeta?"
+    },
+    {
+      "id": "wiedza_021",
+      "type": "text",
+      "answer": "Madryt",
+      "hint": "Stolica Hiszpanii?"
+    },
+    {
+      "id": "wiedza_022",
+      "type": "text",
+      "answer": "11",
+      "hint": "Ile zawodników gra w drużynie piłkarskiej na boisku?"
+    },
+    {
+      "id": "wiedza_023",
+      "type": "text",
+      "answer": "Płetwal błękitny",
+      "hint": "Największy ssak na świecie?"
+    },
+    {
+      "id": "wiedza_024",
+      "type": "text",
+      "answer": "Praga",
+      "hint": "Stolica Czech?"
+    },
+    {
+      "id": "wiedza_025",
+      "type": "text",
+      "answer": "Rtęć",
+      "hint": "Jaki metal jest w termometrach rtęciowych?"
+    },
+    {
+      "id": "wiedza_026",
+      "type": "text",
+      "answer": "Leonardo da Vinci",
+      "hint": "Kto namalował Mona Lisę?"
+    },
+    {
+      "id": "wiedza_027",
+      "type": "text",
+      "answer": "Londyn",
+      "hint": "Stolica Wielkiej Brytanii?"
+    },
+    {
+      "id": "wiedza_028",
+      "type": "text",
+      "answer": "Tokio",
+      "hint": "Jak nazywa się stolica Japonii?"
+    },
+    {
+      "id": "wiedza_029",
+      "type": "text",
+      "answer": "7",
+      "hint": "Ile kolorów ma tęcza w szkolnym wyliczeniu?"
+    },
+    {
+      "id": "wiedza_030",
+      "type": "text",
+      "answer": "Arktyczny",
+      "hint": "Najmniejszy ocean?"
+    },
+    {
+      "id": "wiedza_031",
+      "type": "text",
+      "answer": "Wiedeń",
+      "hint": "Stolica Austrii?"
+    },
+    {
+      "id": "wiedza_032",
+      "type": "text",
+      "answer": "Święto Niepodległości",
+      "hint": "Jakie święto obchodzimy 11 listopada w Polsce?"
+    },
+    {
+      "id": "wiedza_033",
+      "type": "text",
+      "answer": "Antarktyda",
+      "hint": "Który kontynent jest pokryty lodem?"
+    },
+    {
+      "id": "wiedza_034",
+      "type": "text",
+      "answer": "Ateny",
+      "hint": "Stolica Grecji?"
+    },
+    {
+      "id": "wiedza_035",
+      "type": "text",
+      "answer": "Euro",
+      "hint": "Jak nazywa się waluta Unii Europejskiej w większości krajów?"
+    },
+    {
+      "id": "wiedza_036",
+      "type": "text",
+      "answer": "6",
+      "hint": "Ile strun ma klasyczna gitara?"
+    },
+    {
+      "id": "wiedza_037",
+      "type": "text",
+      "answer": "Nil",
+      "hint": "Najdłuższa rzeka świata według popularnego ujęcia?"
+    },
+    {
+      "id": "wiedza_038",
+      "type": "text",
+      "answer": "Lizbona",
+      "hint": "Stolica Portugalii?"
+    },
+    {
+      "id": "wiedza_039",
+      "type": "text",
+      "answer": "Neil Armstrong",
+      "hint": "Kto był pierwszym człowiekiem na Księżycu?"
+    },
+    {
+      "id": "wiedza_040",
+      "type": "text",
+      "answer": "Sahara",
+      "hint": "Jak nazywa się największa pustynia gorąca?"
+    },
+    {
+      "id": "wiedza_041",
+      "type": "text",
+      "answer": "Sztokholm",
+      "hint": "Stolica Szwecji?"
+    },
+    {
+      "id": "wiedza_042",
+      "type": "text",
+      "answer": "3",
+      "hint": "Ile serc ma ośmiornica?"
+    },
+    {
+      "id": "wiedza_043",
+      "type": "text",
+      "answer": "Mount Everest",
+      "hint": "Jak nazywa się najwyższy szczyt świata?"
+    },
+    {
+      "id": "wiedza_044",
+      "type": "text",
+      "answer": "Oslo",
+      "hint": "Stolica Norwegii?"
+    },
+    {
+      "id": "wiedza_045",
+      "type": "text",
+      "answer": "Złoto",
+      "hint": "Który pierwiastek ma symbol Au?"
+    },
+    {
+      "id": "wiedza_046",
+      "type": "text",
+      "answer": "Rzym",
+      "hint": "W którym mieście stoi Koloseum?"
+    },
+    {
+      "id": "wiedza_047",
+      "type": "text",
+      "answer": "Budapeszt",
+      "hint": "Stolica Węgier?"
+    },
+    {
+      "id": "wiedza_048",
+      "type": "text",
+      "answer": "Astronomia",
+      "hint": "Jak nazywa się nauka o gwiazdach i planetach?"
+    },
+    {
+      "id": "wiedza_049",
+      "type": "text",
+      "answer": "6",
+      "hint": "Ile lat trwała II wojna światowa, licząc od 1939 do 1945?"
+    },
+    {
+      "id": "wiedza_050",
+      "type": "text",
+      "answer": "Helsinki",
+      "hint": "Stolica Finlandii?"
+    },
+    {
+      "id": "wiedza_051",
+      "type": "text",
+      "answer": "Sowa",
+      "hint": "Jakie zwierzę jest symbolem mądrości i poluje nocą?"
+    },
+    {
+      "id": "wiedza_052",
+      "type": "text",
+      "answer": "Bałtyckie",
+      "hint": "Które morze oblewa północ Polski?"
+    },
+    {
+      "id": "wiedza_053",
+      "type": "text",
+      "answer": "Dublin",
+      "hint": "Stolica Irlandii?"
+    },
+    {
+      "id": "wiedza_054",
+      "type": "text",
+      "answer": "Skórka",
+      "hint": "Jak nazywa się twarda zewnętrzna część chleba?"
+    },
+    {
+      "id": "wiedza_055",
+      "type": "text",
+      "answer": "Mazurek Dąbrowskiego",
+      "hint": "Jak nazywa się hymn Polski?"
+    },
+    {
+      "id": "wiedza_056",
+      "type": "text",
+      "answer": "Bruksela",
+      "hint": "Stolica Belgii?"
+    },
+    {
+      "id": "wiedza_057",
+      "type": "text",
+      "answer": "8",
+      "hint": "Ile planet krąży wokół Słońca?"
+    },
+    {
+      "id": "wiedza_058",
+      "type": "text",
+      "answer": "Ottawa",
+      "hint": "Jak nazywa się stolica Kanady?"
+    },
+    {
+      "id": "wiedza_059",
+      "type": "text",
+      "answer": "Azja",
+      "hint": "Który kontynent jest największy?"
+    },
+    {
+      "id": "wiedza_060",
+      "type": "text",
+      "answer": "Berno",
+      "hint": "Stolica Szwajcarii?"
+    },
+    {
+      "id": "wiedza_061",
+      "type": "text",
+      "answer": "Barometr",
+      "hint": "Jak nazywa się przyrząd do mierzenia ciśnienia?"
+    },
+    {
+      "id": "wiedza_062",
+      "type": "text",
+      "answer": "1918",
+      "hint": "W którym roku Polska odzyskała niepodległość po zaborach?"
+    },
+    {
+      "id": "wiedza_063",
+      "type": "text",
+      "answer": "Zagrzeb",
+      "hint": "Stolica Chorwacji?"
+    },
+    {
+      "id": "wiedza_064",
+      "type": "text",
+      "answer": "Strzemiączko",
+      "hint": "Jak nazywa się najmniejsza kość w ludzkim ciele, w uchu?"
+    },
+    {
+      "id": "wiedza_065",
+      "type": "text",
+      "answer": "Atlantycki",
+      "hint": "Który ocean leży między Ameryką a Europą?"
+    },
+    {
+      "id": "wiedza_066",
+      "type": "text",
+      "answer": "Kopenhaga",
+      "hint": "Stolica Danii?"
+    },
+    {
+      "id": "wiedza_067",
+      "type": "text",
+      "answer": "Trójkąt równoboczny",
+      "hint": "Jak nazywa się figura z trzema bokami równymi?"
+    },
+    {
+      "id": "wiedza_068",
+      "type": "text",
+      "answer": "Krzysztof Kolumb",
+      "hint": "Kto odkrył Amerykę w 1492 roku według szkolnego ujęcia?"
+    },
+    {
+      "id": "wiedza_069",
+      "type": "text",
+      "answer": "Amsterdam",
+      "hint": "Stolica Holandii?"
+    },
+    {
+      "id": "wiedza_070",
+      "type": "text",
+      "answer": "Grenlandia",
+      "hint": "Jak nazywa się największa wyspa świata?"
+    },
+    {
+      "id": "wiedza_071",
+      "type": "text",
+      "answer": "100",
+      "hint": "Ile wynosi temperatura wrzenia wody w skali Celsjusza?"
+    },
+    {
+      "id": "wiedza_072",
+      "type": "text",
+      "answer": "Bukareszt",
+      "hint": "Stolica Rumunii?"
+    },
+    {
+      "id": "wiedza_073",
+      "type": "text",
+      "answer": "Canberra",
+      "hint": "Jak nazywa się stolica Australii?"
+    },
+    {
+      "id": "wiedza_074",
+      "type": "text",
+      "answer": "Dwutlenek węgla",
+      "hint": "Który gaz cieplarniany wydychamy?"
+    },
+    {
+      "id": "wiedza_075",
+      "type": "text",
+      "answer": "Bratysława",
+      "hint": "Stolica Słowacji?"
+    },
+    {
+      "id": "wiedza_076",
+      "type": "text",
+      "answer": "Równik",
+      "hint": "Jak nazywa się linia dzieląca Ziemię na półkulę północną i południową?"
+    },
+    {
+      "id": "wiedza_077",
+      "type": "text",
+      "answer": "Henryk Sienkiewicz",
+      "hint": "Kto napisał Quo vadis?"
+    },
+    {
+      "id": "wiedza_078",
+      "type": "text",
+      "answer": "Wilno",
+      "hint": "Stolica Litwy?"
+    },
+    {
+      "id": "wiedza_079",
+      "type": "text",
+      "answer": "Rów Mariański",
+      "hint": "Jak nazywa się najgłębszy rów oceaniczny?"
+    },
+    {
+      "id": "wiedza_080",
+      "type": "text",
+      "answer": "206",
+      "hint": "Ile kości ma dorosły człowiek w przybliżeniu?"
+    }
+  ]
+}

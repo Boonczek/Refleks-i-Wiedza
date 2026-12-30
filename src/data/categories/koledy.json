@@ -1,0 +1,411 @@
+{
+  "id": "koledy",
+  "name": "Kolędy",
+  "icon": "Music",
+  "kind": "text",
+  "description": "Uzupełnij brakujący wers tradycyjnej polskiej kolędy.",
+  "items": [
+    {
+      "id": "koleda_001",
+      "type": "text",
+      "answer": "Pan niebiosów obnażony",
+      "hint": "Bóg się rodzi, moc truchleje,\n____"
+    },
+    {
+      "id": "koleda_002",
+      "type": "text",
+      "answer": "Ma granice Nieskończony",
+      "hint": "Ogień krzepnie, blask ciemnieje,\n____"
+    },
+    {
+      "id": "koleda_003",
+      "type": "text",
+      "answer": "Śmiertelny Król nad wiekami",
+      "hint": "Wzgardzony, okryty chwałą,\n____"
+    },
+    {
+      "id": "koleda_004",
+      "type": "text",
+      "answer": "I mieszkało między nami",
+      "hint": "A Słowo Ciałem się stało\n____"
+    },
+    {
+      "id": "koleda_005",
+      "type": "text",
+      "answer": "Bóg porzucił szczęście swoje",
+      "hint": "Cóż masz, niebo, nad ziemiany?\n____"
+    },
+    {
+      "id": "koleda_006",
+      "type": "text",
+      "answer": "Żłób Mu za kolebkę dano",
+      "hint": "W nędznej szopie urodzony,\n____"
+    },
+    {
+      "id": "koleda_007",
+      "type": "text",
+      "answer": "Lulaj, ulubione me pieścidełko",
+      "hint": "Lulajże, Jezuniu, moja perełko,\n____"
+    },
+    {
+      "id": "koleda_008",
+      "type": "text",
+      "answer": "A Ty Go, Matulu, w płaczu utulaj",
+      "hint": "Lulajże, Jezuniu, lulajże, lulaj!\n____"
+    },
+    {
+      "id": "koleda_009",
+      "type": "text",
+      "answer": "Utulże zemdlone łkaniem usteczki",
+      "hint": "Zamknijże znużone płaczem powieczki,\n____"
+    },
+    {
+      "id": "koleda_010",
+      "type": "text",
+      "answer": "Włożę ja kukiełkę w Jego jasełka",
+      "hint": "Dam ja Jezusowi z chlebem masełka,\n____"
+    },
+    {
+      "id": "koleda_011",
+      "type": "text",
+      "answer": "Grając skocznie Dzieciąteczku na lirze",
+      "hint": "Przybieżeli do Betlejem pasterze,\n____"
+    },
+    {
+      "id": "koleda_012",
+      "type": "text",
+      "answer": "Tobie z serca ochotnego, o Boże",
+      "hint": "Oddawali swe ukłony w pokorze\n____"
+    },
+    {
+      "id": "koleda_013",
+      "type": "text",
+      "answer": "Których oni nie słyszeli, jak żywi",
+      "hint": "Anioł Pański sam ogłosił te dziwy,\n____"
+    },
+    {
+      "id": "koleda_014",
+      "type": "text",
+      "answer": "Wstańcie, pasterze, Bóg się wam rodzi",
+      "hint": "Wśród nocnej ciszy głos się rozchodzi:\n____"
+    },
+    {
+      "id": "koleda_015",
+      "type": "text",
+      "answer": "Przywitać Pana",
+      "hint": "Czym prędzej się wybierajcie,\nDo Betlejem pospieszajcie,\n____"
+    },
+    {
+      "id": "koleda_016",
+      "type": "text",
+      "answer": "Z wszystkimi znaki danymi sobie",
+      "hint": "Poszli, znaleźli Dzieciątko w żłobie,\n____"
+    },
+    {
+      "id": "koleda_017",
+      "type": "text",
+      "answer": "Że Panna czysta porodziła Syna",
+      "hint": "Dzisiaj w Betlejem wesoła nowina,\n____"
+    },
+    {
+      "id": "koleda_018",
+      "type": "text",
+      "answer": "I Józef święty Ono pielęgnuje",
+      "hint": "Maryja Panna Dzieciątko piastuje,\n____"
+    },
+    {
+      "id": "koleda_019",
+      "type": "text",
+      "answer": "Ciemna noc w jasnościach promienistych brodzi",
+      "hint": "Gdy się Chrystus rodzi i na świat przychodzi,\n____"
+    },
+    {
+      "id": "koleda_020",
+      "type": "text",
+      "answer": "Gloria, gloria, gloria in excelsis Deo",
+      "hint": "Aniołowie się radują, pod niebiosy wyśpiewują:\n____"
+    },
+    {
+      "id": "koleda_021",
+      "type": "text",
+      "answer": "Aby do Betlejem czym prędzej pobiegli",
+      "hint": "Mówią do pasterzy, którzy trzód swych strzegli,\n____"
+    },
+    {
+      "id": "koleda_022",
+      "type": "text",
+      "answer": "Gdzie śpiesznie dążycie",
+      "hint": "Mędrcy świata, monarchowie,\n____"
+    },
+    {
+      "id": "koleda_023",
+      "type": "text",
+      "answer": "Chcecie widzieć Dziecię",
+      "hint": "Powiedzcież nam, Trzej Królowie,\n____"
+    },
+    {
+      "id": "koleda_024",
+      "type": "text",
+      "answer": "I berła nie dzierży",
+      "hint": "Ono w żłobie nie ma tronu\n____"
+    },
+    {
+      "id": "koleda_025",
+      "type": "text",
+      "answer": "Do Jezusa i Panienki",
+      "hint": "Pójdźmy wszyscy do stajenki,\n____"
+    },
+    {
+      "id": "koleda_026",
+      "type": "text",
+      "answer": "I Maryję, Matkę Jego",
+      "hint": "Powitajmy Maleńkiego\n____"
+    },
+    {
+      "id": "koleda_027",
+      "type": "text",
+      "answer": "Od patriarchów czekany",
+      "hint": "Witaj, Jezu ukochany,\n____"
+    },
+    {
+      "id": "koleda_028",
+      "type": "text",
+      "answer": "Płacze z zimna, nie dała Mu Matusia sukienki",
+      "hint": "Jezus malusieńki, leży wśród stajenki,\n____"
+    },
+    {
+      "id": "koleda_029",
+      "type": "text",
+      "answer": "W który Dziecię uwinąwszy, siankiem Je okryła",
+      "hint": "Bo uboga była, rąbek z głowy zdjęła,\n____"
+    },
+    {
+      "id": "koleda_030",
+      "type": "text",
+      "answer": "We żłobie Mu położyła siana pod główeczki",
+      "hint": "Nie ma kolebeczki ani poduszeczki,\n____"
+    },
+    {
+      "id": "koleda_031",
+      "type": "text",
+      "answer": "Chrystus się wam narodził",
+      "hint": "Anioł pasterzom mówił:\n____"
+    },
+    {
+      "id": "koleda_032",
+      "type": "text",
+      "answer": "Narodził się w ubóstwie",
+      "hint": "W Betlejem, nie bardzo podłym mieście,\n____"
+    },
+    {
+      "id": "koleda_033",
+      "type": "text",
+      "answer": "Bieżeli do Betlejem skwapliwie",
+      "hint": "Chcąc się dowiedzieć tego poselstwa wesołego,\n____"
+    },
+    {
+      "id": "koleda_034",
+      "type": "text",
+      "answer": "Pełna niebieskiej chwały",
+      "hint": "Mizerna, cicha, stajenka licha,\n____"
+    },
+    {
+      "id": "koleda_035",
+      "type": "text",
+      "answer": "W promieniach Jezus mały",
+      "hint": "Oto leżący, przed nami śpiący,\n____"
+    },
+    {
+      "id": "koleda_036",
+      "type": "text",
+      "answer": "I pochyleni klęczą",
+      "hint": "Nad nim anieli w locie stanęli\n____"
+    },
+    {
+      "id": "koleda_037",
+      "type": "text",
+      "answer": "Pokój niesie ludziom wszem",
+      "hint": "Cicha noc, święta noc,\n____"
+    },
+    {
+      "id": "koleda_038",
+      "type": "text",
+      "answer": "Czuwa sama uśmiechnięta",
+      "hint": "A u żłóbka Matka Święta\n____"
+    },
+    {
+      "id": "koleda_039",
+      "type": "text",
+      "answer": "Biegną wielce zadziwieni",
+      "hint": "Pastuszkowie od swych trzód\n____"
+    },
+    {
+      "id": "koleda_040",
+      "type": "text",
+      "answer": "Do szopy, bo tam cud",
+      "hint": "Do szopy, hej, pasterze,\n____"
+    },
+    {
+      "id": "koleda_041",
+      "type": "text",
+      "answer": "By zbawić ludzki ród",
+      "hint": "Syn Boży w żłobie leży,\n____"
+    },
+    {
+      "id": "koleda_042",
+      "type": "text",
+      "answer": "To Dziecię to nasz Bóg",
+      "hint": "Padnijmy na kolana,\n____"
+    },
+    {
+      "id": "koleda_043",
+      "type": "text",
+      "answer": "Droższy widok niż ma niebo w maleńkiej osobie",
+      "hint": "Ach, ubogi żłobie, cóż ja widzę w tobie?\n____"
+    },
+    {
+      "id": "koleda_044",
+      "type": "text",
+      "answer": "Opuściłeś śliczne niebo, obrałeś barłogi",
+      "hint": "Zbawicielu drogi, jakżeś to ubogi,\n____"
+    },
+    {
+      "id": "koleda_045",
+      "type": "text",
+      "answer": "Z wielkim weselem tak Jemu śpiewała",
+      "hint": "Gdy śliczna Panna Syna kołysała,\n____"
+    },
+    {
+      "id": "koleda_046",
+      "type": "text",
+      "answer": "Li, li, li, li, laj, śliczne Paniąteczko",
+      "hint": "Li, li, li, li, laj, moje Dzieciąteczko,\n____"
+    },
+    {
+      "id": "koleda_047",
+      "type": "text",
+      "answer": "Pomóż radości wielkiej sercu memu",
+      "hint": "Wszystko stworzenie, śpiewaj Panu swemu,\n____"
+    },
+    {
+      "id": "koleda_048",
+      "type": "text",
+      "answer": "Kolędować Małemu",
+      "hint": "W żłobie leży, któż pobieży\n____"
+    },
+    {
+      "id": "koleda_049",
+      "type": "text",
+      "answer": "Dziś nam narodzonemu",
+      "hint": "Jezusowi Chrystusowi,\n____"
+    },
+    {
+      "id": "koleda_050",
+      "type": "text",
+      "answer": "Jemu wdzięcznie przygrywajcie",
+      "hint": "Pastuszkowie, przybywajcie,\n____"
+    },
+    {
+      "id": "koleda_051",
+      "type": "text",
+      "answer": "Za wami pospieszymy",
+      "hint": "My zaś sami z piosneczkami\n____"
+    },
+    {
+      "id": "koleda_052",
+      "type": "text",
+      "answer": "Albo-li też jakoby, jakoby kawałecek smycka",
+      "hint": "Oj, maluśki, maluśki, maluśki, jako rękawicka,\n____"
+    },
+    {
+      "id": "koleda_053",
+      "type": "text",
+      "answer": "Siedzieć było w niebie",
+      "hint": "Cy nie lepiej Tobie by, Tobie by\n____"
+    },
+    {
+      "id": "koleda_054",
+      "type": "text",
+      "answer": "Jemu po kolędzie dary wzajem oddajmy",
+      "hint": "Jezusa narodzonego wszyscy witajmy,\n____"
+    },
+    {
+      "id": "koleda_055",
+      "type": "text",
+      "answer": "Panu naszemu",
+      "hint": "Oddajmy wesoło, skłaniajmy swe czoło\n____"
+    },
+    {
+      "id": "koleda_056",
+      "type": "text",
+      "answer": "Znać, że coś dziwnego w Betlejem się dzieje",
+      "hint": "Bracia, patrzcie jeno, jak niebo goreje!\n____"
+    },
+    {
+      "id": "koleda_057",
+      "type": "text",
+      "answer": "Widzieliśmy maleńkiego Jezusa narodzonego",
+      "hint": "Pasterze mili, coście widzieli?\n____"
+    },
+    {
+      "id": "koleda_058",
+      "type": "text",
+      "answer": "Zstąpiły z nieba wysokiego",
+      "hint": "Tryumfy Króla niebieskiego\n____"
+    },
+    {
+      "id": "koleda_059",
+      "type": "text",
+      "answer": "Dobytku swego stróżów",
+      "hint": "Pobudziły pasterzów,\n____"
+    },
+    {
+      "id": "koleda_060",
+      "type": "text",
+      "answer": "A ludziom pokój na niskości",
+      "hint": "Chwała bądź Bogu w wysokości,\n____"
+    },
+    {
+      "id": "koleda_061",
+      "type": "text",
+      "answer": "Bądźmy weseli",
+      "hint": "Narodził się Jezus Chrystus,\n____"
+    },
+    {
+      "id": "koleda_062",
+      "type": "text",
+      "answer": "Gloria, gloria, in excelsis Deo",
+      "hint": "Chwałę Mu na wysokości nucą Anieli:\n____"
+    },
+    {
+      "id": "koleda_063",
+      "type": "text",
+      "answer": "Wyśpiewują chwałę Bogu żywioły",
+      "hint": "Z narodzenia Pana dzień dziś wesoły,\n____"
+    },
+    {
+      "id": "koleda_064",
+      "type": "text",
+      "answer": "Dumają pasterze w takim widoku",
+      "hint": "Wypada wśród nocy ogień z obłoku,\n____"
+    },
+    {
+      "id": "koleda_065",
+      "type": "text",
+      "answer": "Przyszła nam nowina: Panna rodzi Syna",
+      "hint": "A wczora z wieczora, z niebieskiego dwora\n____"
+    },
+    {
+      "id": "koleda_066",
+      "type": "text",
+      "answer": "Aby ludzi oswobodził",
+      "hint": "Bóg się z Panny narodził,\n____"
+    },
+    {
+      "id": "koleda_067",
+      "type": "text",
+      "answer": "Bogu cześć chwałę oddają",
+      "hint": "Anieli w niebie śpiewają,\n____"
+    }
+  ]
+}

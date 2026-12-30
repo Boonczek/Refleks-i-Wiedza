@@ -1,0 +1,389 @@
+{
+  "id": "dyscypliny-sportowe",
+  "name": "Dyscypliny sportowe",
+  "icon": "Dumbbell",
+  "kind": "image",
+  "description": "Nazwij dyscyplinę sportu ze zdjęcia.",
+  "items": [
+    {
+      "id": "dyscyplina_001",
+      "answer": "Piłka nożna",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Football_in_Bloomington%2C_Indiana%2C_1995.jpg/960px-Football_in_Bloomington%2C_Indiana%2C_1995.jpg"
+    },
+    {
+      "id": "dyscyplina_002",
+      "answer": "Koszykówka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/USA_vs._China_Mens_Basketball_-_Beijing_2008_Olympic_Games_%282751923597%29.jpg/960px-USA_vs._China_Mens_Basketball_-_Beijing_2008_Olympic_Games_%282751923597%29.jpg"
+    },
+    {
+      "id": "dyscyplina_003",
+      "answer": "Siatkówka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Brasil_vence_a_Fran%C3%A7a_no_v%C3%B4lei_masculino_1037987-15.08.2016_ffz-6369.jpg/960px-Brasil_vence_a_Fran%C3%A7a_no_v%C3%B4lei_masculino_1037987-15.08.2016_ffz-6369.jpg"
+    },
+    {
+      "id": "dyscyplina_004",
+      "answer": "Piłka ręczna",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/SAP_Arena_Handball_ausverkauft.jpg/960px-SAP_Arena_Handball_ausverkauft.jpg"
+    },
+    {
+      "id": "dyscyplina_005",
+      "answer": "Tenis",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/94/2013_Australian_Open_-_Guillaume_Rufin.jpg/960px-2013_Australian_Open_-_Guillaume_Rufin.jpg"
+    },
+    {
+      "id": "dyscyplina_006",
+      "answer": "Tenis stołowy",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Mondial_Ping_-_Men%27s_Singles_-_Round_4_-_Kenta_Matsudaira-Vladimir_Samsonov_-_57.jpg/960px-Mondial_Ping_-_Men%27s_Singles_-_Round_4_-_Kenta_Matsudaira-Vladimir_Samsonov_-_57.jpg"
+    },
+    {
+      "id": "dyscyplina_007",
+      "answer": "Badminton",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/Olympics_2012_Mixed_Doubles_Final.jpg/960px-Olympics_2012_Mixed_Doubles_Final.jpg"
+    },
+    {
+      "id": "dyscyplina_008",
+      "answer": "Golf",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Golfer_swing.jpg/960px-Golfer_swing.jpg"
+    },
+    {
+      "id": "dyscyplina_009",
+      "answer": "Hokej na lodzie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_%2833744033514%29.jpg/960px-Pittsburgh_Penguins%2C_Washington_Capitals%2C_Bryan_Rust_%2833744033514%29.jpg"
+    },
+    {
+      "id": "dyscyplina_010",
+      "answer": "Hokej na trawie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg/960px-Match_Hockey_Grande_Bretagne_x_Espagne_Jeux_Olympiques_2024_Terrain_1_Stade_Yves_Manoir_-_Colombes_%28FR92%29_-_2024-07-27_-_28.jpg"
+    },
+    {
+      "id": "dyscyplina_011",
+      "answer": "Baseball",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/2023_World_Baseball_Classic_-_Italy_vs_Japan.jpg/960px-2023_World_Baseball_Classic_-_Italy_vs_Japan.jpg"
+    },
+    {
+      "id": "dyscyplina_012",
+      "answer": "Rugby",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/2014_Women%27s_Six_Nations_Championship_-_France_Italy_%2851%29.jpg/960px-2014_Women%27s_Six_Nations_Championship_-_France_Italy_%2851%29.jpg"
+    },
+    {
+      "id": "dyscyplina_013",
+      "answer": "Futbol amerykański",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Bears_v_Packers_02_%28cropped%29.jpg/960px-Bears_v_Packers_02_%28cropped%29.jpg"
+    },
+    {
+      "id": "dyscyplina_014",
+      "answer": "Krykiet",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Pollock_to_Hussey.jpg/960px-Pollock_to_Hussey.jpg"
+    },
+    {
+      "id": "dyscyplina_015",
+      "answer": "Boks",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Boxing_Tournament_in_Aid_of_King_George%27s_Fund_For_Sailors_at_the_Royal_Naval_Air_Station%2C_Henstridge%2C_Somerset%2C_July_1945_A29806.jpg"
+    },
+    {
+      "id": "dyscyplina_016",
+      "answer": "Zapasy",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Wrestling_at_the_2016_Summer_Olympics%2C_Gazyumov_vs_Andriitsev_6.jpg/960px-Wrestling_at_the_2016_Summer_Olympics%2C_Gazyumov_vs_Andriitsev_6.jpg"
+    },
+    {
+      "id": "dyscyplina_017",
+      "answer": "Judo",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/ce/Jigoro_Kano_and_Kyuzo_Mifune_%28restoration%29.jpg"
+    },
+    {
+      "id": "dyscyplina_018",
+      "answer": "Karate",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Hanashiro_Chomo.jpg"
+    },
+    {
+      "id": "dyscyplina_019",
+      "answer": "Taekwondo",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Milad_Kharchegani_at_the_2016_Summer_Olympics.jpg"
+    },
+    {
+      "id": "dyscyplina_020",
+      "answer": "Szermierka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Final_Trophee_Monal_2012_n08.jpg/960px-Final_Trophee_Monal_2012_n08.jpg"
+    },
+    {
+      "id": "dyscyplina_021",
+      "answer": "Łucznictwo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/ba/ArcheryGermanyEarly1980s-2.jpg/960px-ArcheryGermanyEarly1980s-2.jpg"
+    },
+    {
+      "id": "dyscyplina_022",
+      "answer": "Strzelectwo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Skeet_masculin_aux_Jeux_olympiques_de_2024_-_%C3%89ric_Delaunay_%282%29.jpg/960px-Skeet_masculin_aux_Jeux_olympiques_de_2024_-_%C3%89ric_Delaunay_%282%29.jpg"
+    },
+    {
+      "id": "dyscyplina_023",
+      "answer": "Pływanie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/Depart4x100.jpg/960px-Depart4x100.jpg"
+    },
+    {
+      "id": "dyscyplina_024",
+      "answer": "Piłka wodna",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/WaterPolo.JPG/960px-WaterPolo.JPG"
+    },
+    {
+      "id": "dyscyplina_025",
+      "answer": "Wioślarstwo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Portland_Pudgy_safety_dinghy%2C_rowing.JPG/960px-Portland_Pudgy_safety_dinghy%2C_rowing.JPG"
+    },
+    {
+      "id": "dyscyplina_026",
+      "answer": "Kajakarstwo",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/02/Morris-canoe-600.jpg"
+    },
+    {
+      "id": "dyscyplina_027",
+      "answer": "Żeglarstwo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Regattafeld_vor_Laboe.jpg/960px-Regattafeld_vor_Laboe.jpg"
+    },
+    {
+      "id": "dyscyplina_028",
+      "answer": "Surfing",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Mavericks_Surf_Contest_2010b.jpg/960px-Mavericks_Surf_Contest_2010b.jpg"
+    },
+    {
+      "id": "dyscyplina_029",
+      "answer": "Snowboard",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Snowboarding.jpg/960px-Snowboarding.jpg"
+    },
+    {
+      "id": "dyscyplina_030",
+      "answer": "Skoki narciarskie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/FIS_Ski_Weltcup_Titisee-Neustadt_2016_-_Peter_Prevc1.jpg/960px-FIS_Ski_Weltcup_Titisee-Neustadt_2016_-_Peter_Prevc1.jpg"
+    },
+    {
+      "id": "dyscyplina_031",
+      "answer": "Biegi narciarskie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Trip_to_Skorafjell_1.jpg/960px-Trip_to_Skorafjell_1.jpg"
+    },
+    {
+      "id": "dyscyplina_032",
+      "answer": "Biathlon",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Biathlon_Schalke.jpg"
+    },
+    {
+      "id": "dyscyplina_033",
+      "answer": "Łyżwiarstwo szybkie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d6/Paulien_van_Deutekom_%2808-12-2007%29.jpg/960px-Paulien_van_Deutekom_%2808-12-2007%29.jpg"
+    },
+    {
+      "id": "dyscyplina_034",
+      "answer": "Short track",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Korea_ShortTrack_Ladies_3000m_Gold_Sochi_04.png/960px-Korea_ShortTrack_Ladies_3000m_Gold_Sochi_04.png"
+    },
+    {
+      "id": "dyscyplina_035",
+      "answer": "Kolarstwo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Cycliste_%C3%A0_place_d%27Italie-Paris_crop.jpg/960px-Cycliste_%C3%A0_place_d%27Italie-Paris_crop.jpg"
+    },
+    {
+      "id": "dyscyplina_036",
+      "answer": "Kolarstwo górskie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1f/Alexandra_Engen_2012_London_Olympics_002.jpg/960px-Alexandra_Engen_2012_London_Olympics_002.jpg"
+    },
+    {
+      "id": "dyscyplina_037",
+      "answer": "Bieganie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/London_Marathon_24.04.2016_-_DSC04997_%2826015726153%29.jpg/960px-London_Marathon_24.04.2016_-_DSC04997_%2826015726153%29.jpg"
+    },
+    {
+      "id": "dyscyplina_038",
+      "answer": "Sprint",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/33/Usain_Bolt_2012_Olympics_1.jpg/960px-Usain_Bolt_2012_Olympics_1.jpg"
+    },
+    {
+      "id": "dyscyplina_039",
+      "answer": "Maraton",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/BSK_CSOB_MARATON046_%2833791445325%29.jpg/960px-BSK_CSOB_MARATON046_%2833791445325%29.jpg"
+    },
+    {
+      "id": "dyscyplina_040",
+      "answer": "Skok wzwyż",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Nicole_Forrester.JPG/960px-Nicole_Forrester.JPG"
+    },
+    {
+      "id": "dyscyplina_041",
+      "answer": "Skok w dal",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/2013_IPC_Athletics_World_Championships_-_26072013_-_Maximiliano_Rodriguez_Magi_of_Spain_during_the_Men%27s_Long_jump_-_T12.jpg/960px-2013_IPC_Athletics_World_Championships_-_26072013_-_Maximiliano_Rodriguez_Magi_of_Spain_during_the_Men%27s_Long_jump_-_T12.jpg"
+    },
+    {
+      "id": "dyscyplina_042",
+      "answer": "Skok o tyczce",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Pole_Vault_Sequence_3.jpg"
+    },
+    {
+      "id": "dyscyplina_043",
+      "answer": "Rzut oszczepem",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Thomas_R%C3%B6hler_2011.jpg/960px-Thomas_R%C3%B6hler_2011.jpg"
+    },
+    {
+      "id": "dyscyplina_044",
+      "answer": "Rzut dyskiem",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Robert_Harting_%282008%29.jpg/960px-Robert_Harting_%282008%29.jpg"
+    },
+    {
+      "id": "dyscyplina_045",
+      "answer": "Pchnięcie kulą",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Tomasz_Majewski_-_2._Memoria%C5%82_Kamili_Skolimowskiej_-_Warszawa%2C_2011-09-20.jpg/960px-Tomasz_Majewski_-_2._Memoria%C5%82_Kamili_Skolimowskiej_-_Warszawa%2C_2011-09-20.jpg"
+    },
+    {
+      "id": "dyscyplina_046",
+      "answer": "Rzut młotem",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/3A9A0218.jpg/960px-3A9A0218.jpg"
+    },
+    {
+      "id": "dyscyplina_047",
+      "answer": "Gimnastyka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/ESTADOS_UNIDOS_LEVAM_OURO_NA_GIN%C3%81STICA_FEMININA_POR_EQUIPES_DOS_JOGOS_OL%C3%8DMPICOS_RIO_2016_%2828849586476%29.jpg/960px-ESTADOS_UNIDOS_LEVAM_OURO_NA_GIN%C3%81STICA_FEMININA_POR_EQUIPES_DOS_JOGOS_OL%C3%8DMPICOS_RIO_2016_%2828849586476%29.jpg"
+    },
+    {
+      "id": "dyscyplina_048",
+      "answer": "Gimnastyka artystyczna",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Brazil_Group_2016_Olympics_Test_Event_1.jpg/960px-Brazil_Group_2016_Olympics_Test_Event_1.jpg"
+    },
+    {
+      "id": "dyscyplina_049",
+      "answer": "Trampolina",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Rio_2016_Summer_Olympics_%2828558139233%29.jpg/960px-Rio_2016_Summer_Olympics_%2828558139233%29.jpg"
+    },
+    {
+      "id": "dyscyplina_050",
+      "answer": "Podnoszenie ciężarów",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Kuo_Hsing-chun_at_her_final_round_in_2024_Summer_Olympics_2024-08-09.jpg/960px-Kuo_Hsing-chun_at_her_final_round_in_2024_Summer_Olympics_2024-08-09.jpg"
+    },
+    {
+      "id": "dyscyplina_051",
+      "answer": "Trójbój siłowy",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/05/IPF_World_Champion_Dean_Bowring_performing_the_three_Powerlifting_moves.jpg"
+    },
+    {
+      "id": "dyscyplina_052",
+      "answer": "Wspinaczka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Adam_Ondra_climbing_Silence_9c_by_PAVEL_BLAZEK_3.jpg/960px-Adam_Ondra_climbing_Silence_9c_by_PAVEL_BLAZEK_3.jpg"
+    },
+    {
+      "id": "dyscyplina_053",
+      "answer": "Jeździectwo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Horse_riding_in_coca_cola_arena_-_melbourne_show_2005.jpg/960px-Horse_riding_in_coca_cola_arena_-_melbourne_show_2005.jpg"
+    },
+    {
+      "id": "dyscyplina_054",
+      "answer": "Pięciobój nowoczesny",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/JO_PARIS_2024_PENTATHLON_MODERNE_MENS_PARC_DU_CHATEAU_DE_VERSAILLES_-_53915892043.jpg/960px-JO_PARIS_2024_PENTATHLON_MODERNE_MENS_PARC_DU_CHATEAU_DE_VERSAILLES_-_53915892043.jpg"
+    },
+    {
+      "id": "dyscyplina_055",
+      "answer": "Triathlon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg/960px-Paris2024_-_Triathlon_-_02_-_Pont_Alexandre_III.jpg"
+    },
+    {
+      "id": "dyscyplina_056",
+      "answer": "Curling",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Curling%2C_overall_view_of_the_Tim_Hortons_Brier_venue_-_Edmonton%2C_Canada.jpg"
+    },
+    {
+      "id": "dyscyplina_057",
+      "answer": "Bobsleje",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Two-man_bobsleigh%2C_2014_winter_Olympics%2C_Jamaica.jpg/960px-Two-man_bobsleigh%2C_2014_winter_Olympics%2C_Jamaica.jpg"
+    },
+    {
+      "id": "dyscyplina_058",
+      "answer": "Skeleton",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/D%C3%A9part_de_skeleton_Amy_Williams.jpg/960px-D%C3%A9part_de_skeleton_Amy_Williams.jpg"
+    },
+    {
+      "id": "dyscyplina_059",
+      "answer": "Saneczkarstwo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Mortensen_and_Griffall.jpg/960px-Mortensen_and_Griffall.jpg"
+    },
+    {
+      "id": "dyscyplina_060",
+      "answer": "Łyżworolki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Wednesday_Night_Skate_NYC-WNS_NYC_2022-06-29-Skating_into_Manhattanhenge-IMG_2069-FRD.webm/960px-Wednesday_Night_Skate_NYC-WNS_NYC_2022-06-29-Skating_into_Manhattanhenge-IMG_2069-FRD.webm.jpg"
+    },
+    {
+      "id": "dyscyplina_061",
+      "answer": "Deskorolka",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c0/BackSmithGrind.jpg"
+    },
+    {
+      "id": "dyscyplina_062",
+      "answer": "BMX",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fe/BMX_racing_action_photo.jpg"
+    },
+    {
+      "id": "dyscyplina_063",
+      "answer": "Motocross",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Mundial_de_motocross.JPG/960px-Mundial_de_motocross.JPG"
+    },
+    {
+      "id": "dyscyplina_064",
+      "answer": "Żużel",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/%C5%81ukasz_S%C3%B3wka_wisniowy.JPG/960px-%C5%81ukasz_S%C3%B3wka_wisniowy.JPG"
+    },
+    {
+      "id": "dyscyplina_065",
+      "answer": "Formuła 1",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/2010_Malaysian_GP_opening_lap.jpg/960px-2010_Malaysian_GP_opening_lap.jpg"
+    },
+    {
+      "id": "dyscyplina_066",
+      "answer": "Rajd",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Petter_Solberg_-_2006_Cyprus_Rally.jpg/960px-Petter_Solberg_-_2006_Cyprus_Rally.jpg"
+    },
+    {
+      "id": "dyscyplina_067",
+      "answer": "Snooker",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Snooker_table_selby.JPG/960px-Snooker_table_selby.JPG"
+    },
+    {
+      "id": "dyscyplina_068",
+      "answer": "Bilard",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Steve_Olsonoski_playing_pool.jpg/960px-Steve_Olsonoski_playing_pool.jpg"
+    },
+    {
+      "id": "dyscyplina_069",
+      "answer": "Dart",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Darts_in_a_dartboard.jpg/960px-Darts_in_a_dartboard.jpg"
+    },
+    {
+      "id": "dyscyplina_070",
+      "answer": "Kręgle",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/US_Navy_090819-N-2259V-119_A_Sailor_releases_the_ball_down_the_lane_at_a_bowling_competition_during_the_2009_San_Diego_Surface_Line_Week.jpg/960px-US_Navy_090819-N-2259V-119_A_Sailor_releases_the_ball_down_the_lane_at_a_bowling_competition_during_the_2009_San_Diego_Surface_Line_Week.jpg"
+    },
+    {
+      "id": "dyscyplina_071",
+      "answer": "Squash",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Semifinal_Squash_SM_2021.jpg/960px-Semifinal_Squash_SM_2021.jpg"
+    },
+    {
+      "id": "dyscyplina_072",
+      "answer": "Polo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Varsity_Polo_2013.jpg/960px-Varsity_Polo_2013.jpg"
+    },
+    {
+      "id": "dyscyplina_073",
+      "answer": "Unihokej",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/WFC2018_Czech_Republic_vs_Finland_Adam_Delong_9.jpg/960px-WFC2018_Czech_Republic_vs_Finland_Adam_Delong_9.jpg"
+    },
+    {
+      "id": "dyscyplina_074",
+      "answer": "Sumo",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Asashoryu_fight_Jan08.JPG/960px-Asashoryu_fight_Jan08.JPG"
+    },
+    {
+      "id": "dyscyplina_075",
+      "answer": "Kick-boxing",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/USMC-050716-M-1837P-001.jpg/960px-USMC-050716-M-1837P-001.jpg"
+    },
+    {
+      "id": "dyscyplina_076",
+      "answer": "MMA",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/49/UFC_131_Carwin_vs._JDS.jpg/960px-UFC_131_Carwin_vs._JDS.jpg"
+    }
+  ]
+}

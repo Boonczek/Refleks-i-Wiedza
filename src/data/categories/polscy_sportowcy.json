@@ -1,0 +1,384 @@
+{
+  "id": "polscy-sportowcy",
+  "name": "Polscy sportowcy",
+  "icon": "Medal",
+  "kind": "image",
+  "description": "Podaj nazwisko lub imię i nazwisko polskiego sportowca.",
+  "items": [
+    {
+      "id": "sportowiec_001",
+      "answer": "Robert Lewandowski",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg/960px-Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg"
+    },
+    {
+      "id": "sportowiec_002",
+      "answer": "Iga Świątek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Iga_Swiatek_2023_Cropped_%2B_Retouched.jpg/960px-Iga_Swiatek_2023_Cropped_%2B_Retouched.jpg"
+    },
+    {
+      "id": "sportowiec_003",
+      "answer": "Kamil Stoch",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/Kamil_Stoch_Atlas.jpg/960px-Kamil_Stoch_Atlas.jpg"
+    },
+    {
+      "id": "sportowiec_004",
+      "answer": "Adam Małysz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/36/Adam_Ma%C5%82ysz_at_the_2010_Vancouver_Winter_Olympics.jpg/960px-Adam_Ma%C5%82ysz_at_the_2010_Vancouver_Winter_Olympics.jpg"
+    },
+    {
+      "id": "sportowiec_005",
+      "answer": "Justyna Kowalczyk",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/47/Dekoracja_medalowa_biegu_na_30_km_kobiet_-_Justyna_Kowalczyk_%283%29_%28cropped%29.jpg"
+    },
+    {
+      "id": "sportowiec_006",
+      "answer": "Robert Kubica",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Robert_Kubica_at_Monza_2023.jpg"
+    },
+    {
+      "id": "sportowiec_007",
+      "answer": "Anita Włodarczyk",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/96/AnitaWRio2016_cropped.jpg"
+    },
+    {
+      "id": "sportowiec_008",
+      "answer": "Agnieszka Radwańska",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Radwanska_A._BM16_%2873%29_%2827698605341%29.jpg/960px-Radwanska_A._BM16_%2873%29_%2827698605341%29.jpg"
+    },
+    {
+      "id": "sportowiec_009",
+      "answer": "Hubert Hurkacz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Hurkacz_RG19_%2810%29_%2848199235282%29.jpg/960px-Hurkacz_RG19_%2810%29_%2848199235282%29.jpg"
+    },
+    {
+      "id": "sportowiec_010",
+      "answer": "Wojciech Szczęsny",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Wojciech_Szcz%C4%99sny.png"
+    },
+    {
+      "id": "sportowiec_011",
+      "answer": "Jakub Błaszczykowski",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Jakub_B%C5%82aszczykowski_2019.jpg"
+    },
+    {
+      "id": "sportowiec_012",
+      "answer": "Łukasz Piszczek",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%C5%81ukasz_Piszczek_2020.jpg"
+    },
+    {
+      "id": "sportowiec_013",
+      "answer": "Piotr Zieliński",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/df/Piotr_Zielinski_2018_%28cropped%29.jpg"
+    },
+    {
+      "id": "sportowiec_014",
+      "answer": "Arkadiusz Milik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/Lens_-_Marseille_%2803-02-2021%29_44.jpg/960px-Lens_-_Marseille_%2803-02-2021%29_44.jpg"
+    },
+    {
+      "id": "sportowiec_015",
+      "answer": "Kamil Glik",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Kamil_Glik_2018.jpg"
+    },
+    {
+      "id": "sportowiec_016",
+      "answer": "Grzegorz Krychowiak",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Grzegorz_Krychowiak_2021_%28cropped2%29.jpg"
+    },
+    {
+      "id": "sportowiec_017",
+      "answer": "Łukasz Fabiański",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7f/%C5%81ukasz_Fabia%C5%84ski%2C_2021_%28cropped%29.jpeg"
+    },
+    {
+      "id": "sportowiec_018",
+      "answer": "Jerzy Dudek",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Jerzy_Dudek_%28cropped%29.jpg"
+    },
+    {
+      "id": "sportowiec_019",
+      "answer": "Zbigniew Boniek",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/64/Zbigniew_Boniek_2015.jpg"
+    },
+    {
+      "id": "sportowiec_020",
+      "answer": "Grzegorz Lato",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/V.l.n.r._Lato%2C_Boniek_en_trainer_Kulesza%2C_Bestanddeelnr_930-4929_%28Lato_cropped%29.jpg/960px-V.l.n.r._Lato%2C_Boniek_en_trainer_Kulesza%2C_Bestanddeelnr_930-4929_%28Lato_cropped%29.jpg"
+    },
+    {
+      "id": "sportowiec_021",
+      "answer": "Kazimierz Deyna",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/08/Kazimierz_Deyna.jpg"
+    },
+    {
+      "id": "sportowiec_022",
+      "answer": "Włodzimierz Lubański",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/W%C5%82odzimierz_Luba%C5%84ski.jpg"
+    },
+    {
+      "id": "sportowiec_023",
+      "answer": "Bartosz Kurek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Bartosz_Kurek_%282018%29.JPG/960px-Bartosz_Kurek_%282018%29.JPG"
+    },
+    {
+      "id": "sportowiec_024",
+      "answer": "Wilfredo León",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/20240701_Wilfredo_Leon.jpg/960px-20240701_Wilfredo_Leon.jpg"
+    },
+    {
+      "id": "sportowiec_025",
+      "answer": "Michał Kubiak",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Volleyball_Nations_League_Poland_-_France_%2828628996908%29.jpg/960px-Volleyball_Nations_League_Poland_-_France_%2828628996908%29.jpg"
+    },
+    {
+      "id": "sportowiec_026",
+      "answer": "Marcin Gortat",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Gortat_2022.jpg/960px-Gortat_2022.jpg"
+    },
+    {
+      "id": "sportowiec_027",
+      "answer": "Jeremy Sochan",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Jeremy_Sochan_San_Antonio_Spurs_2024.jpg/960px-Jeremy_Sochan_San_Antonio_Spurs_2024.jpg"
+    },
+    {
+      "id": "sportowiec_028",
+      "answer": "Otylia Jędrzejczak",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Otylia_J%C4%99drzejczak_2014.jpg"
+    },
+    {
+      "id": "sportowiec_029",
+      "answer": "Paweł Korzeniowski",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Pawel_Korzeniowski.jpg"
+    },
+    {
+      "id": "sportowiec_030",
+      "answer": "Radosław Kawęcki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Rados%C5%82aw_Kaw%C4%99cki_w_Ministerstwie_Sportu_i_Turystki_%28cropped%29.jpg/960px-Rados%C5%82aw_Kaw%C4%99cki_w_Ministerstwie_Sportu_i_Turystki_%28cropped%29.jpg"
+    },
+    {
+      "id": "sportowiec_031",
+      "answer": "Katarzyna Niewiadoma",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/TDFF24_Kasia_Niewiadoma.jpg/960px-TDFF24_Kasia_Niewiadoma.jpg"
+    },
+    {
+      "id": "sportowiec_032",
+      "answer": "Michał Kwiatkowski",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Stage_17%2C_2021_TDF00084_kwiatkowski_%2851322474219%29.jpg/960px-Stage_17%2C_2021_TDF00084_kwiatkowski_%2851322474219%29.jpg"
+    },
+    {
+      "id": "sportowiec_033",
+      "answer": "Rafał Majka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/2022_Tour_of_Slovenia_%28Stage_3_podium%2C_Rafa%C5%82_Majka_in_Red_jersey%3B_points_classification%29.jpg/960px-2022_Tour_of_Slovenia_%28Stage_3_podium%2C_Rafa%C5%82_Majka_in_Red_jersey%3B_points_classification%29.jpg"
+    },
+    {
+      "id": "sportowiec_034",
+      "answer": "Maja Włoszczowska",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Maja_W%C5%82oszczowska_-_2018_UEC_European_Mountain_Bike_Championships_%28Women%27s_cross-country%29.jpg/960px-Maja_W%C5%82oszczowska_-_2018_UEC_European_Mountain_Bike_Championships_%28Women%27s_cross-country%29.jpg"
+    },
+    {
+      "id": "sportowiec_035",
+      "answer": "Tomasz Majewski",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Tomasz_Majewski_na_stadionie_Or%C5%82a_podczas_4._Mityngu_Kamili_Skolimowskiej_25_sierpie%C5%84_2013.JPG/960px-Tomasz_Majewski_na_stadionie_Or%C5%82a_podczas_4._Mityngu_Kamili_Skolimowskiej_25_sierpie%C5%84_2013.JPG"
+    },
+    {
+      "id": "sportowiec_036",
+      "answer": "Piotr Małachowski",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Piotr_Ma%C5%82achowski_2.jpg/960px-Piotr_Ma%C5%82achowski_2.jpg"
+    },
+    {
+      "id": "sportowiec_037",
+      "answer": "Paweł Fajdek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Pedros_Cup_2015_%C5%81%C3%B3d%C5%BA%2C_Pawe%C5%82_Fajdek_01.jpg/960px-Pedros_Cup_2015_%C5%81%C3%B3d%C5%BA%2C_Pawe%C5%82_Fajdek_01.jpg"
+    },
+    {
+      "id": "sportowiec_038",
+      "answer": "Wojciech Nowicki",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/10/Square_WNowicki%26_%28cropped%29.jpg"
+    },
+    {
+      "id": "sportowiec_039",
+      "answer": "Robert Korzeniowski",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/8/87/Korzenszaran1%28cropped%29.jpg"
+    },
+    {
+      "id": "sportowiec_040",
+      "answer": "Szymon Ziółkowski",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/Szymon_Zi%C3%B3%C5%82kowski_na_4._Mityngu_im.Kamili_Skolimowskiej.JPG/960px-Szymon_Zi%C3%B3%C5%82kowski_na_4._Mityngu_im.Kamili_Skolimowskiej.JPG"
+    },
+    {
+      "id": "sportowiec_041",
+      "answer": "Irena Szewińska",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Poolse_wereldrecordhoudster_Irena_Szewinska_met_landgenoot_Buciarski%2C_Bestanddeelnr_928-0515_%28Szewinska_cropped%29.jpg/960px-Poolse_wereldrecordhoudster_Irena_Szewinska_met_landgenoot_Buciarski%2C_Bestanddeelnr_928-0515_%28Szewinska_cropped%29.jpg"
+    },
+    {
+      "id": "sportowiec_042",
+      "answer": "Józef Szmidt",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/6/6e/J%C3%B3zef_Szmidt.jpg"
+    },
+    {
+      "id": "sportowiec_043",
+      "answer": "Zbigniew Bródka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/2013_WSDC_Sochi_-_Zbigniew_Brodka.JPG/960px-2013_WSDC_Sochi_-_Zbigniew_Brodka.JPG"
+    },
+    {
+      "id": "sportowiec_044",
+      "answer": "Natalia Maliszewska",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Natalia_Maliszewska_%282019%29_%28cropped%29.jpg"
+    },
+    {
+      "id": "sportowiec_045",
+      "answer": "Dawid Kubacki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2017-10-03_FIS_SGP_2017_Klingenthal_Siegerehrung_Dawid_Kubacki_Gesamt-GP_Pokal.jpg/960px-2017-10-03_FIS_SGP_2017_Klingenthal_Siegerehrung_Dawid_Kubacki_Gesamt-GP_Pokal.jpg"
+    },
+    {
+      "id": "sportowiec_046",
+      "answer": "Piotr Żyła",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/20161001_FIS_Sommer_Grand_Prix_Hinzenbach_4910.jpg/960px-20161001_FIS_Sommer_Grand_Prix_Hinzenbach_4910.jpg"
+    },
+    {
+      "id": "sportowiec_047",
+      "answer": "Maciej Kot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/20150927_FIS_Summer_Grand_Prix_Hinzenbach_4666.jpg/960px-20150927_FIS_Summer_Grand_Prix_Hinzenbach_4666.jpg"
+    },
+    {
+      "id": "sportowiec_048",
+      "answer": "Kinga Rajda",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/20150207_Skispringen_Hinzenbach_4227.jpg/960px-20150207_Skispringen_Hinzenbach_4227.jpg"
+    },
+    {
+      "id": "sportowiec_049",
+      "answer": "Monika Hojnisz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Biathlon_European_Championships_2017_Sprint_Women_1407.JPG/960px-Biathlon_European_Championships_2017_Sprint_Women_1407.JPG"
+    },
+    {
+      "id": "sportowiec_050",
+      "answer": "Tomasz Sikora",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Tomasz_Sikora_by_Slawek.jpg"
+    },
+    {
+      "id": "sportowiec_051",
+      "answer": "Bartosz Zmarzlik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Bartosz_Zmarzlik_%28Grand_Prix_2022%29.jpg/960px-Bartosz_Zmarzlik_%28Grand_Prix_2022%29.jpg"
+    },
+    {
+      "id": "sportowiec_052",
+      "answer": "Tomasz Gollob",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Gollob_tomasz.jpg"
+    },
+    {
+      "id": "sportowiec_053",
+      "answer": "Jarosław Hampel",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4b/2014_Polish_Speedway_rider_Jaroslaw_Hampel.jpg"
+    },
+    {
+      "id": "sportowiec_054",
+      "answer": "Kajetan Kajetanowicz",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/7/7e/KajetanKajetanowicz.jpg"
+    },
+    {
+      "id": "sportowiec_055",
+      "answer": "Joanna Jędrzejczyk",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/50/Joanna_J%C4%99drzejczyk.png"
+    },
+    {
+      "id": "sportowiec_056",
+      "answer": "Tomasz Adamek",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Tomasz_Adamek_11.JPG"
+    },
+    {
+      "id": "sportowiec_057",
+      "answer": "Andrzej Gołota",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/29/Andrzej_Golota_2014.jpg"
+    },
+    {
+      "id": "sportowiec_058",
+      "answer": "Jerzy Janowicz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/Jerzy_Janowicz_in_Aachen_%282010-11-08%29.jpg/960px-Jerzy_Janowicz_in_Aachen_%282010-11-08%29.jpg"
+    },
+    {
+      "id": "sportowiec_059",
+      "answer": "Łukasz Kubot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Kubot_WM16_%281%29_%2828136044530%29.jpg/960px-Kubot_WM16_%281%29_%2828136044530%29.jpg"
+    },
+    {
+      "id": "sportowiec_060",
+      "answer": "Agnieszka Brustman",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/2022-Agnieszka-Brustman.JPG/960px-2022-Agnieszka-Brustman.JPG"
+    },
+    {
+      "id": "sportowiec_061",
+      "answer": "Jan-Krzysztof Duda",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Jan-Krzysztof_Duda_2021_%28cropped%29.jpg/960px-Jan-Krzysztof_Duda_2021_%28cropped%29.jpg"
+    },
+    {
+      "id": "sportowiec_062",
+      "answer": "Piotr Lisek",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Piotr_Lisek_%28POL%29_2015.jpg/960px-Piotr_Lisek_%28POL%29_2015.jpg"
+    },
+    {
+      "id": "sportowiec_063",
+      "answer": "Adam Kszczot",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Adam_Kszczot_Birmingham_2018.jpg/960px-Adam_Kszczot_Birmingham_2018.jpg"
+    },
+    {
+      "id": "sportowiec_064",
+      "answer": "Marcin Lewandowski",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c7/Marcin_Lewandowski_at_Glasgow_2019.jpg/960px-Marcin_Lewandowski_at_Glasgow_2019.jpg"
+    },
+    {
+      "id": "sportowiec_065",
+      "answer": "Ewa Swoboda",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Ewa_Swoboda_%28Torun_2026%29_%28cropped%29.jpg/960px-Ewa_Swoboda_%28Torun_2026%29_%28cropped%29.jpg"
+    },
+    {
+      "id": "sportowiec_066",
+      "answer": "Marta Walczykiewicz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Marta_Walczykiewicz.JPG/960px-Marta_Walczykiewicz.JPG"
+    },
+    {
+      "id": "sportowiec_067",
+      "answer": "Beata Mikołajczyk",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Beata_Miko%C5%82ajczyk.jpg"
+    },
+    {
+      "id": "sportowiec_068",
+      "answer": "Karol Bielecki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Karol_Bielecki%2C_Rhein-Neckar_L%C3%B6wen_-_Handball_Poland_%281%29.jpg/960px-Karol_Bielecki%2C_Rhein-Neckar_L%C3%B6wen_-_Handball_Poland_%281%29.jpg"
+    },
+    {
+      "id": "sportowiec_069",
+      "answer": "Sławomir Szmal",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Szmal_S%C5%82awomir.jpg"
+    },
+    {
+      "id": "sportowiec_070",
+      "answer": "Artur Siódmiak",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Artur_Si%C3%B3dmiak%2C_TuS_Nettelstedt-L%C3%BCbbecke_-_Handball_Poland_%281%29.jpg/960px-Artur_Si%C3%B3dmiak%2C_TuS_Nettelstedt-L%C3%BCbbecke_-_Handball_Poland_%281%29.jpg"
+    },
+    {
+      "id": "sportowiec_071",
+      "answer": "Mariusz Pudzianowski",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Mariusz_Pudzianowski_6.JPG/960px-Mariusz_Pudzianowski_6.JPG"
+    },
+    {
+      "id": "sportowiec_072",
+      "answer": "Mamed Chalidow",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Mamed_Chalidow.JPG"
+    },
+    {
+      "id": "sportowiec_073",
+      "answer": "Leszek Blanik",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Leszek_Blanik.jpg"
+    },
+    {
+      "id": "sportowiec_074",
+      "answer": "Barbara Madejczyk",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Barbara_Madejczyk.jpg"
+    },
+    {
+      "id": "sportowiec_075",
+      "answer": "Kamila Skolimowska",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Kamila_Skolimowska_2008.jpg"
+    }
+  ]
+}

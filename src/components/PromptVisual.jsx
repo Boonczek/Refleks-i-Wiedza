@@ -1,8 +1,44 @@
 import { useEffect, useState } from 'react'
-import { Apple, BadgeCheck, Flag, Landmark, Smile, Sparkles } from 'lucide-react'
+import {
+  Apple,
+  BadgeCheck,
+  Brain,
+  Building2,
+  Clapperboard,
+  Dumbbell,
+  Flag,
+  HardHat,
+  Landmark,
+  Medal,
+  Microscope,
+  Music,
+  PawPrint,
+  Refrigerator,
+  Smile,
+  Sparkles,
+  Utensils,
+} from 'lucide-react'
 import { isImageUrl } from '../data/index.js'
 
-const CATEGORY_ICONS = { Apple, BadgeCheck, Flag, Landmark, Smile, Sparkles }
+const CATEGORY_ICONS = {
+  Apple,
+  BadgeCheck,
+  Brain,
+  Building2,
+  Clapperboard,
+  Dumbbell,
+  Flag,
+  HardHat,
+  Landmark,
+  Medal,
+  Microscope,
+  Music,
+  PawPrint,
+  Refrigerator,
+  Smile,
+  Sparkles,
+  Utensils,
+}
 
 function CategoryIcon({ name, size = 72 }) {
   const Icon = CATEGORY_ICONS[name] || Sparkles
