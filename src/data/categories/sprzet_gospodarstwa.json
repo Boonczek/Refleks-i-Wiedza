@@ -1,0 +1,354 @@
+{
+  "id": "sprzet-gospodarstwa",
+  "name": "Sprzęty gospodarstwa domowego",
+  "icon": "Refrigerator",
+  "kind": "image",
+  "description": "Nazwij sprzęt domowy lub kuchenny na zdjęciu.",
+  "items": [
+    {
+      "id": "sprzet_001",
+      "answer": "Lodówka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Open_refrigerator_with_food_at_night.jpg/960px-Open_refrigerator_with_food_at_night.jpg"
+    },
+    {
+      "id": "sprzet_002",
+      "answer": "Kuchenka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Iron_stove.jpg/960px-Iron_stove.jpg"
+    },
+    {
+      "id": "sprzet_003",
+      "answer": "Piekarnik",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Oven.jpg"
+    },
+    {
+      "id": "sprzet_004",
+      "answer": "Mikrofalówka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Panasonic_NN-SD69LS_20220410.jpg/960px-Panasonic_NN-SD69LS_20220410.jpg"
+    },
+    {
+      "id": "sprzet_005",
+      "answer": "Czajnik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Bernadotte_Wasserkessel.jpg/960px-Bernadotte_Wasserkessel.jpg"
+    },
+    {
+      "id": "sprzet_006",
+      "answer": "Toster",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff/lossless-page1-960px-Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff.png"
+    },
+    {
+      "id": "sprzet_007",
+      "answer": "Mikser",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Handheld_Electric_Beater.jpg/960px-Handheld_Electric_Beater.jpg"
+    },
+    {
+      "id": "sprzet_008",
+      "answer": "Ekspres do kawy",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Rocket_silver_metal_espresso_machine_on_table.jpg/960px-Rocket_silver_metal_espresso_machine_on_table.jpg"
+    },
+    {
+      "id": "sprzet_009",
+      "answer": "Zmywarka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Dishwasher_with_dishes.JPG/960px-Dishwasher_with_dishes.JPG"
+    },
+    {
+      "id": "sprzet_010",
+      "answer": "Pralka",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/e/ec/LG_%EB%93%9C%EB%9F%BC%EC%84%B8%ED%83%81%EA%B8%B0%EC%99%80_%EC%8B%9D%EA%B8%B0%EC%84%B8%EC%B2%99%EA%B8%B0%2C_%EC%98%81%EA%B5%AD%EC%84%9C_%EB%AC%BC%EC%82%AC%EC%9A%A9_%ED%9A%A8%EC%9C%A8_%EC%B5%9C%EC%9A%B0%EC%88%98_%EC%A0%9C%ED%92%88_%EC%88%98%EC%83%81.jpg"
+    },
+    {
+      "id": "sprzet_011",
+      "answer": "Suszarka do ubrań",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Whirlpool_Cabrio_Dryer.jpg/960px-Whirlpool_Cabrio_Dryer.jpg"
+    },
+    {
+      "id": "sprzet_012",
+      "answer": "Żelazko",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ca/Teal_and_white_electric_steam_iron_-_side_view.jpg/960px-Teal_and_white_electric_steam_iron_-_side_view.jpg"
+    },
+    {
+      "id": "sprzet_013",
+      "answer": "Odkurzacz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7a/Numatic_Henry_vacuum_cleaner_%283308986870%29_%28cropped%29.jpg/960px-Numatic_Henry_vacuum_cleaner_%283308986870%29_%28cropped%29.jpg"
+    },
+    {
+      "id": "sprzet_014",
+      "answer": "Wentylator",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/Hatari_18_inch_fan.jpg/960px-Hatari_18_inch_fan.jpg"
+    },
+    {
+      "id": "sprzet_015",
+      "answer": "Klimatyzator",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/MITSUBISHI_ELECTRIC_WINDOW_TYPE_AIR_CONDITIONER_OUTDOOR_UNIT.jpg/960px-MITSUBISHI_ELECTRIC_WINDOW_TYPE_AIR_CONDITIONER_OUTDOOR_UNIT.jpg"
+    },
+    {
+      "id": "sprzet_016",
+      "answer": "Grzejnik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Heat_radiator.jpg/960px-Heat_radiator.jpg"
+    },
+    {
+      "id": "sprzet_017",
+      "answer": "Telewizor",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg/960px-Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg"
+    },
+    {
+      "id": "sprzet_018",
+      "answer": "Radio",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Radio.jpg"
+    },
+    {
+      "id": "sprzet_019",
+      "answer": "Laptop",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/X7200_laptop_computer.JPG/960px-X7200_laptop_computer.JPG"
+    },
+    {
+      "id": "sprzet_020",
+      "answer": "Telefon",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Wikipedia_homepage_on_a_large_Android_phone%2C_2015-04-16.jpg/960px-Wikipedia_homepage_on_a_large_Android_phone%2C_2015-04-16.jpg"
+    },
+    {
+      "id": "sprzet_021",
+      "answer": "Lampka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Wide_array_of_lamps.jpg/960px-Wide_array_of_lamps.jpg"
+    },
+    {
+      "id": "sprzet_022",
+      "answer": "Żyrandol",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Crystal_chandelier.jpg/960px-Crystal_chandelier.jpg"
+    },
+    {
+      "id": "sprzet_023",
+      "answer": "Budzik",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/2010-07-20_Black_windup_alarm_clock_face.jpg/960px-2010-07-20_Black_windup_alarm_clock_face.jpg"
+    },
+    {
+      "id": "sprzet_024",
+      "answer": "Zegar",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg/960px-Pendulum_clock_by_Jacob_Kock%2C_antique_furniture_photography%2C_IMG_0931_edit.jpg"
+    },
+    {
+      "id": "sprzet_025",
+      "answer": "Waga kuchenna",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Kitchen_scale_20101110.jpg/960px-Kitchen_scale_20101110.jpg"
+    },
+    {
+      "id": "sprzet_026",
+      "answer": "Robot kuchenny",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Food_Processor_2.jpg/960px-Food_Processor_2.jpg"
+    },
+    {
+      "id": "sprzet_027",
+      "answer": "Sokowirówka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Karottensaft.JPG/960px-Karottensaft.JPG"
+    },
+    {
+      "id": "sprzet_028",
+      "answer": "Frytkownica",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Deepfryer.jpg/960px-Deepfryer.jpg"
+    },
+    {
+      "id": "sprzet_029",
+      "answer": "Grill elektryczny",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Grilling.jpg/960px-Grilling.jpg"
+    },
+    {
+      "id": "sprzet_030",
+      "answer": "Gofrownica",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Un_appareil_%C3%A9lectrique_%C3%A0_gaufres_en_France_en_d%C3%A9cembre_2021.jpg/960px-Un_appareil_%C3%A9lectrique_%C3%A0_gaufres_en_France_en_d%C3%A9cembre_2021.jpg"
+    },
+    {
+      "id": "sprzet_031",
+      "answer": "Opiekacz",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b8/Sandwich_toaster_open.jpg"
+    },
+    {
+      "id": "sprzet_032",
+      "answer": "Wolnowar",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Crock_pot.jpg/960px-Crock_pot.jpg"
+    },
+    {
+      "id": "sprzet_033",
+      "answer": "Szybkowar",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Pressure_cooker.jpg/960px-Pressure_cooker.jpg"
+    },
+    {
+      "id": "sprzet_034",
+      "answer": "Parowar",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/Steam_cooker.JPG/960px-Steam_cooker.JPG"
+    },
+    {
+      "id": "sprzet_035",
+      "answer": "Maszynka do mięsa",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/54/22_HFG.jpg"
+    },
+    {
+      "id": "sprzet_036",
+      "answer": "Tarka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Kuechenreibe_%28fcm%29.jpg/960px-Kuechenreibe_%28fcm%29.jpg"
+    },
+    {
+      "id": "sprzet_037",
+      "answer": "Otwieracz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Kitchen-Modern-Can-Opener.jpg/960px-Kitchen-Modern-Can-Opener.jpg"
+    },
+    {
+      "id": "sprzet_038",
+      "answer": "Korkociąg",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Corkscrews_December_2014-1.jpg/960px-Corkscrews_December_2014-1.jpg"
+    },
+    {
+      "id": "sprzet_039",
+      "answer": "Deska do krojenia",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Chopping_Board.jpg/960px-Chopping_Board.jpg"
+    },
+    {
+      "id": "sprzet_040",
+      "answer": "Patelnia",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Pfanne_%28Edelstahl%29.jpg"
+    },
+    {
+      "id": "sprzet_041",
+      "answer": "Garnek",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a2/Pots_for_sale_in_Kenya.jpg"
+    },
+    {
+      "id": "sprzet_042",
+      "answer": "Czajnik elektryczny",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Electric_kettle.jpg/960px-Electric_kettle.jpg"
+    },
+    {
+      "id": "sprzet_043",
+      "answer": "Zamrażarka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0c/Freezer_1.jpg/960px-Freezer_1.jpg"
+    },
+    {
+      "id": "sprzet_044",
+      "answer": "Okap",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/1/14/Extractor-hood.jpg"
+    },
+    {
+      "id": "sprzet_045",
+      "answer": "Zmywak",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Cleaning_sponge.jpg/960px-Cleaning_sponge.jpg"
+    },
+    {
+      "id": "sprzet_046",
+      "answer": "Mop",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Mop%2C_three_different_mop_handles.jpg/960px-Mop%2C_three_different_mop_handles.jpg"
+    },
+    {
+      "id": "sprzet_047",
+      "answer": "Miotła",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b0/BroomsforSale.jpg"
+    },
+    {
+      "id": "sprzet_048",
+      "answer": "Szczotka",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/b/b5/BurglaryIsrael2.jpg"
+    },
+    {
+      "id": "sprzet_049",
+      "answer": "Suszarka do włosów",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Hairdryer_20101109.jpg/960px-Hairdryer_20101109.jpg"
+    },
+    {
+      "id": "sprzet_050",
+      "answer": "Lokówka",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Brennschere%2C_Brennzange.jpg"
+    },
+    {
+      "id": "sprzet_051",
+      "answer": "Golarka",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/52/Philips_Norelco_9700_Rotary_Electric_Shaver_%2830973817280%29.jpg"
+    },
+    {
+      "id": "sprzet_052",
+      "answer": "Szczoteczka elektryczna",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e8/Electric_toothbrush_on_a_white_background.jpg/960px-Electric_toothbrush_on_a_white_background.jpg"
+    },
+    {
+      "id": "sprzet_053",
+      "answer": "Maszyna do szycia",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sewingmachine1.jpg"
+    },
+    {
+      "id": "sprzet_054",
+      "answer": "Żelazko parowe",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Philips_EasyCare_3220_steam_iron.jpg/960px-Philips_EasyCare_3220_steam_iron.jpg"
+    },
+    {
+      "id": "sprzet_055",
+      "answer": "Nawilżacz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Furnace_humidifier.jpg/960px-Furnace_humidifier.jpg"
+    },
+    {
+      "id": "sprzet_056",
+      "answer": "Termowentylator",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Fanheater.jpg"
+    },
+    {
+      "id": "sprzet_057",
+      "answer": "Bojler",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Water_heater.jpg/960px-Water_heater.jpg"
+    },
+    {
+      "id": "sprzet_058",
+      "answer": "Robot sprzątający",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Reinigungsroboter_tcm_100.JPG/960px-Reinigungsroboter_tcm_100.JPG"
+    },
+    {
+      "id": "sprzet_059",
+      "answer": "Kamera",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a6/Sony_Handycam_DCR-SR35_20190810.jpg/960px-Sony_Handycam_DCR-SR35_20190810.jpg"
+    },
+    {
+      "id": "sprzet_060",
+      "answer": "Głośnik",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Electrodynamic-loudspeaker.png"
+    },
+    {
+      "id": "sprzet_061",
+      "answer": "Słuchawki",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg/960px-S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg"
+    },
+    {
+      "id": "sprzet_062",
+      "answer": "Ładowarka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Laptop_charger.jpg/960px-Laptop_charger.jpg"
+    },
+    {
+      "id": "sprzet_063",
+      "answer": "Przedłużacz",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Extension_cord.JPG/960px-Extension_cord.JPG"
+    },
+    {
+      "id": "sprzet_064",
+      "answer": "Latarka",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/LED_Flashlights.jpg/960px-LED_Flashlights.jpg"
+    },
+    {
+      "id": "sprzet_065",
+      "answer": "Termometr",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/57/Mercury_Thermometer.jpg"
+    },
+    {
+      "id": "sprzet_066",
+      "answer": "Waga łazienkowa",
+      "image": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Bathroom_Scale_%284517197776%29.jpg"
+    },
+    {
+      "id": "sprzet_067",
+      "answer": "Suszarka na pranie",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Clotheshorse.jpg/960px-Clotheshorse.jpg"
+    },
+    {
+      "id": "sprzet_068",
+      "answer": "Deska do prasowania",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/af/Ironing_a_shirt.jpg/960px-Ironing_a_shirt.jpg"
+    },
+    {
+      "id": "sprzet_069",
+      "answer": "Kosz na śmieci",
+      "image": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Waste_container_in_Japan.jpg/960px-Waste_container_in_Japan.jpg"
+    }
+  ]
+}

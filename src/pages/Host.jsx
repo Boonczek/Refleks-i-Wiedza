@@ -3,7 +3,18 @@ import { Link, useParams } from 'react-router-dom'
 import {
   Apple,
   BadgeCheck,
+  Brain,
+  Building2,
+  Clapperboard,
+  Dumbbell,
+  HardHat,
   Landmark,
+  Medal,
+  Microscope,
+  Music,
+  PawPrint,
+  Refrigerator,
+  Utensils,
   Check,
   Flag,
   Pause,
@@ -38,7 +49,25 @@ import {
 import { FIREBASE_MISSING_MESSAGE, isFirebaseConfigured } from '../firebase.js'
 import { ensureRoom, isValidRoomCode, updateRoom } from '../services/syncService.js'
 
-const CATEGORY_ICONS = { Apple, BadgeCheck, Flag, Landmark, Smile, Sparkles }
+const CATEGORY_ICONS = {
+  Apple,
+  BadgeCheck,
+  Brain,
+  Building2,
+  Clapperboard,
+  Dumbbell,
+  Flag,
+  HardHat,
+  Landmark,
+  Medal,
+  Microscope,
+  Music,
+  PawPrint,
+  Refrigerator,
+  Smile,
+  Sparkles,
+  Utensils,
+}
 
 function CategoryRow({ category, selected, onSelect }) {
   const { remaining, total, reset, refresh } = usePoolStats(category.id)

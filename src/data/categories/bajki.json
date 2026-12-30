@@ -1,0 +1,489 @@
+{
+  "id": "bajki",
+  "name": "Bajki",
+  "icon": "Clapperboard",
+  "kind": "text",
+  "description": "Odgadnij bajkę lub serial animowany po krótkiej wskazówce.",
+  "items": [
+    {
+      "id": "bajka_001",
+      "type": "text",
+      "answer": "Król Lew",
+      "hint": "Lwiątko ucieka z sawanny po śmierci ojca i wraca, by odzyskać królestwo."
+    },
+    {
+      "id": "bajka_002",
+      "type": "text",
+      "answer": "Toy Story",
+      "hint": "Zabawki ożywają, gdy nikt nie patrzy, a kowboj rywalizuje z kosmicznym rangerem."
+    },
+    {
+      "id": "bajka_003",
+      "type": "text",
+      "answer": "Shrek",
+      "hint": "Zielony ogr i gadający osioł ratują księżniczkę uwięzioną w wieży."
+    },
+    {
+      "id": "bajka_004",
+      "type": "text",
+      "answer": "Gdzie jest Nemo?",
+      "hint": "Błazenek przepływa ocean, by odnaleźć synka porwanego przez nurka."
+    },
+    {
+      "id": "bajka_005",
+      "type": "text",
+      "answer": "Epoka lodowcowa",
+      "hint": "Mamut, leniwiec i tygrys szablozębny opiekują się ludzkim dzieckiem."
+    },
+    {
+      "id": "bajka_006",
+      "type": "text",
+      "answer": "Madagaskar",
+      "hint": "Zwierzęta z zoo trafiają na wyspę i uczą się życia na wolności."
+    },
+    {
+      "id": "bajka_007",
+      "type": "text",
+      "answer": "Kung Fu Panda",
+      "hint": "Niezdarna panda zostaje wybrańcem i uczy się kung-fu."
+    },
+    {
+      "id": "bajka_008",
+      "type": "text",
+      "answer": "Auta",
+      "hint": "Wyścigowy samochód utyka w małym miasteczku na pustyni."
+    },
+    {
+      "id": "bajka_009",
+      "type": "text",
+      "answer": "Potwory i spółka",
+      "hint": "Potwory z fabryki strachu odkrywają, że śmiech dziecka daje więcej energii."
+    },
+    {
+      "id": "bajka_010",
+      "type": "text",
+      "answer": "Iniemamocni",
+      "hint": "Rodzina superbohaterów musi ukrywać moce i znów ratować świat."
+    },
+    {
+      "id": "bajka_011",
+      "type": "text",
+      "answer": "Ratatuj",
+      "hint": "Szczur marzy o gotowaniu w paryskiej restauracji."
+    },
+    {
+      "id": "bajka_012",
+      "type": "text",
+      "answer": "WALL·E",
+      "hint": "Samotny robot sprzątający Ziemię zakochuje się w sondzie kosmicznej."
+    },
+    {
+      "id": "bajka_013",
+      "type": "text",
+      "answer": "Jak wytresować smoka?",
+      "hint": "Wikiński chłopiec zaprzyjaźnia się ze smokiem zamiast z nim walczyć."
+    },
+    {
+      "id": "bajka_014",
+      "type": "text",
+      "answer": "Kopciuszek",
+      "hint": "Dziewczyna z pomocą wróżki jedzie na bal i gubi pantofelek."
+    },
+    {
+      "id": "bajka_015",
+      "type": "text",
+      "answer": "Królewna Śnieżka",
+      "hint": "Księżniczka ucieka przed macochą i trafia do domu siedmiu krasnoludków."
+    },
+    {
+      "id": "bajka_016",
+      "type": "text",
+      "answer": "Śpiąca królewna",
+      "hint": "Księżniczka zapada w sen po ukłuciu wrzecionem."
+    },
+    {
+      "id": "bajka_017",
+      "type": "text",
+      "answer": "Mała syrenka",
+      "hint": "Syrena oddaje głos, by zdobyć nogi i żyć wśród ludzi."
+    },
+    {
+      "id": "bajka_018",
+      "type": "text",
+      "answer": "Aladyn",
+      "hint": "Ulicznik znajduje lampę z dżinem i walczy o serce księżniczki."
+    },
+    {
+      "id": "bajka_019",
+      "type": "text",
+      "answer": "Piękna i Bestia",
+      "hint": "Dziewczyna trafia do zamku zaklętego księcia o wyglądzie bestii."
+    },
+    {
+      "id": "bajka_020",
+      "type": "text",
+      "answer": "Pocahontas",
+      "hint": "Córka wodza poznaje angielskiego osadnika i próbuje zapobiec wojnie."
+    },
+    {
+      "id": "bajka_021",
+      "type": "text",
+      "answer": "Mulan",
+      "hint": "Dziewczyna przebiera się za mężczyznę, by walczyć w armii zamiast ojca."
+    },
+    {
+      "id": "bajka_022",
+      "type": "text",
+      "answer": "Tarzan",
+      "hint": "Chłopiec wychowany przez małpy poznaje ludzi z wyprawy."
+    },
+    {
+      "id": "bajka_023",
+      "type": "text",
+      "answer": "Herkules",
+      "hint": "Syn bogów musi udowodnić, że jest prawdziwym herosem."
+    },
+    {
+      "id": "bajka_024",
+      "type": "text",
+      "answer": "Dzwonnik z Notre Dame",
+      "hint": "Dzwonnik z paryskiej katedry broni tancerki prześladowanej przez sędziego."
+    },
+    {
+      "id": "bajka_025",
+      "type": "text",
+      "answer": "Księżniczka i żaba",
+      "hint": "Kelnerka całuje żabę i sama zamienia się w żabę."
+    },
+    {
+      "id": "bajka_026",
+      "type": "text",
+      "answer": "Zaplątani",
+      "hint": "Dziewczyna z bardzo długimi włosami ucieka z wieży z poszukiwaczem przygód."
+    },
+    {
+      "id": "bajka_027",
+      "type": "text",
+      "answer": "Merida waleczna",
+      "hint": "Szkocka księżniczka woli łucznictwo niż małżeństwo i rzuca klątwę na matkę."
+    },
+    {
+      "id": "bajka_028",
+      "type": "text",
+      "answer": "Kraina lodu",
+      "hint": "Księżniczka o lodowej mocy ucieka, a siostra wyrusza jej szukać."
+    },
+    {
+      "id": "bajka_029",
+      "type": "text",
+      "answer": "Ralph Demolka",
+      "hint": "Czarny charakter z gry arcade chce zostać bohaterem."
+    },
+    {
+      "id": "bajka_030",
+      "type": "text",
+      "answer": "Uniwersytet potworny",
+      "hint": "Młode potwory studiują, jak najlepiej straszyć ludzi."
+    },
+    {
+      "id": "bajka_031",
+      "type": "text",
+      "answer": "Hotel Transylwania",
+      "hint": "Dracula prowadzi hotel dla potworów i boi się, że córka zakocha się w człowieku."
+    },
+    {
+      "id": "bajka_032",
+      "type": "text",
+      "answer": "Megamocny",
+      "hint": "Superzłoczyńca wygrywa z bohaterem i nie wie, co dalej robić."
+    },
+    {
+      "id": "bajka_033",
+      "type": "text",
+      "answer": "Kot w butach",
+      "hint": "Szermierz-kot szuka magicznej fasoli i dawnego przyjaciela."
+    },
+    {
+      "id": "bajka_034",
+      "type": "text",
+      "answer": "Pokemon",
+      "hint": "Chłopiec podróżuje, łapie stworki w kulki i walczy nimi na arenach."
+    },
+    {
+      "id": "bajka_035",
+      "type": "text",
+      "answer": "Digimon",
+      "hint": "Dzieci trafiają do cyfrowego świata i wychowują partnerów-potwory."
+    },
+    {
+      "id": "bajka_036",
+      "type": "text",
+      "answer": "Dragon Ball",
+      "hint": "Chłopiec z małpim ogonem szuka magicznych kul i trenuje sztuki walki."
+    },
+    {
+      "id": "bajka_037",
+      "type": "text",
+      "answer": "Czarodziejka z Księżyca",
+      "hint": "Uczennica zamienia się w wojowniczkę i walczy z siłami ciemności."
+    },
+    {
+      "id": "bajka_038",
+      "type": "text",
+      "answer": "Yu-Gi-Oh!",
+      "hint": "Chłopiec gra w karty, a starożytny duch pomaga mu w pojedynkach."
+    },
+    {
+      "id": "bajka_039",
+      "type": "text",
+      "answer": "SpongeBob Kanciastoporty",
+      "hint": "Gąbka mieszka w ananasie pod wodą i pracuje w barze z burgerami."
+    },
+    {
+      "id": "bajka_040",
+      "type": "text",
+      "answer": "Laboratorium Dextera",
+      "hint": "Chłopiec-geniusz ukrywa laboratorium przed siostrą."
+    },
+    {
+      "id": "bajka_041",
+      "type": "text",
+      "answer": "Atomówki",
+      "hint": "Trzy dziewczynki stworzone z cukru, przypraw i wszystkiego co najmilsze walczą ze złem."
+    },
+    {
+      "id": "bajka_042",
+      "type": "text",
+      "answer": "Johnny Bravo",
+      "hint": "Blond kulturysta bezskutecznie podrywa dziewczyny."
+    },
+    {
+      "id": "bajka_043",
+      "type": "text",
+      "answer": "Ed, Edd i Eddy",
+      "hint": "Trzej koledzy kombinują, jak zdobyć pieniądze na cukierki."
+    },
+    {
+      "id": "bajka_044",
+      "type": "text",
+      "answer": "Krowa i Kurczak",
+      "hint": "Krowa-superbohaterka ratuje świat, a jej brat kurczak tylko przeszkadza."
+    },
+    {
+      "id": "bajka_045",
+      "type": "text",
+      "answer": "Chojrak – tchórzliwy pies",
+      "hint": "Różowy pies boi się wszystkiego, ale broni swoich właścicieli."
+    },
+    {
+      "id": "bajka_046",
+      "type": "text",
+      "answer": "Bliźniaki Cramp",
+      "hint": "Rodzeństwo przeprowadza się do nawiedzonego miasta."
+    },
+    {
+      "id": "bajka_047",
+      "type": "text",
+      "answer": "Kim Kolwiek",
+      "hint": "Nastoletnia agentka ratuje świat między lekcjami."
+    },
+    {
+      "id": "bajka_048",
+      "type": "text",
+      "answer": "Lilo i Stich",
+      "hint": "Hawajska dziewczynka adoptuje niebieskiego kosmitę udającego psa."
+    },
+    {
+      "id": "bajka_049",
+      "type": "text",
+      "answer": "Fineasz i Ferb",
+      "hint": "Bracia budują niezwykłe wynalazki przez całe wakacje."
+    },
+    {
+      "id": "bajka_050",
+      "type": "text",
+      "answer": "Pingwiny z Madagaskaru",
+      "hint": "Cztery pingwiny prowadzą tajne misje w zoo."
+    },
+    {
+      "id": "bajka_051",
+      "type": "text",
+      "answer": "Ben 10",
+      "hint": "Chłopiec znajduje zegarek, który zamienia go w kosmitów."
+    },
+    {
+      "id": "bajka_052",
+      "type": "text",
+      "answer": "Awatar: Legenda Aanga",
+      "hint": "Ostatni mag powietrza musi opanować cztery żywioły."
+    },
+    {
+      "id": "bajka_053",
+      "type": "text",
+      "answer": "Bakugan",
+      "hint": "Dzieci rzucają kulami, które zamieniają się w walczące stwory."
+    },
+    {
+      "id": "bajka_054",
+      "type": "text",
+      "answer": "Wojownicze Żółwie Ninja",
+      "hint": "Cztery żółwie szkolone w ninjutsu walczą w kanałach Nowego Jorku."
+    },
+    {
+      "id": "bajka_055",
+      "type": "text",
+      "answer": "Power Rangers",
+      "hint": "Nastolatki w kolorowych kombinezonach łączą się w megazorda."
+    },
+    {
+      "id": "bajka_056",
+      "type": "text",
+      "answer": "Batman",
+      "hint": "Zamaskowany mściciel broni Gotham przed Jokerem i innymi złoczyńcami."
+    },
+    {
+      "id": "bajka_057",
+      "type": "text",
+      "answer": "X-Men",
+      "hint": "Mutanci uczą się w szkole i bronią świata przed nietolerancją."
+    },
+    {
+      "id": "bajka_058",
+      "type": "text",
+      "answer": "Spider-Man",
+      "hint": "Nastolatek ugryziony przez pająka wspina się po ścianach i łapie przestępców."
+    },
+    {
+      "id": "bajka_059",
+      "type": "text",
+      "answer": "Scooby-Doo",
+      "hint": "Pies i czwórka przyjaciół rozwiązują zagadki nawiedzonych miejsc."
+    },
+    {
+      "id": "bajka_060",
+      "type": "text",
+      "answer": "Kaczor Donald",
+      "hint": "Pechowy kaczor wpada w tarapaty razem z siostrzeńcami."
+    },
+    {
+      "id": "bajka_061",
+      "type": "text",
+      "answer": "Myszka Miki",
+      "hint": "Mysz w czerwonych spodenkach przeżywa przygody z przyjaciółmi."
+    },
+    {
+      "id": "bajka_062",
+      "type": "text",
+      "answer": "Zwariowane melodie",
+      "hint": "Królik Bugs przechytrza myśliwego, a kojot goni strusia pędziwiatra."
+    },
+    {
+      "id": "bajka_063",
+      "type": "text",
+      "answer": "Tom i Jerry",
+      "hint": "Kot bezskutecznie goni mysz po całym domu."
+    },
+    {
+      "id": "bajka_064",
+      "type": "text",
+      "answer": "Muminki",
+      "hint": "Białe trolle mieszkają w dolinie i przeżywają łagodne przygody."
+    },
+    {
+      "id": "bajka_065",
+      "type": "text",
+      "answer": "Smerfy",
+      "hint": "Niebieskie ludziki mieszkają w grzybkach i uciekają przed Gargamelem."
+    },
+    {
+      "id": "bajka_066",
+      "type": "text",
+      "answer": "Asterix i Obelix",
+      "hint": "Galijscy wojownicy bronią wioski przed Rzymianami dzięki magicznemu napojowi."
+    },
+    {
+      "id": "bajka_067",
+      "type": "text",
+      "answer": "Piotruś Pan",
+      "hint": "Chłopiec, który nie chce dorosnąć, zabiera dzieci do Nibylandii."
+    },
+    {
+      "id": "bajka_068",
+      "type": "text",
+      "answer": "Pinokio",
+      "hint": "Drewniana kukiełka ożywa, a nos rośnie jej przy każdym kłamstwie."
+    },
+    {
+      "id": "bajka_069",
+      "type": "text",
+      "answer": "Alicja w Krainie Czarów",
+      "hint": "Dziewczynka wpada do nory królika i trafia do absurdalnego świata."
+    },
+    {
+      "id": "bajka_070",
+      "type": "text",
+      "answer": "Księga dżungli",
+      "hint": "Chłopiec wychowany przez wilki wraca do ludzkiej wioski."
+    },
+    {
+      "id": "bajka_071",
+      "type": "text",
+      "answer": "101 dalmatyńczyków",
+      "hint": "Szczeniaki uciekają przed kobietą, która chce uszyć z nich futro."
+    },
+    {
+      "id": "bajka_072",
+      "type": "text",
+      "answer": "Zakochany kundel",
+      "hint": "Dwa psy jedzą spaghetti i zakochują się w sobie."
+    },
+    {
+      "id": "bajka_073",
+      "type": "text",
+      "answer": "Aryskotraci",
+      "hint": "Kocia rodzina z Paryża trafia na wieś i wraca z pomocą dachowca."
+    },
+    {
+      "id": "bajka_074",
+      "type": "text",
+      "answer": "Robin Hood",
+      "hint": "Lis w zielonym kapturze okrada bogatych, by pomagać biednym."
+    },
+    {
+      "id": "bajka_075",
+      "type": "text",
+      "answer": "Dzwoneczek",
+      "hint": "Mała wróżka z Nibylandii odkrywa swój talent."
+    },
+    {
+      "id": "bajka_076",
+      "type": "text",
+      "answer": "Kubuś Puchatek",
+      "hint": "Miś o małym rozumku szuka miodu w Stumilowym Lesie."
+    },
+    {
+      "id": "bajka_077",
+      "type": "text",
+      "answer": "Spirit",
+      "hint": "Dziki mustang nie daje się ujeździć i walczy o wolność."
+    },
+    {
+      "id": "bajka_078",
+      "type": "text",
+      "answer": "Shrek 2",
+      "hint": "Ogr jedzie poznać teściów i musi zmierzyć się z wróżką chrzestną."
+    },
+    {
+      "id": "bajka_079",
+      "type": "text",
+      "answer": "Madagaskar 2",
+      "hint": "Zwierzęta z zoo próbują wrócić do domu samolotem."
+    },
+    {
+      "id": "bajka_080",
+      "type": "text",
+      "answer": "Epoka lodowcowa 2: Odwilż",
+      "hint": "Zwierzęta uciekają przed powodzią po topnieniu lodowca."
+    }
+  ]
+}
