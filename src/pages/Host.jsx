@@ -319,7 +319,11 @@ function HostPlay({ room, code, times, now }) {
       </div>
 
       <div className="flex items-center gap-3 rounded-2xl border border-white/10 bg-panel p-3">
-        <div className="flex h-20 w-28 shrink-0 items-center justify-center overflow-hidden rounded-xl bg-black/40">
+        <div className={`flex shrink-0 items-center justify-center rounded-xl bg-black/40 ${
+          prompt?.type === 'text'
+            ? 'min-h-36 w-52 overflow-visible p-1'
+            : 'h-20 w-28 overflow-hidden'
+        }`}>
           <PromptVisual
             prompt={prompt}
             alt=""
